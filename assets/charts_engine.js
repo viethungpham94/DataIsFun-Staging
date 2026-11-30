@@ -400,6 +400,7 @@
     const isButterfly = Boolean(cfg.is_butterfly);
     const isTimeline = Boolean(cfg.is_timeline);
     const indexAxis = cfg.index_axis || (isButterfly ? "y" : "x");
+    const isH = indexAxis === "y" && !isButterfly && !isTimeline;
 
     const clonedDatasets = cfg.datasets.map((ds) => {
       const cloned = {
@@ -494,9 +495,10 @@
       scales: {
         x: {
           type: isTimeline ? "linear" : undefined,
-          offset: isTimeline
+          offset: (isTimeline || isH)
             ? false
             : cfg.type === "bar" || Boolean(cfg.context_strip || cfg.context_strips || document.getElementById(`sub-strip-${canvasId}`)),
+          beginAtZero: isH ? true : undefined,
           stacked: isStacked || isButterfly,
           grid: { color: "rgba(255, 255, 255, 0.03)" },
           border: { display: !hideAxes, color: "#27272a" },
@@ -507,6 +509,7 @@
             callback: function (val) {
               if (isTimeline) return Number.isInteger(val) ? String(val) : "";
               if (isButterfly) return Math.abs(val);
+              if (isH) return val;
               return this.getLabelForValue ? this.getLabelForValue(val) : val;
             },
           },
@@ -522,16 +525,22 @@
         },
         y: {
           stacked: isStacked || isButterfly,
-          offset: isTimeline ? true : undefined,
+          offset: (isTimeline || isH) ? true : undefined,
           beginAtZero: false,
           min: cfg.y_min !== undefined ? cfg.y_min : undefined,
           max: cfg.y_max !== undefined ? cfg.y_max : undefined,
           display: isButterfly ? false : !hideAxes,
           grid: { color: isTimeline ? "rgba(255, 255, 255, 0.08)" : "rgba(255, 255, 255, 0.03)" },
-          ticks: {
-            color: isTimeline ? "#f4f4f5" : "#71717a",
-            font: isTimeline ? { size: 12, family: "Inter", weight: "700" } : { size: 10.5, family: "JetBrains Mono" },
-          },
+          ticks: isH
+            ? {
+                color: "#e4e4e7",
+                font: { size: 11, family: "Inter", weight: "600" },
+                autoSkip: false,
+              }
+            : {
+                color: isTimeline ? "#f4f4f5" : "#71717a",
+                font: isTimeline ? { size: 12, family: "Inter", weight: "700" } : { size: 10.5, family: "JetBrains Mono" },
+              },
           title: {
             display: isButterfly ? false : Boolean(cfg.y_title),
             text: cfg.y_title || "",
