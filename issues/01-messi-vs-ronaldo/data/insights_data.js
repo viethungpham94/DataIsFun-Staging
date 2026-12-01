@@ -1788,22 +1788,20 @@ window.INSIGHTS_DATA = [
     "insights": [
       {
         "headline": "Messi played with slightly higher-valued teammates on pitch and in Best XI.",
-        "footnote": "*Contemporary market valuation of teammates sharing the pitch on match day (strictly excluding Messi & Ronaldo) plus each season's most-played positional Best XI supporting cast (1 GK, 4 DEF, 3 MID, 2 ATT) from Transfermarkt player valuations & appearances. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "footnote": "*Contemporary market valuation (\u20acM) of teammates sharing the pitch on match day (strictly excluding Messi & Ronaldo) plus each season's most-played positional Best XI supporting cast (1 GK, 4 DEF, 3 MID, 2 ATT) from Transfermarkt player valuations & appearances. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Contemporary Teammate Valuation at Match Date",
+          "title": "Contemporary Teammate Valuation at Match Date (\u20acM)",
           "type": "bar",
           "labels": [
             "Average Value on Pitch (\u20acM)",
-            "Best XI Starters (\u20acM)",
-            "Teammates \u2265\u20ac70M Share (%)"
+            "Best XI Starters (\u20acM)"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
                 37.5,
-                45.2,
-                15.0
+                45.2
               ],
               "backgroundColor": "#38bdf8",
               "borderRadius": 6
@@ -1812,8 +1810,7 @@ window.INSIGHTS_DATA = [
               "label": "Ronaldo",
               "data": [
                 33.2,
-                39.6,
-                9.5
+                39.6
               ],
               "backgroundColor": "#f97316",
               "borderRadius": 6
@@ -1822,7 +1819,49 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 51.0,
           "x_title": "Metric",
-          "y_title": "Value / Share (%)",
+          "y_title": "Market Value (\u20acM)",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "10\u201311 European seasons / 6 World Cup editions of Transfermarkt squad valuations & FIFA ranks.",
+          "why": "Contemporary market valuations are estimates rather than on-pitch stats and cover ~11 shared European seasons."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Both shared the pitch with similar shares of \u20ac70M+ superstars.",
+        "footnote": "*Share (%) of on-pitch teammate appearances valued at \u2265\u20ac70M at match date (strictly excluding Messi & Ronaldo) across shared European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "Share of On-Pitch Teammates Valued \u2265\u20ac70M (%)",
+          "type": "bar",
+          "labels": [
+            "Teammates \u2265\u20ac70M Share (%)"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                15.0
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                9.5
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 17.0,
+          "x_title": "Metric",
+          "y_title": "Share of Teammates (%)",
           "hide_axes": false,
           "show_labels": true
         },
@@ -1877,7 +1916,7 @@ window.INSIGHTS_DATA = [
           "coverage": "10\u201311 European seasons / 6 World Cup editions of Transfermarkt squad valuations & FIFA ranks.",
           "why": "Contemporary market valuations are estimates rather than on-pitch stats and cover ~11 shared European seasons."
         },
-        "hero": true
+        "hero": false
       },
       {
         "headline": "Messi's squad-value share peaked in late Barcelona years; Ronaldo's surged at Juventus.",
@@ -16088,21 +16127,19 @@ window.INSIGHTS_DATA = [
         "hero": true
       },
       {
-        "headline": "Messi created far more World Cup key passes per match.",
+        "headline": "Messi created far more total World Cup key passes.",
         "footnote": "*StatsBomb World Cup matches (11 Messi, 9 Ronaldo). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
         "chart": {
-          "title": "World Cup Key Passes",
+          "title": "World Cup Key Passes (Total)",
           "type": "bar",
           "labels": [
-            "Total",
-            "Per Match"
+            "Total Key Passes"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
-                28,
-                2.55
+                28
               ],
               "backgroundColor": "#38bdf8",
               "borderRadius": 6
@@ -16110,8 +16147,7 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo",
               "data": [
-                8,
-                0.89
+                8
               ],
               "backgroundColor": "#f97316",
               "borderRadius": 6
@@ -16133,21 +16169,19 @@ window.INSIGHTS_DATA = [
         "hero": true
       },
       {
-        "headline": "Messi generated vastly higher World Cup Expected Assists (xA).",
-        "footnote": "*xA = StatsBomb xG of shots created by the pass. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "headline": "Messi created far more World Cup key passes per match.",
+        "footnote": "*StatsBomb World Cup matches (11 Messi, 9 Ronaldo). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
         "chart": {
-          "title": "World Cup Expected Assists (xA)",
+          "title": "World Cup Key Passes per Match",
           "type": "bar",
           "labels": [
-            "Total xA",
-            "xA per Match"
+            "Key Passes per Match"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
-                3.43,
-                0.31
+                2.55
               ],
               "backgroundColor": "#38bdf8",
               "borderRadius": 6
@@ -16155,8 +16189,49 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo",
               "data": [
-                0.43,
-                0.05
+                0.89
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 2.9,
+          "x_title": "Metric",
+          "y_title": "Key Passes / Match",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Complete 2006\u20132026 FIFA World Cup Finals assist and playmaking logs.",
+          "why": "Official tournament match records covering all World Cup Finals appearances."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi generated vastly higher total World Cup Expected Assists (xA).",
+        "footnote": "*xA = StatsBomb xG of shots created by the pass. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "World Cup Expected Assists (Total xA)",
+          "type": "bar",
+          "labels": [
+            "Total xA"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                3.43
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.43
               ],
               "backgroundColor": "#f97316",
               "borderRadius": 6
@@ -16165,7 +16240,7 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 3.9,
           "x_title": "Metric",
-          "y_title": "xA",
+          "y_title": "Expected Assists (xA)",
           "hide_axes": false,
           "show_labels": true
         },
@@ -16175,7 +16250,49 @@ window.INSIGHTS_DATA = [
           "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
           "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
         },
-        "hero": true
+        "hero": false
+      },
+      {
+        "headline": "Messi generated vastly higher World Cup Expected Assists (xA) per match.",
+        "footnote": "*xA per match across StatsBomb World Cup appearances. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "World Cup Expected Assists per Match",
+          "type": "bar",
+          "labels": [
+            "xA per Match"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.31
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.05
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.35,
+          "x_title": "Metric",
+          "y_title": "xA / Match",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
       }
     ],
     "leader": "messi",
@@ -16205,7 +16322,7 @@ window.INSIGHTS_DATA = [
     "metrics": "World Cup assists, knockout assists, key passes, and Expected Assists (xA).",
     "reliability": {
       "level": "High",
-      "score": 2.67,
+      "score": 2.6,
       "coverage": "Complete 2006\u20132026 FIFA World Cup Finals assist logs + Opta/StatsBomb key passes & xA.",
       "why": "Tournament assists cover 100% of Finals matches; xA sub-metrics rely on tracked modern editions."
     }
@@ -16219,20 +16336,60 @@ window.INSIGHTS_DATA = [
     "summary": "In StatsBomb World Cup data, Messi completed 47 dribbles (73.4%) vs 8 (47.1%), and made 155 pressures vs 52. Transfermarkt records 902 Messi passes vs 303 across World Cup matches with passing data.",
     "insights": [
       {
-        "headline": "Messi completed far more World Cup dribbles at a higher success rate.",
+        "headline": "Messi completed far more total World Cup dribbles.",
         "footnote": "*StatsBomb World Cup matches (11 Messi, 9 Ronaldo). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
         "chart": {
-          "title": "World Cup Dribbles",
+          "title": "World Cup Completed Dribbles (Total)",
           "type": "bar",
           "labels": [
-            "Completed",
+            "Completed Dribbles"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                47
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                8
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 53.0,
+          "x_title": "Metric",
+          "y_title": "Dribbles",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "Tracked recent FIFA World Cup editions via StatsBomb/FBref event streams.",
+          "why": "Event-level pressing and dribble tracking is unavailable for earlier World Cup editions (<7 tournament editions)."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi also maintained a higher World Cup dribble success rate.",
+        "footnote": "*Completed take-ons divided by total attempted take-ons in StatsBomb World Cup matches (11 Messi, 9 Ronaldo). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "World Cup Dribble Success Rate (%)",
+          "type": "bar",
+          "labels": [
             "Success Rate (%)"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
-                47,
                 73.4
               ],
               "backgroundColor": "#38bdf8",
@@ -16241,7 +16398,6 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo",
               "data": [
-                8,
                 47.1
               ],
               "backgroundColor": "#f97316",
@@ -16251,7 +16407,7 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 83.0,
           "x_title": "Metric",
-          "y_title": "Value",
+          "y_title": "Success Rate (%)",
           "hide_axes": false,
           "show_labels": true
         },
@@ -16351,7 +16507,7 @@ window.INSIGHTS_DATA = [
           "coverage": "Tracked recent FIFA World Cup editions via StatsBomb/FBref event streams.",
           "why": "Event-level pressing and dribble tracking is unavailable for earlier World Cup editions (<7 tournament editions)."
         },
-        "hero": true
+        "hero": false
       },
       {
         "headline": "Messi won 2\u00d7+ fouls and made far more World Cup tackles.",
@@ -16426,7 +16582,7 @@ window.INSIGHTS_DATA = [
     "metrics": "Completed dribbles, passes completed/attempted, pressures, recoveries, tackles, and fouls won.",
     "reliability": {
       "level": "Low",
-      "score": 1.5,
+      "score": 1.4,
       "coverage": "StatsBomb/FBref FIFA World Cup event streams (dribbles, passes, pressures, tackles).",
       "why": "Event-level pressing and dribble tracking is unavailable for earlier World Cup editions (2006\u20132014)."
     }
@@ -16640,21 +16796,19 @@ window.INSIGHTS_DATA = [
         "hero": true
       },
       {
-        "headline": "Argentina's World Cup win rate and PPG with Messi far exceed Portugal's.",
+        "headline": "Argentina's World Cup win rate with Messi far exceeds Portugal's with Ronaldo.",
         "footnote": "*Result at full time / after extra time as recorded by Transfermarkt (shoot-outs count as draws). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
         "chart": {
-          "title": "World Cup Team Results",
+          "title": "World Cup Team Win Rate (%)",
           "type": "bar",
           "labels": [
-            "Win Rate (%)",
-            "Points per Game"
+            "Win Rate (%)"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
-                76.5,
-                2.35
+                76.5
               ],
               "backgroundColor": "#38bdf8",
               "borderRadius": 6
@@ -16662,8 +16816,7 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo",
               "data": [
-                44.4,
-                1.59
+                44.4
               ],
               "backgroundColor": "#f97316",
               "borderRadius": 6
@@ -16672,7 +16825,49 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 86.0,
           "x_title": "Metric",
-          "y_title": "Value",
+          "y_title": "Win Rate (%)",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Argentina also averaged higher World Cup points per game with Messi.",
+        "footnote": "*3 points for a win, 1 for a draw at full time / after extra time as recorded by Transfermarkt. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "World Cup Team Points per Game (PPG)",
+          "type": "bar",
+          "labels": [
+            "Points per Game"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                2.35
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1.59
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 2.7,
+          "x_title": "Metric",
+          "y_title": "Points per Game",
           "hide_axes": false,
           "show_labels": true
         },
@@ -16730,7 +16925,7 @@ window.INSIGHTS_DATA = [
           "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
           "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
         },
-        "hero": true
+        "hero": false
       }
     ],
     "leader": "messi",
