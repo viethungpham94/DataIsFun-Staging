@@ -1832,19 +1832,19 @@ window.INSIGHTS_DATA = [
         "hero": true
       },
       {
-        "headline": "Both shared the pitch with similar shares of \u20ac70M+ superstars.",
-        "footnote": "*Share (%) of on-pitch teammate appearances valued at \u2265\u20ac70M at match date (strictly excluding Messi & Ronaldo) across shared European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "headline": "Messi shared the pitch with nearly two \u20ac70M+ teammates per match, compared with just over one for Ronaldo.",
+        "footnote": "*Mean number of appearing on-pitch teammates valued at \u2265\u20ac70M at match date per fixture (strictly excluding Messi & Ronaldo; Messi N=521, Ronaldo N=476) across European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Share of On-Pitch Teammates Valued \u2265\u20ac70M (%)",
+          "title": "Average On-Pitch Teammates Valued \u2265\u20ac70M per Match (Excl. Self)",
           "type": "bar",
           "labels": [
-            "Teammates \u2265\u20ac70M Share (%)"
+            "\u2265\u20ac70M Teammates / Match"
           ],
           "datasets": [
             {
               "label": "Messi",
               "data": [
-                15.0
+                1.91
               ],
               "backgroundColor": "#38bdf8",
               "borderRadius": 6
@@ -1852,16 +1852,16 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo",
               "data": [
-                9.5
+                1.25
               ],
               "backgroundColor": "#f97316",
               "borderRadius": 6
             }
           ],
           "y_min": 0,
-          "y_max": 17.0,
+          "y_max": 2.2,
           "x_title": "Metric",
-          "y_title": "Share of Teammates (%)",
+          "y_title": "Teammates per Match",
           "hide_axes": false,
           "show_labels": true
         },
