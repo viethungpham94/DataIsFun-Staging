@@ -6936,6 +6936,32 @@ const POPULAR_NARRATIVES = {
       }
     }
     function renderQuestions() {
+      if (!window.__q2TeamRehomed && Array.isArray(questions)) {
+        window.__q2TeamRehomed = true;
+        const q2t = questions.find(x => x.id === 'q2_team');
+        const q41 = questions.find(x => x.id === 'q4_1');
+        const q22 = questions.find(x => x.id === 'q2_2');
+        const q21 = questions.find(x => x.id === 'q2_1');
+        if (q2t && Array.isArray(q2t.insights)) {
+          const kept = [];
+          q2t.insights.forEach(ins => {
+            const h = (ins && ins.headline) || '';
+            if (q41 && /team dribbles and carry distance/i.test(h)) {
+              q41.insights.push(ins);
+            } else if (q22 && /share of his team's total passes/i.test(h)) {
+              q22.insights.push(ins);
+            } else if (q21 && /broader set of teammates|top assist partnerships/i.test(h)) {
+              q21.insights.push(ins);
+            } else {
+              kept.push(ins);
+            }
+          });
+          q2t.insights = kept;
+          q2t.question = 'Who delivers more big-game assists in knockouts and against top-4 opponents?';
+          q2t.who_is = 'Delivers more big-game assists in knockouts and against top-4 opponents?';
+        }
+      }
+
       const catSlugs = ['0-0', '1-1', '1-2', '1-3', '1-4', '2-1', '2-2', '3-1', '4-1', '4-2', '4-3', 'wc'];
       catSlugs.forEach(slug => {
         const el = document.getElementById(`category-${slug}-container`);
