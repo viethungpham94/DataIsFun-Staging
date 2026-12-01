@@ -3252,16 +3252,13 @@
         </div>
         <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
           <button type="button" class="btn-def-tool" id="llm-toggle-btn" onclick="toggleLlmDrawer()" title="Load an advanced open-source LLM in browser">Open-Source LLM &#9662;</button>
-          <button type="button" class="insight-help-btn" onclick="toggleChatHelpDrawer()" title="How the assistant &amp; local LLM work" aria-label="Chatbot help">?</button>
+          <button type="button" class="insight-help-btn" onclick="openCustomHelpDrawer('mythbuster')" title="View Data Reliability, Definitions, How to Use &amp; Implications" aria-label="Chatbot help">?</button>
           <svg class="sec-collapse-chevron" onclick="toggleReleaseSection('quick-insights')" style="cursor:pointer;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </div>
       </div>
 
       <div class="sec-collapse-body">
       <div class="chat-wrapper issue-reveal" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); background: #09090d;">
-        <div id="chat-help-drawer" class="llm-drawer-box">
-          <strong>How this assistant works:</strong> By default, queries run on our zero-latency <strong>Instant Telemetry Engine</strong> (0 MB download, strictly grounded in 175 verified charts and 30 audited sub-dimensions — zero hallucination). Optionally, click <strong>Open-Source LLM</strong> to connect an open-weights model via WebGPU or local Ollama, or copy a grounded prompt with exact verified figures.
-        </div>
         <div id="llm-model-drawer" class="llm-drawer-box" style="border-color: rgba(192, 132, 252, 0.35);">
           <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
             <strong style="color:#c084fc;">Advanced Open-Source LLM Engine</strong>
@@ -3455,9 +3452,12 @@
           <div>
             <h2 style="font-size:20px;font-weight:800;color:#ffffff;margin-bottom:2px;">20-Year Career Explorer: <span id="tm-current-label" style="color:#38bdf8;">2011–12</span></h2>
           </div>
-          <div class="tm-mode-switch" role="group" aria-label="Comparison axis toggle" id="tm-axis-toggle">
-            <button type="button" class="tm-mode-btn active" id="tm-btn-season" onclick="setTimemachineMode('season')">By Season (2004–2025)</button>
-            <button type="button" class="tm-mode-btn" id="tm-btn-age" onclick="setTimemachineMode('age')">By Biological Age (18–39)</button>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <div class="tm-mode-switch" role="group" aria-label="Comparison axis toggle" id="tm-axis-toggle">
+              <button type="button" class="tm-mode-btn active" id="tm-btn-season" onclick="setTimemachineMode('season')">By Season (2004–2025)</button>
+              <button type="button" class="tm-mode-btn" id="tm-btn-age" onclick="setTimemachineMode('age')">By Biological Age (18–39)</button>
+            </div>
+            <button type="button" class="insight-help-btn" onclick="openTimemachineHelpDrawer()" title="View Data Reliability, Key Definitions, Sources, How to Read &amp; Implications" aria-label="Open 20-Year Career Explorer help">?</button>
           </div>
         </div>
 
@@ -7504,11 +7504,6 @@ const POPULAR_NARRATIVES = {
       if (pulseDot) pulseDot.className = 'pulse-dot';
     }
 
-    function toggleChatHelpDrawer() {
-      const el = document.getElementById('chat-help-drawer');
-      if (el) el.classList.toggle('open');
-    }
-
     function toggleLlmDrawer() {
       const el = document.getElementById('llm-model-drawer');
       if (el) el.classList.toggle('open');
@@ -9010,6 +9005,115 @@ const METRIC_GLOSSARY = [
       bodyEl.scrollTop = 0;
       document.getElementById('insight-drawer-backdrop')?.classList.add('open');
       document.getElementById('insight-discussion-drawer')?.classList.add('open');
+    }
+
+    function renderUnifiedHelpDrawer(opts) {
+      const bodyEl = document.getElementById('insight-drawer-body');
+      const titleEl = document.getElementById('insight-drawer-title');
+      const refEl = document.getElementById('insight-drawer-ref');
+      if (!bodyEl || !titleEl || !refEl) return;
+      const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+      const rel = opts.reliability || { level: 'High', coverage: '', why: '' };
+      const relCol = rel.level === 'High' ? '#34d399' : (rel.level === 'Low' ? '#f87171' : '#fbbf24');
+      refEl.textContent = opts.ref || 'Methodology & Context';
+      titleEl.textContent = opts.title || 'Data Deep Dive';
+      bodyEl.innerHTML = `
+        <div class="drawer-def-card" style="border-left-color: ${relCol};">
+          <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: ${relCol}; margin-bottom: 8px;">Data Reliability: ${esc(rel.level)}</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #e4e4e7; line-height: 1.55;">
+            <li style="margin-bottom: 6px;"><strong>Coverage:</strong> ${esc(rel.coverage)}</li>
+            <li><strong>Why This Rating:</strong> ${esc(rel.why)}</li>
+          </ul>
+        </div>
+        <div class="drawer-def-card">
+          <style>.drawer-def-card a { color: #7dd3fc !important; text-decoration: underline; font-weight: 600; } .drawer-def-card a:hover { color: #bae6fd !important; }</style>
+          <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #38bdf8; margin-bottom: 8px;">Key Definitions, Sources, and Treatment</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #e4e4e7; line-height: 1.55;">
+            ${(opts.definitions || []).join('')}
+          </ul>
+        </div>
+        <div class="drawer-def-card" style="border-left-color: #c084fc;">
+          <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #c084fc; margin-bottom: 8px;">How to Read the Graph</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #e4e4e7; line-height: 1.55;">
+            ${(opts.howToRead || []).join('')}
+          </ul>
+        </div>
+        <div class="drawer-def-card" style="border-left-color: #10b981;">
+          <div style="font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: #10b981; margin-bottom: 8px;">Analytical Implication</div>
+          <ul style="margin: 0; padding-left: 16px; font-size: 12px; color: #d4d4d8; line-height: 1.55;">
+            ${(opts.implications || []).join('')}
+          </ul>
+        </div>
+      `;
+      bodyEl.scrollTop = 0;
+      document.getElementById('insight-drawer-backdrop')?.classList.add('open');
+      document.getElementById('insight-discussion-drawer')?.classList.add('open');
+    }
+
+    function openCustomHelpDrawer(key) {
+      if (key === 'mythbuster') {
+        renderUnifiedHelpDrawer({
+          ref: 'Ask Issue 01 · Mythbuster',
+          title: 'Ask Issue 01 & Bust the Myths',
+          reliability: {
+            level: 'High',
+            coverage: '100% deterministic retrieval across all 30 audited sub-dimensions and 175 verified charts (1,915 senior goals).',
+            why: 'Zero-hallucination keyword and claim-matching engine strictly bound to audited Issue 01 records; optional Open-Source LLM prompt export carries exact verified figures.'
+          },
+          definitions: [
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Instant Telemetry Engine:</strong> Client-side retrieval engine (0 MB download) that matches your question or myth against verified Issue 01 sub-dimensions and returns sharp bullet points.</li>',
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Open-Source LLM Option:</strong> Detects WebGPU or local Ollama (<code>localhost:11434</code>) and lets you copy a pre-grounded prompt with exact career numbers into any open-weights model without third-party tracking.</li>',
+            '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Grounded in <a href="https://www.messivsronaldo.app/" target="_blank" rel="noopener noreferrer">MessiVsRonaldo.app</a>, <a href="https://www.transfermarkt.com/" target="_blank" rel="noopener noreferrer">Transfermarkt</a>, <a href="https://fbref.com/" target="_blank" rel="noopener noreferrer">FBref / Opta</a>, and <a href="https://understat.com/" target="_blank" rel="noopener noreferrer">Understat</a> (<a href="detail.html#analysis-source-matrix">Full Source Matrix</a>).</li>'
+          ],
+          howToRead: [
+            '<li style="margin-bottom: 6px;"><strong>Quick Chips:</strong> Tap any of the 8 pub-debate chips for an instant verdict badge and bulleted proof points.</li>',
+            '<li style="margin-bottom: 6px;"><strong>Free-Text Queries:</strong> Type any question or claim (e.g. <em>"Who scores more vs top teams?"</em>) and click <strong>Jump to chart</strong> to inspect the underlying figure.</li>',
+            '<li><strong>Out-of-Scope Guardrail:</strong> Questions outside Issue 01 telemetry are politely declined rather than guessed.</li>'
+          ],
+          implications: [
+            '<li style="margin-bottom: 6px;">Prevents cherry-picking by linking every headline claim directly to its full-career chart and reliability rating.</li>',
+            '<li>Separates myths that are flatly busted (e.g. Messi walking / zero pressing) from genuine empirical splits (e.g. World Cup KO vs UCL Top-6 GWGs).</li>'
+          ]
+        });
+      }
+    }
+
+    function openTimemachineHelpDrawer() {
+      if (tmTab === 'spatial') {
+        openFrameworkDrawer('extra', 'extra-3');
+        return;
+      }
+      if (tmTab === 'dribble') {
+        openFrameworkDrawer('extra', 'extra-5');
+        return;
+      }
+      if (tmTab === 'virtual') {
+        openFrameworkDrawer('extra', 'extra-4');
+        return;
+      }
+      renderUnifiedHelpDrawer({
+        ref: '20-Year Career Explorer',
+        title: 'Career Stats Time-Machine (By Season vs By Biological Age)',
+        reliability: {
+          level: 'High',
+          coverage: "Complete senior career logs across 21 shared seasons (2004–2025) and matched biological ages (18–39) for Goals, Assists, G+A, Major Trophies, and Ballons d'Or.",
+          why: "All 5 selectable series are computed directly from verified match goal/assist logs and official Ballon d'Or / senior trophy archives with zero synthetic interpolation."
+        },
+        definitions: [
+          '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">By Season vs By Age:</strong> <em>By Season</em> compares the same calendar campaign (same football era); <em>By Biological Age</em> aligns Messi (born June 1987) and Ronaldo (born February 1985) at the exact same physical age.</li>',
+          '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Stacked Segments:</strong> The darker base bar shows the <strong>Prior Cumulative</strong> total entering that period; the bright top cap shows <strong>Added This Period</strong>.</li>',
+          '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Computed from <a href="https://www.messivsronaldo.app/" target="_blank" rel="noopener noreferrer">MessiVsRonaldo.app</a>, <a href="https://www.transfermarkt.com/" target="_blank" rel="noopener noreferrer">Transfermarkt</a>, and <a href="https://github.com/martj42/international_results" target="_blank" rel="noopener noreferrer">martj42 International Results</a> (<a href="detail.html#analysis-source-matrix">Methodology &amp; Sources</a>).</li>'
+        ],
+        howToRead: [
+          '<li style="margin-bottom: 6px;"><strong>Horizontal Bars:</strong> Longer total bar = higher cumulative total; the bright tip highlights that single season or age burst.</li>',
+          `<li style="margin-bottom: 6px;"><strong>Metric Pills &amp; Tabs:</strong> Switch between <em>G+A</em>, <em>Goals</em>, <em>Assists</em>, <em>Trophies</em>, and <em>Ballon d'Or</em>, or switch top tabs to inspect <em>Spatial Evolution</em>, <em>Dribble Trajectories</em>, and <em>Virtual Arena</em>.</li>`,
+          '<li><strong>Scrubber &amp; Play:</strong> Drag the slider or press <strong>Play</strong> to watch how the 2-year age gap shifts the lead between calendar-year and same-age comparisons.</li>'
+        ],
+        implications: [
+          '<li style="margin-bottom: 6px;">Because Ronaldo is 2 years and 4 months older, calendar-season comparisons give him a head start in early years and extra late-career seasons.</li>',
+          '<li>Switching to <strong>By Biological Age</strong> neutralises that 2-year offset, showing Messi ahead at every matched age for Goals, Assists, and G+A.</li>'
+        ]
+      });
     }
 
     function expandToPillar(pillarId, e) {
