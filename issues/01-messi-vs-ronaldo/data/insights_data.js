@@ -880,10 +880,6 @@ window.INSIGHTS_DATA = [
       [
         "ronaldo",
         "Ronaldo +139 CF Starts"
-      ],
-      [
-        "tied",
-        "2004-2024 Pitch Shift"
       ]
     ],
     "ref": "0.0.1",
@@ -1787,14 +1783,14 @@ window.INSIGHTS_DATA = [
     "chapter": 0,
     "question": "Who played alongside higher-valued teammates and against stronger squads?",
     "myth": "One superstar carried an ordinary squad while the other played in a vastly superior galactico team.",
-    "insight_badge": "Excl. Self: Messi \u20ac37.5M vs Ronaldo \u20ac33.2M \u00b7 Own Share: 20.7% vs 17.8%",
+    "insight_badge": "Messi \u20ac37.5M vs Ronaldo \u20ac33.2M \u00b7 Own Share: 20.7% vs 17.8%",
     "summary": "Excluding Messi and Ronaldo themselves, on-pitch teammates averaged \u20ac37.5M contemporary value for Messi vs \u20ac33.2M for Ronaldo across shared European club seasons (Best XI teammates: \u20ac45.2M vs \u20ac39.6M), while Messi accounted for 20.7% of his on-pitch club squad value vs 17.8% for Ronaldo.",
     "insights": [
       {
-        "headline": "Excl. self: Messi played with slightly higher-valued teammates on pitch and in Best XI.",
+        "headline": "Messi played with slightly higher-valued teammates on pitch and in Best XI.",
         "footnote": "*Contemporary market valuation of teammates sharing the pitch on match day (strictly excluding Messi & Ronaldo) plus each season's most-played positional Best XI supporting cast (1 GK, 4 DEF, 3 MID, 2 ATT) from Transfermarkt player valuations & appearances. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Contemporary Teammate Valuation at Match Date (Excl. Self)",
+          "title": "Contemporary Teammate Valuation at Match Date",
           "type": "bar",
           "labels": [
             "Average Value on Pitch (\u20acM)",
@@ -2009,7 +2005,7 @@ window.INSIGHTS_DATA = [
         "hero": false
       },
       {
-        "headline": "Peak teammate values (excl. self) are close, tilting slightly to Messi.",
+        "headline": "Peak teammate values are close, tilting slightly to Messi.",
         "footnote": "*Peak career market value of each teammate (excluding Messi & Ronaldo) with \u226510 shared matches. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Contemporary Player Valuations</a> (Open Data Release Download)",
         "chart": {
           "title": "Teammate Peak Market Value (Excl. Self \u00b7 \u20acM)",
@@ -2054,10 +2050,10 @@ window.INSIGHTS_DATA = [
         "hero": false
       },
       {
-        "headline": "Incl. self: on-pitch team values climbed across European eras before converging.",
-        "footnote": "*Mean contemporary Transfermarkt market value (\u20acM) of all on-pitch club players including Messi and Ronaldo themselves across shared European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "headline": "On-pitch overall team values (incl. Messi/Ronaldo) are largely similar, except in 2018\u201320 when Messi's side surged ahead before both converged downwards.",
+        "footnote": "*Mean contemporary Transfermarkt market value (\u20acM) per player of all on-pitch club players including Messi and Ronaldo themselves across shared European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Average On-Pitch Team Market Value by Season (Incl. Self \u00b7 \u20acM)",
+          "title": "Average On-Pitch Team Market Value per Player by Season (Incl. Self \u00b7 \u20acM)",
           "type": "line",
           "labels": [
             "12-13",
@@ -2121,7 +2117,7 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 74.0,
           "x_title": "Season",
-          "y_title": "Avg Team Value Incl. Self (\u20acM)",
+          "y_title": "Avg Value / Player Incl. Self (\u20acM)",
           "hide_axes": false,
           "show_labels": false
         },
@@ -2134,10 +2130,10 @@ window.INSIGHTS_DATA = [
         "hero": false
       },
       {
-        "headline": "Excl. self: teammate values rose across European eras before converging.",
-        "footnote": "*Mean contemporary Transfermarkt market value (\u20acM) of on-pitch club teammates (excluding Messi & Ronaldo) across shared European club seasons (2012/13\u20132022/23; excludes national-team fixtures and post-Europe MLS / Saudi Pro League moves). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "headline": "Teammate values (excl. Messi/Ronaldo) rose across European eras before converging.",
+        "footnote": "*Mean contemporary Transfermarkt market value (\u20acM) per player of on-pitch club teammates (excluding Messi & Ronaldo) across shared European club seasons (2012/13\u20132022/23; excludes national-team fixtures and post-Europe MLS / Saudi Pro League moves). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Average On-Pitch Teammate Market Value by Season (Excl. Self \u00b7 \u20acM)",
+          "title": "Average On-Pitch Teammate Market Value per Player by Season (Excl. Self \u00b7 \u20acM)",
           "type": "line",
           "labels": [
             "12-13",
@@ -2201,7 +2197,7 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 65.0,
           "x_title": "Season",
-          "y_title": "Avg Teammate Value (\u20acM)",
+          "y_title": "Avg Teammate Value / Player (\u20acM)",
           "hide_axes": false,
           "show_labels": false
         },
