@@ -3190,18 +3190,18 @@
 
     <div class="page-header">
       <div style="flex: 1;">
-        <div class="issue-date-tag">Issue 01 &middot; Interactive Data Story</div>
+        <div class="issue-date-tag">November 2026</div>
         <h1 class="page-title">Messi and Ronaldo: Who Is the Real GOAT?</h1>
         <p class="page-intro">
-          Two decades, 1,915 verified goals, and zero cherry-picked stats. Ask any pub debate, weight your own football philosophy, scrub their careers by season or age, and inspect every chart underneath.
+          These 2 players have captured the hearts of global football fans across two decades, with 1,915 verified goals 'to Agent: add matches, seasons, assists, and as of which date'. Ask any pub debate, weight your own GOAT definition, scrub their careers by season or age, and inspect every chart underneath.
         </p>
 
         <!-- Quick Jump Navigation Pills -->
         <div class="issue-jump-bar" aria-label="Quick section jump">
-          <a href="#quick-insights" class="jump-pill" onclick="jumpToToc('quick-insights', event)">Ask &amp; Mythbuster</a>
+          <a href="#quick-insights" class="jump-pill" onclick="jumpToToc('quick-insights', event)">Mythbuster</a>
           <a href="#defining-your-answer" class="jump-pill" onclick="jumpToToc('defining-your-answer', event)">Your GOAT</a>
           <a href="#career-timemachine" class="jump-pill" onclick="jumpToToc('career-timemachine', event)">Time-Machine</a>
-          <a href="#detail-insights" class="jump-pill" onclick="jumpToToc('detail-insights', event)">5 Chapters</a>
+          <a href="#detail-insights" class="jump-pill" onclick="jumpToToc('detail-insights', event)">Main Analysis</a>
           <a href="#appendix-section" class="jump-pill" onclick="jumpToToc('appendix-section', event)">Appendix</a>
         </div>
       </div>
@@ -3217,7 +3217,7 @@
           <span class="foreword-date">November 2026</span>
         </div>
         <p id="foreword-teaser" class="foreword-lead" style="margin-bottom:10px;font-size:14px;color:#e4e4e7;line-height:1.55;">
-          Growing up in Vietnam, football was everywhere, from the roar of entire neighbourhoods in 2003 to high-school FIFA and IT-lab highlights in England. Full disclosure: neither Messi nor Ronaldo is my favourite player (that belongs to Son Heung-min, Zlatan Ibrahimović, and Thomas Müller), which is why I broke the GOAT debate into verifiable tests to keep bias out.
+          Growing up in Vietnam, football was everywhere, then moved to the UK, the home of the sports, my passion for the art deepened. The game is beautiful due to its balance between individual brilliance and collective efforts. 2 names domninates the landscape in the last 2 decades. Incredible topic to cut through the noises and see what the data is telling us.
         </p>
         <details id="foreword-full-details" class="more-charts-expander" style="margin-top:6px;" ontoggle="const t=document.getElementById('foreword-teaser'); if(t) t.style.display=this.open?'none':'block';">
           <summary id="foreword-toggle-summary" onclick="setTimeout(() => { const d=document.getElementById('foreword-full-details'); const s=document.getElementById('foreword-toggle-summary'); if(d&&s) s.innerHTML = d.open ? 'Hide full author's note &#9652;' : 'Read full author's note (2 min) &#9662;'; }, 0);">Read full author's note (2 min) &#9662;</summary>
@@ -3232,10 +3232,10 @@
               Naturally, when deciding on a topic for my first analytics post, the GOAT debate came to mind immediately. Full disclosure: neither of them is actually my all-time favourite player. That honour belongs to a few: Son Heung-min (Asian pride, stands toe to toe as some of the best forwards in his time), Zlatan Ibrahimović (purely for the outrageous stunts) and Thomas Müller (a guy with zero flashy technique or blistering pace who just wins with his brain). Between Messi and Ronaldo however, I’ll admit I have a stronger admiration toward Messi, which is precisely why I need to be structured to keep personal bias in check.
             </p>
             <p>
-              To tackle this, I leaned on my consulting background by breaking a massive, messy question down into smaller, verifiable statements. That way, we can evaluate each sub-problem objectively.
+              To tackle this, I leaned on my consulting background by breaking a massive, messy question down into smaller, verifiable statements. That way, we can evaluate each sub-problem objectively. And hopefully reach an informed outcome.
             </p>
             <p>
-              At the same time, half the magic of football lies in its subjectivity: the banter, the punditry, and the endless <em>what-ifs</em>. Because both players are phenomenal in completely different systems, you can also weigh the traits that matter most to you below and define your own GOAT.
+              At the same time, half the magic of football lies in its subjectivity: the banter, the punditry, and the endless debates. We are in a sensationalism era where everything is mostly cherry-picked to fit a narrative, but I think we all can be more conscious about what the 'numbers' are vs 'guts' and form our own perspectives. There is no doubt that both players are phenomenal not only in their time but in the overall history of the sport. But they do have very different style of play, and thrive in different systems. At the end of the day, GOAT can still be a subjective question, so I also added a flexibility to fact check and personalise your GOAT answer that fit your philosophy.
             </p>
           </div>
         </details>
@@ -3248,7 +3248,7 @@
     <section class="release-section" id="quick-insights">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('quick-insights')">
         <div>
-          <h2 class="section-heading-lg">Ask Issue 01 &amp; Bust the Myths</h2>
+          <h2 class="section-heading-lg">Mythbusters</h2>
         </div>
         <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
           <button type="button" class="btn-def-tool" id="llm-toggle-btn" onclick="toggleLlmDrawer()" title="Load an advanced open-source LLM in browser">Open-Source LLM &#9662;</button>
@@ -3988,7 +3988,7 @@
     <section class="release-section" id="detail-insights">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('detail-insights')">
         <div>
-          <div class="section-eyebrow">The 5 Chapters</div>
+          <div class="section-eyebrow">Main Analysis</div>
           <h2 class="section-heading-lg">Deep Evidence &amp; Verified Charts</h2>
         </div>
         <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -9080,15 +9080,81 @@ const METRIC_GLOSSARY = [
 
     function openTimemachineHelpDrawer() {
       if (tmTab === 'spatial') {
-        openFrameworkDrawer('extra', 'extra-3');
+        renderUnifiedHelpDrawer({
+          ref: '20-Year Career Explorer · Spatial Evolution',
+          title: 'Spatial Evolution: 21-Season Positional Migration Heatmap (2004–2024)',
+          reliability: {
+            level: 'Medium',
+            coverage: 'StatsBomb Open Data event coordinates and Understat shot-location archives across 2004 to 2024; partial and single-player seasons are explicitly flagged.',
+            why: 'Open-data event coverage is asymmetric across seasons (e.g. fuller Barcelona/La Liga coverage than Real Madrid/Juventus in certain years), so coverage pills mark each season as Both Tracked, Partial, or Untracked.'
+          },
+          definitions: [
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Pitch Centroid (x%, y%):</strong> Mean normalised attacking coordinates on a 100x100 pitch (x = 50% is the halfway line, x = 100% is the opponent goal line).</li>',
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Zone 14 Pocket:</strong> Central attacking zone directly outside the penalty area (66% to 83% length, 30% to 70% width), where primary playmakers operate.</li>',
+            '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Computed from <a href="https://github.com/statsbomb/open-data" target="_blank" rel="noopener noreferrer">StatsBomb Open Data</a>, <a href="https://understat.com/" target="_blank" rel="noopener noreferrer">Understat Shot Archive</a>, and <a href="https://www.transfermarkt.com/" target="_blank" rel="noopener noreferrer">Transfermarkt</a> (<a href="detail.html#analysis-source-matrix">Full Source Matrix</a>).</li>'
+          ],
+          howToRead: [
+            '<li style="margin-bottom: 6px;"><strong>Season Strip &amp; Slider:</strong> Green pills mean both players have tracked coordinates; amber means single-player or partial; grey means untracked (0 events).</li>',
+            '<li style="margin-bottom: 6px;"><strong>Contours &amp; Centroids:</strong> Glowing heat clouds show touch/shot density; the solid marker marks the season centroid for Messi (<span style="color:#38bdf8;">blue</span>) and Ronaldo (<span style="color:#fb923c;">orange</span>).</li>',
+            '<li><strong>View Toggles:</strong> Switch between <em>Dual Overlay</em>, <em>Messi Only</em>, and <em>Ronaldo Only</em>, or press <em>Play 2004–2024</em> to animate their positional drift.</li>'
+          ],
+          implications: [
+            `<li style="margin-bottom: 6px;">Messi migrated inward from the right touchline into Zone 14 and the right half-space, becoming his team's central creative hub.</li>`,
+            '<li>Ronaldo migrated from a wide touchline winger at Manchester United into a central penalty-box poacher at Real Madrid and Juventus.</li>'
+          ]
+        });
         return;
       }
       if (tmTab === 'dribble') {
-        openFrameworkDrawer('extra', 'extra-5');
+        renderUnifiedHelpDrawer({
+          ref: '20-Year Career Explorer · Dribble Trajectories',
+          title: 'Dribble Trajectories, Vector Directions & Take-On Efficiency (2004–2024)',
+          reliability: {
+            level: 'Medium',
+            coverage: '15+ consecutive Opta European seasons for completed dribbles and per-90 rates, paired with supplementary StatsBomb Open Data carry vectors where available.',
+            why: 'Opta seasonal take-on totals meet High reliability, while pitch carry arrows rely on open-data match samples that have fewer Ronaldo fixtures in certain years (flagged on the pitch canvas).'
+          },
+          definitions: [
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Completed Dribbles / 90:</strong> Opta successful 1v1 take-ons past an opponent per 90 minutes played.</li>',
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Progressive Carry &amp; Burst Length:</strong> Metres carried toward the opponent goal per 90 minutes and average single-carry length (metres).</li>',
+            '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Primary totals from <a href="https://www.messivsronaldo.app/detailed-stats/successful-dribbles/" target="_blank" rel="noopener noreferrer">Opta Dribbling Telemetry</a> and <a href="https://www.transfermarkt.com/" target="_blank" rel="noopener noreferrer">Transfermarkt</a>; supplementary carry vectors from <a href="https://github.com/statsbomb/open-data" target="_blank" rel="noopener noreferrer">StatsBomb Open Data</a> (<a href="detail.html#analysis-source-matrix">Full Source Matrix</a>).</li>'
+          ],
+          howToRead: [
+            '<li style="margin-bottom: 6px;"><strong>Pitch Vector Arrows:</strong> Each arrow runs from carry start to end (attacking left to right). Solid arrows = won take-on; dashed arrows = tackled.</li>',
+            '<li style="margin-bottom: 6px;"><strong>8-Axis Directional Compass:</strong> Radar chart on the right shows carry direction bias (0 deg = straight toward goal; 45 deg / 315 deg = cutting inside).</li>',
+            '<li><strong>Filters &amp; Scrubber:</strong> Filter by <em>Dual Vectors / Messi / Ronaldo</em> and <em>All / Won / Tackled</em>, or scrub across 2004 to 2024.</li>'
+          ],
+          implications: [
+            `<li style="margin-bottom: 6px;">Messi's carries are high-frequency, short-burst slaloms (approx. 8m) cutting inside into Zone 14 at roughly double Ronaldo's per-90 volume.</li>`,
+            '<li>Ronaldo averaged longer vertical channel bursts (approx. 13m+) in his winger prime before transitioning to a lower-carry box finisher.</li>'
+          ]
+        });
         return;
       }
       if (tmTab === 'virtual') {
-        openFrameworkDrawer('extra', 'extra-4');
+        renderUnifiedHelpDrawer({
+          ref: '20-Year Career Explorer · Virtual Arena',
+          title: 'The Virtual Arena: 20 Years of FIFA, PES & Football Manager Ratings',
+          reliability: {
+            level: 'High',
+            coverage: '18 EA Sports FIFA/FC editions (FIFA 07 to EA FC 24), 16 Konami PES/eFootball editions (PES 5 to eFootball 2022), and 4 Football Manager editions (FM 08, 19, 20, 21).',
+            why: '100% parsed from archived primary scouting databases with exact edition-by-edition attribute parity and zero synthetic interpolation.'
+          },
+          definitions: [
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">6-Axis Face Radars:</strong> Standardised scouting profiles across Pace/Speed, Shooting/Finishing, Passing, Dribbling, Defence, and Physicality.</li>',
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Deep Sub-Attributes:</strong> Expandable drawers reveal all 29 FIFA in-game stats, 16 PES sub-ratings, and 3-radar Football Manager splits (Technical, Mental, Physical).</li>',
+            '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Parsed from <a href="https://sofifa.com/" target="_blank" rel="noopener noreferrer">SoFIFA / EA Sports Archives</a>, <a href="https://www.pesmaster.com/" target="_blank" rel="noopener noreferrer">PESMaster</a>, and <a href="https://fmdataba.com/" target="_blank" rel="noopener noreferrer">FMDataBase</a> (<a href="detail.html#analysis-source-matrix">Full Source Matrix</a>).</li>'
+          ],
+          howToRead: [
+            '<li style="margin-bottom: 6px;"><strong>Game Tabs:</strong> Switch between <em>EA Sports FIFA / FC</em>, <em>Konami PES / eFootball</em>, and <em>Football Manager Scouting</em>.</li>',
+            '<li style="margin-bottom: 6px;"><strong>Radar &amp; Scoreboard:</strong> Larger polygon area indicates broader all-round scouting grades (Messi in <span style="color:#38bdf8;">blue</span>, Ronaldo in <span style="color:#fb923c;">orange</span>).</li>',
+            '<li><strong>Animate &amp; Inspect:</strong> Scrub any edition or press <em>Animate</em> to watch how independent scouts tracked their peak and late-career shifts.</li>'
+          ],
+          implications: [
+            '<li style="margin-bottom: 6px;">Independent video-game scouting teams converge with match telemetry: Messi consistently leads dribbling, vision, and passing; Ronaldo leads pace, jumping, and physicality.</li>',
+            '<li>In Football Manager Mental and Technical attributes, Messi holds higher Creativity/Vision while Ronaldo holds higher Off-the-Ball and Heading grades.</li>'
+          ]
+        });
         return;
       }
       renderUnifiedHelpDrawer({
