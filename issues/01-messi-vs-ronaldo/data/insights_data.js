@@ -1832,10 +1832,10 @@ window.INSIGHTS_DATA = [
         "hero": true
       },
       {
-        "headline": "Messi shared the pitch with nearly two \u20ac70M+ teammates per match, compared with just over one for Ronaldo.",
+        "headline": "Messi shared the pitch with nearly 2 more \u20ac70M+ teammates per every 3 matches compared to Ronaldo.",
         "footnote": "*Mean number of appearing on-pitch teammates valued at \u2265\u20ac70M at match date per fixture (strictly excluding Messi & Ronaldo; Messi N=521, Ronaldo N=476) across European club seasons (2012/13\u20132022/23). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Average On-Pitch Teammates Valued \u2265\u20ac70M per Match (Excl. Self)",
+          "title": "Average On-Pitch Teammates Valued \u2265\u20ac70M per Match",
           "type": "bar",
           "labels": [
             "\u2265\u20ac70M Teammates / Match"
@@ -2047,7 +2047,7 @@ window.INSIGHTS_DATA = [
         "headline": "Peak teammate values are close, tilting slightly to Messi.",
         "footnote": "*Peak career market value of each teammate (excluding Messi & Ronaldo) with \u226510 shared matches. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Contemporary Player Valuations</a> (Open Data Release Download)",
         "chart": {
-          "title": "Teammate Peak Market Value (Excl. Self \u00b7 \u20acM)",
+          "title": "Teammate Peak Market Value (\u20acM)",
           "type": "bar",
           "labels": [
             "Average (\u226510 shared matches)",
@@ -2172,7 +2172,7 @@ window.INSIGHTS_DATA = [
         "headline": "Teammate values (excl. Messi/Ronaldo) rose across European eras before converging.",
         "footnote": "*Mean matchday sum of contemporary Transfermarkt market values (\u20acM) across on-pitch club teammates excluding Messi and Ronaldo (2012/13\u20132022/23; excludes national-team fixtures and post-Europe moves). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
-          "title": "Total On-Pitch Teammate Market Value by Season (Excl. Self \u00b7 \u20acM)",
+          "title": "Total On-Pitch Teammate Market Value by Season (\u20acM)",
           "type": "line",
           "labels": [
             "12-13",
@@ -2236,7 +2236,7 @@ window.INSIGHTS_DATA = [
           "y_min": 0,
           "y_max": 830.0,
           "x_title": "Season",
-          "y_title": "Total Teammate Value Excl. Self (\u20acM)",
+          "y_title": "Total Teammate Value (\u20acM)",
           "hide_axes": false,
           "show_labels": false
         },
@@ -2253,7 +2253,7 @@ window.INSIGHTS_DATA = [
         "footnote": "*Top 3 highest-valued teammates (excluding Messi & Ronaldo) selected from each season's most-played positional Best XI (1 GK, 4 DEF, 3 MID, 2 ATT) by minutes played in Transfermarkt appearances. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Historical Market Valuations</a> (Open Data Release Download) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
         "chart": {
           "type": "table",
-          "title": "Top 3 Most-Valued Teammates in Best XI Played With Each Season (Excl. Self \u00b7 2012/13\u20132022/23)",
+          "title": "Top 3 Most-Valued Teammates in Best XI Played With Each Season (2012/13\u20132022/23)",
           "columns": [
             "Season",
             "Lionel Messi \u2014 Top 3 Best XI Teammates",
@@ -2408,7 +2408,7 @@ window.INSIGHTS_DATA = [
     ],
     "leader": "messi",
     "leader_badge": "Messi +\u20ac4.3M Teammate Value",
-    "answer": "Excl. self: Messi had slightly higher-valued teammates & accounted for a slightly larger share of club squad value.",
+    "answer": "Messi had slightly higher-valued teammates & accounted for a slightly larger share of club squad value.",
     "metric_tags": [
       [
         "messi",
@@ -2440,7 +2440,7 @@ window.INSIGHTS_DATA = [
     "question": "Who scores more goals across career volume and matched ages?",
     "myth": "Ronaldo has the most career goals, so he is the outright higher-volume goalscorer.",
     "insight_badge": "Ronaldo 979 vs Messi 936 gross; Messi ahead at 22 of 22 shared age marks",
-    "summary": "Ronaldo leads gross senior goals 979-936 and official goals 957-881. He out-scored Messi in 16 of 25 charted campaigns (Messi 9; 2 campaigns pre-date Messi's debut). Aligned by age, Messi's cumulative tally was ahead at 22 of 22 age marks from 18 to 39 (936 vs 917 by age 39).",
+    "summary": "Ronaldo leads gross senior goals 979-936 and official goals 957-881. Across 23 shared seasons since Messi's 2004-05 debut, Ronaldo out-scored Messi in 14 campaigns vs Messi's 9 (2 earlier campaigns pre-date Messi's debut). Aligned by age, Messi's cumulative tally was ahead at 22 of 22 age marks from 18 to 39 (936 vs 917 by age 39).",
     "insights": [
       {
         "headline": "Ronaldo leads gross and official senior goals by a narrow career margin.",
@@ -2690,14 +2690,12 @@ window.INSIGHTS_DATA = [
         "hero": false
       },
       {
-        "headline": "Ronaldo out-scored Messi in more seasons, aided by earlier debut and late-career volume.",
-        "footnote": "*Bar = Messi goals - Ronaldo goals in that season. Source: <a href=\"https://www.transfermarkt.com/lionel-messi/alletore/spieler/28003\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Official Goal Logs & International Results Archive (2002\u20132026; N=1,915 senior goals)</a> (Direct Web Scrape & Public Archive)",
+        "headline": "Across 23 shared seasons since Messi's debut, Ronaldo led 14 campaigns vs Messi's 9, while Messi posted the larger peak margins.",
+        "footnote": "*Bar = Messi goals - Ronaldo goals in each shared senior season from Messi's 2004-05 debut onwards (excludes 2 pre-debut seasons). Source: <a href=\"https://www.transfermarkt.com/lionel-messi/alletore/spieler/28003\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Official Goal Logs & International Results Archive (2002\u20132026; N=1,915 senior goals)</a> (Direct Web Scrape & Public Archive)",
         "chart": {
           "title": "Season Goal Difference (Messi - Ronaldo)",
           "type": "bar",
           "labels": [
-            "02-03",
-            "03-04",
             "04-05",
             "05-06",
             "06-07",
@@ -2731,8 +2729,6 @@ window.INSIGHTS_DATA = [
                 0,
                 0,
                 0,
-                0,
-                0,
                 15,
                 13,
                 0,
@@ -2759,8 +2755,6 @@ window.INSIGHTS_DATA = [
             {
               "label": "Ronaldo Leads (-)",
               "data": [
-                -5,
-                -8,
                 -15,
                 -4,
                 -7,
@@ -2799,8 +2793,6 @@ window.INSIGHTS_DATA = [
         "lead_sub_chart": {
           "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
           "labels": [
-            "02-03",
-            "03-04",
             "04-05",
             "05-06",
             "06-07",
@@ -2830,8 +2822,6 @@ window.INSIGHTS_DATA = [
             0,
             0,
             0,
-            0,
-            0,
             1,
             2,
             2,
@@ -2857,29 +2847,27 @@ window.INSIGHTS_DATA = [
             -2,
             -3,
             -4,
+            -4,
+            -4,
+            -5,
+            -5,
             -5,
             -6,
-            -6,
-            -6,
-            -7,
-            -7,
             -7,
             -8,
+            -8,
+            -9,
             -9,
             -10,
-            -10,
             -11,
-            -11,
+            -12,
             -12,
             -13,
             -14,
             -14,
-            -15,
-            -16,
-            -16,
-            -16
+            -14
           ],
-          "y_min": -17,
+          "y_min": -15,
           "y_max": 10,
           "unit": "Seasons Led"
         },
@@ -3216,7 +3204,7 @@ window.INSIGHTS_DATA = [
     ],
     "leader": "ronaldo",
     "leader_badge": "Ronaldo +43 Goals",
-    "answer": "Ronaldo: higher gross & official goal totals across more seasons vs Messi: ahead at every shared biological age.",
+    "answer": "On pure volume, Ronaldo wins with higher gross goal totals. But when normalised by age, Messi is actually ahead at every shared biological age.",
     "metric_tags": [
       [
         "ronaldo",
