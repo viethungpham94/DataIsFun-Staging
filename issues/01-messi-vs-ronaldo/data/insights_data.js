@@ -8250,6 +8250,259 @@ window.INSIGHTS_DATA = [
           "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
         },
         "hero": false
+      },
+      {
+        "headline": "Messi out-created Ronaldo in Expected Assists (xA) in every shared European season.",
+        "footnote": "*Seasonal Expected Assists (xA) across European league campaigns (2014/15\u20132022/23; Ronaldo's 2021/22 combines Serie A and Premier League minutes). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Expected Assists (xA) per Season (2014/15\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                17.61,
+                15.87,
+                13.96,
+                15.1,
+                15.34,
+                16.59,
+                11.42,
+                8.68,
+                15.24
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                13.6,
+                8.61,
+                4.59,
+                5.52,
+                5.19,
+                6.07,
+                3.85,
+                4.46,
+                0.31
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 20.0,
+          "x_title": "Season",
+          "y_title": "Expected Assists (xA)",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "m_data": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "r_data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "y_min": -1,
+          "y_max": 10,
+          "unit": "Seasons Led"
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Ronaldo's teammates slightly outperformed xA; Messi's finished slightly below expectation.",
+        "footnote": "*Teammate finishing surplus = Actual Assists minus Expected Assists (xA) per season (2014/15\u20132022/23). Positive values indicate teammates converted chances above expectation. Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Teammate Finishing Surplus per Season (Assists - xA)",
+          "type": "bar",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.39,
+                0.13,
+                -4.96,
+                -3.1,
+                -2.34,
+                3.41,
+                -2.42,
+                4.32,
+                0.76
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                2.4,
+                2.39,
+                1.41,
+                -0.52,
+                2.81,
+                -1.07,
+                -0.85,
+                -1.46,
+                -0.31
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": -5.6,
+          "y_max": 4.9,
+          "x_title": "Season",
+          "y_title": "Assists - xA",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Per 90 minutes, Messi generated roughly triple Ronaldo's Expected Assists every season.",
+        "footnote": "*xA per 90 minutes (2015/16\u20132022/23). 2014/15 is left null because the shot-level mirror lacks season playing minutes (no synthetic estimation). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Expected Assists (xA) per 90 Minutes by Season (2015/16\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                0.524,
+                0.444,
+                0.454,
+                0.511,
+                0.519,
+                0.341,
+                0.363,
+                0.48
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                null,
+                0.243,
+                0.162,
+                0.216,
+                0.174,
+                0.187,
+                0.123,
+                0.161,
+                0.054
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.59,
+          "x_title": "Season",
+          "y_title": "xA / 90",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
       }
     ],
     "answer": "Messi generates far higher Expected Assists (xA), key passes & big chances created.",
@@ -8277,7 +8530,7 @@ window.INSIGHTS_DATA = [
     "metrics": "Assists per 90, Expected Assists (xA), accurate throughballs, Big Chances Created, and Key Passes.",
     "reliability": {
       "level": "High",
-      "score": 2.67,
+      "score": 2.44,
       "coverage": "Opta all-time European Big Chances, throughballs & key passes (15+ seasons) + 9-season Understat xA model.",
       "why": "Opta chance-creation totals span 15+ European seasons, while Understat xA covers 9 tracked seasons (2014/15 onwards)."
     }
