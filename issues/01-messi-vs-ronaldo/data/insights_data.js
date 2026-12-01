@@ -1,6 +1,6 @@
 window.INSIGHTS_DATA = [
   {
-    "id": "q0_1",
+    "id": "q1_1",
     "chapter": 0,
     "question": "Who operated in which pitch zones and starting roles over their careers?",
     "myth": "Both were simply forwards judged by the same positional baseline throughout their careers.",
@@ -882,11 +882,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +139 CF Starts"
       ]
     ],
-    "ref": "0.0.1",
-    "cat_num": "0.0",
+    "ref": "1.1",
+    "cat_num": "1.0",
     "cat_title": "Context Setting: Operating Zones, Tactical Roles & Team Style",
-    "pillar_num": "0.0",
-    "pillar_title": "Context Setting (Tactical Baseline)",
+    "pillar_num": "1.0",
+    "pillar_title": "Context Setting",
     "who_is": "Operated in which pitch zones and starting roles over their careers?",
     "define_by": "Seasonal average normalised on-ball coordinates (centroid_x, centroid_y) and match-by-match tactical role indicated.",
     "metrics": "On-ball centroid trajectory (50%\u2013100%), career appearances by tactical role, by season.",
@@ -898,7 +898,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q0_2",
+    "id": "q1_2",
     "chapter": 0,
     "question": "Who played in more possession-dominant or direct counter-attacking teams?",
     "myth": "Both played in identical ultra-dominant teams with the same possession, pass volume, and defensive cushion.",
@@ -1763,11 +1763,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +1.9% Fast-Break Shots"
       ]
     ],
-    "ref": "0.0.2",
-    "cat_num": "0.0",
+    "ref": "1.2",
+    "cat_num": "1.0",
     "cat_title": "Context Setting: Operating Zones, Tactical Roles & Team Style",
-    "pillar_num": "0.0",
-    "pillar_title": "Context Setting (Tactical Baseline)",
+    "pillar_num": "1.0",
+    "pillar_title": "Context Setting",
     "who_is": "Played in more possession-dominant or direct counter-attacking teams?",
     "define_by": "Team passing volume relative to opponents, team goals scored versus conceded per match across 25 seasons, and tactical style indicators distinguishing possession control from vertical counter-attacking transitions.",
     "metrics": "Team vs opponent passes per match, team pass share (%), team goals scored vs conceded per match, vertical carry directness (%), progressive pass ratio (%), attacking-third touch share (%), and fast-break shot share (%).",
@@ -1779,7 +1779,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q0_3",
+    "id": "q1_3",
     "chapter": 0,
     "question": "Who played alongside higher-valued teammates and against stronger squads?",
     "myth": "One superstar carried an ordinary squad while the other played in a vastly superior galactico team.",
@@ -2419,11 +2419,11 @@ window.INSIGHTS_DATA = [
         "Messi +2.9% Own Squad Share"
       ]
     ],
-    "ref": "0.0.3",
-    "cat_num": "0.0",
+    "ref": "1.3",
+    "cat_num": "1.0",
     "cat_title": "Context Setting: Operating Zones, Tactical Roles & Team Style",
-    "pillar_num": "0.0",
-    "pillar_title": "Context Setting (Tactical Baseline)",
+    "pillar_num": "1.0",
+    "pillar_title": "Context Setting",
     "who_is": "Played alongside higher-valued teammates and against stronger squads?",
     "define_by": "Contemporary match-date market value of the overall on-pitch team (including self) and supporting cast (excluding Messi and Ronaldo), each player's % contribution to squad value, the Top 3 most-valued Best XI teammates played with each season, and average opponent on-pitch squad market value faced by season.",
     "metrics": "Overall team value incl. self (\u20acM), supporting cast market value excl. self (\u20acM), player % contribution to squad value, seasonal Top 3 Best XI teammates table, and average opponent squad value faced (\u20acM).",
@@ -2435,7 +2435,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q1",
+    "id": "q2_1_1",
     "chapter": 1,
     "question": "Who scores more goals across career volume and matched ages?",
     "myth": "Ronaldo has the most career goals, so he is the outright higher-volume goalscorer.",
@@ -2880,7 +2880,7 @@ window.INSIGHTS_DATA = [
         "hero": false
       },
       {
-        "headline": "By biological age, Messi peaked earlier and higher; Ronaldo peaked slightly later.",
+        "headline": "By biological age, Messi peaked earlier and higher; Ronaldo however maintains incredible consistency even as he aged.",
         "footnote": "*Goals scored while the player was each integer age (age at match date). Source: <a href=\"https://www.transfermarkt.com/lionel-messi/alletore/spieler/28003\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Official Goal Logs & International Results Archive (2002\u20132026; N=1,915 senior goals)</a> (Direct Web Scrape & Public Archive)",
         "chart": {
           "title": "Goals Scored at Each Biological Age",
@@ -3219,11 +3219,11 @@ window.INSIGHTS_DATA = [
         "Messi +19 Goals (Age 39)"
       ]
     ],
-    "ref": "1.1.1",
-    "cat_num": "1.1",
-    "cat_title": "Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
+    "ref": "2.1.1",
+    "cat_num": "2.1",
+    "cat_title": "Goalscoring Mastery (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
     "who_is": "Scores more goals across career volume and matched ages?",
     "define_by": "Total career senior goals (gross and official FIFA-aligned competitions), peak seasonal output, and cumulative goals at identical biological ages.",
     "metrics": "Gross senior goals, official FIFA goals, seasonal peaks, and same-age cumulative goal pace.",
@@ -3235,7 +3235,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q2",
+    "id": "q2_1_2",
     "chapter": 1,
     "question": "Who finishes more efficiently relative to shot difficulty and hat-tricks?",
     "myth": "High goal tallies are just a matter of taking more shots.",
@@ -4389,7 +4389,7 @@ window.INSIGHTS_DATA = [
     ],
     "leader": "messi",
     "leader_badge": "Messi +2.80% Shot Conv",
-    "answer": "Messi: higher shot conversion & xG outperformance vs Ronaldo: more hat-trick matches (Messi leads non-penalty hat-tricks).",
+    "answer": "On pure effectiveness, Messi has higher shot conversion, xG outperformance, and more non-penalty hat-tricks.",
     "metric_tags": [
       [
         "messi",
@@ -4404,11 +4404,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +308 Shots"
       ]
     ],
-    "ref": "1.1.2",
-    "cat_num": "1.1",
-    "cat_title": "Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
+    "ref": "2.1.2",
+    "cat_num": "2.1",
+    "cat_title": "Goalscoring Mastery (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
     "who_is": "Finishes more efficiently relative to shot difficulty and hat-tricks?",
     "define_by": "Converting scoring opportunities into goals above Expected Goals (xG) benchmarks, minimising shots required per goal scored, and producing multi-goal outbursts (hat-tricks, pokers, manitas).",
     "metrics": "Cumulative xG outperformance, shot conversion rate, club & country goals/match, low-xG screamers, and multi-goal match feats.",
@@ -4420,7 +4420,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q3",
+    "id": "q2_1_3",
     "chapter": 1,
     "question": "Who scores a wider variety of goals across body parts, zones, and set pieces?",
     "myth": "Ronaldo is the more complete all-round scorer.",
@@ -6146,7 +6146,7 @@ window.INSIGHTS_DATA = [
     ],
     "leader": "ronaldo",
     "leader_badge": "Ronaldo +103 Headers",
-    "answer": "Ronaldo: headers, weak foot & penalties vs Messi: strong foot, direct free kicks & open-play outside-box strikes.",
+    "answer": "On goal variety, Ronaldo: headers, weak foot & penalties vs Messi: strong foot, direct free kicks & open-play outside-box strikes.",
     "metric_tags": [
       [
         "ronaldo",
@@ -6165,11 +6165,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +67 Penalties"
       ]
     ],
-    "ref": "1.1.3",
-    "cat_num": "1.1",
-    "cat_title": "Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
+    "ref": "2.1.3",
+    "cat_num": "2.1",
+    "cat_title": "Goalscoring Mastery (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
     "who_is": "Scores a wider variety of goals across body parts, zones, and set pieces?",
     "define_by": "Distribution of goals across left foot, right foot, headers, inside vs outside the box, direct free kicks, and penalties.",
     "metrics": "Body parts, scoring zones, non-penalty vs penalty totals, goal creation mix, top assister concentration, and set-piece conversion.",
@@ -6181,7 +6181,4598 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q1_4_team",
+    "id": "q2_2_1",
+    "chapter": 2,
+    "question": "Who produces more total career assists and multi-assist match feats?",
+    "myth": "Ronaldo matches Messi's creative output once longevity is accounted for.",
+    "insight_badge": "Assists: Messi 467 vs Ronaldo 307",
+    "summary": "Messi has 467 senior assists (444 official) vs Ronaldo's 307 (295 official). Messi out-assisted Ronaldo in 18 charted seasons, Ronaldo in 5. Peaks: 36 (2011-12) vs 24 (2006-07).",
+    "insights": [
+      {
+        "headline": "Messi holds a decisive lead in gross and official career assists.",
+        "footnote": "*Official excludes friendlies. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Senior Assists: Gross vs Official",
+          "type": "bar",
+          "labels": [
+            "Gross Senior Assists",
+            "Official Competitive"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                467,
+                444
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                307,
+                295
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 530.0,
+          "x_title": "Scope",
+          "y_title": "Assists",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi led most shared seasons and routinely cleared Top-10 European creators.",
+        "footnote": "*Season = Aug-Jul. Dashed benchmarks (2012/13\u20132025/26): Transfermarkt Top-10 attackers/midfielders avg & 90th percentile assists in club competitions (N=2,070\u20132,278 players/season with >=900 mins). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Senior Assists per Season",
+          "type": "line",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                null,
+                0,
+                9,
+                5,
+                19,
+                21,
+                13,
+                33,
+                36,
+                20,
+                17,
+                35,
+                28,
+                22,
+                23,
+                23,
+                27,
+                20,
+                17,
+                26,
+                17,
+                15,
+                30,
+                11
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                6,
+                11,
+                15,
+                10,
+                24,
+                10,
+                12,
+                14,
+                20,
+                18,
+                16,
+                20,
+                23,
+                17,
+                14,
+                11,
+                14,
+                9,
+                7,
+                5,
+                5,
+                16,
+                5,
+                5,
+                0
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Att/Mid Avg (Club)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                22.7,
+                19.3,
+                22.2,
+                22.7,
+                21.8,
+                19.6,
+                20.0,
+                22.2,
+                19.0,
+                20.3,
+                20.1,
+                18.9,
+                20.2,
+                21.6,
+                null
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Att/Mid (N=2,070\u20132,278/yr)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                8.0,
+                8.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                7.0,
+                null
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 41.0,
+          "x_title": "Season",
+          "y_title": "Assists",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Seasons Leading (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "m_data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "r_data": [
+            0,
+            0,
+            -1,
+            -2,
+            -3,
+            -3,
+            -3,
+            -4,
+            -4,
+            -4,
+            -4,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5
+          ],
+          "y_min": -6,
+          "y_max": 19,
+          "unit": "Seasons Led"
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi pulled away in cumulative assists from early in their careers.",
+        "footnote": "Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Cumulative Senior Assists",
+          "type": "line",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                null,
+                0,
+                9,
+                14,
+                33,
+                54,
+                67,
+                100,
+                136,
+                156,
+                173,
+                208,
+                236,
+                258,
+                281,
+                304,
+                331,
+                351,
+                368,
+                394,
+                411,
+                426,
+                456,
+                467
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                6,
+                17,
+                32,
+                42,
+                66,
+                76,
+                88,
+                102,
+                122,
+                140,
+                156,
+                176,
+                199,
+                216,
+                230,
+                241,
+                255,
+                264,
+                271,
+                276,
+                281,
+                297,
+                302,
+                307,
+                307
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 530.0,
+          "x_title": "Season",
+          "y_title": "Assists",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi dominates league assists; Ronaldo edges Champions League assists.",
+        "footnote": "*Official competitions; friendlies excluded from the international column. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Assists by Competition",
+          "type": "bar",
+          "labels": [
+            "League",
+            "Champions League",
+            "Domestic & Other Cups",
+            "International (official)"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                289,
+                45,
+                64,
+                46
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                187,
+                50,
+                25,
+                33
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 330.0,
+          "x_title": "Competition",
+          "y_title": "Assists",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi: 2\u00d7+ multi-assist matches and 3\u00d7 assist hat-tricks.",
+        "footnote": "*Senior club and international matches with assist tracking from Transfermarkt match performance logs. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Multi-Assist Matches & Single-Game Feats",
+          "type": "bar",
+          "labels": [
+            "Matches with >=2 Assists",
+            "Hat-tricks of Assists (>=3)",
+            "Max Assists in Single Game"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                85,
+                12,
+                5
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                37,
+                4,
+                4
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 96.0,
+          "x_title": "Metric",
+          "y_title": "Count",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      }
+    ],
+    "leader": "messi",
+    "leader_badge": "Messi +160 Assists",
+    "answer": "Messi leads decisively in career assists, assist rate & seasons out-assisting Ronaldo.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +160 Assists"
+      ],
+      [
+        "messi",
+        "Messi +149 Official Assists"
+      ],
+      [
+        "messi",
+        "Messi +13 Assist Seasons"
+      ]
+    ],
+    "ref": "2.2.1",
+    "cat_num": "2.2",
+    "cat_title": "Playmaking & Passing (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Produces more total career assists and multi-assist match feats?",
+    "define_by": "All-time career assists across gross senior fixtures and official competitions, seasonal assist totals, competition splits, and multi-assist match outbursts.",
+    "metrics": "Gross & official career assists, seasonal assists, competition splits (League, UCL, International), and 2+ / 3+ assist matches.",
+    "reliability": {
+      "level": "High",
+      "score": 3.0,
+      "coverage": "Complete 25-season senior career assist logs (774 assists across Transfermarkt & official competition records).",
+      "why": "100% full-career coverage across gross, official, competition, and multi-assist match records."
+    }
+  },
+  {
+    "id": "q2_2_2",
+    "chapter": 2,
+    "leader": "messi",
+    "leader_badge": "Messi +77.78 xA",
+    "question": "Who generates higher chance-creation efficiency and creative pass quality?",
+    "myth": "Ronaldo creates as many chances as Messi.",
+    "insight_badge": "Expected Assists (xA): Messi 129.86 vs Ronaldo 52.08",
+    "summary": "In Understat's 9-season predictive xA model (2014-2023), Messi generated 129.86 expected assists (delivering 128.0 actual assists) vs Ronaldo's 52.08 xA (57.0 actual assists) \u2014 producing 2.5x more creative expected assists. In Opta telemetry since 2009/10, Messi created 419 big chances vs 179 (2.3x) and delivered 505 defence-splitting throughballs vs 81 (6.2x).",
+    "insights": [
+      {
+        "headline": "Messi averages nearly double Ronaldo's assists per 90 minutes.",
+        "footnote": "*European club & continental appearances with minutes (529 Messi, 485 Ronaldo). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "Assists per 90 (European Club Sample)",
+          "type": "bar",
+          "labels": [
+            "Assists per 90"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.45
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.25
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.51,
+          "x_title": "Sample",
+          "y_title": "A/90",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi generated 2\u00d7+ Ronaldo's Expected Assists (xA); both matched xA.",
+        "footnote": "*Understat predictive shot-assist model across European league campaigns (2014-2023). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "9-Season Expected Assists (xA) & Actual Assists \u2014 Understat Model",
+          "type": "bar",
+          "labels": [
+            "Expected Assists (xA)",
+            "Actual Assists Delivered"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                129.86,
+                128.0
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                52.08,
+                57.0
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 150.0,
+          "x_title": "Playmaking Metric",
+          "y_title": "Assists / xA",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi: 2\u00d7+ Big Chances and 6\u00d7+ accurate throughballs.",
+        "footnote": "*Opta event telemetry across European League & UEFA Champions League fixtures. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Creative Quality Metrics (Opta All-Time)",
+          "type": "bar",
+          "labels": [
+            "Big Chances Created",
+            "Defence-Splitting Throughballs"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                419,
+                505
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                179,
+                81
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 570.0,
+          "x_title": "Playmaking Metric",
+          "y_title": "Count",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15+ European seasons of Opta chance-creation tracking.",
+          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi delivered 6\u00d7+ more accurate throughballs across Europe.",
+        "footnote": "*Opta event telemetry across European league and UEFA Champions League fixtures since 2009/10. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Accurate Defence-Splitting Throughballs (Opta)",
+          "type": "bar",
+          "labels": [
+            "Combined (League + UCL)",
+            "Domestic Leagues",
+            "UEFA Champions League"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                505,
+                413,
+                92
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                81,
+                67,
+                14
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 570.0,
+          "x_title": "Competition Tier",
+          "y_title": "Throughballs",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15+ European seasons of Opta chance-creation tracking.",
+          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi created 2\u00d7+ more Big Chances in European club play.",
+        "footnote": "*Opta definition: clear-cut opportunity where a player is reasonably expected to score. Tracked since 2010/11. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Big Chances Created (Opta)",
+          "type": "bar",
+          "labels": [
+            "Combined (League + UCL)",
+            "Domestic Leagues",
+            "UEFA Champions League"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                419,
+                342,
+                77
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                179,
+                134,
+                45
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 470.0,
+          "x_title": "Competition Tier",
+          "y_title": "Big Chances Created",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15+ European seasons of Opta chance-creation tracking.",
+          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi delivered far more key passes across European competition.",
+        "footnote": "*Final pass leading directly to a teammate shot attempt. Opta telemetry since 2009/10. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Key Passes Delivered (Opta)",
+          "type": "bar",
+          "labels": [
+            "Combined (League + UCL)",
+            "Domestic Leagues",
+            "UEFA Champions League"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                1544,
+                1253,
+                291
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                890,
+                677,
+                213
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1800.0,
+          "x_title": "Competition Tier",
+          "y_title": "Key Passes",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15+ European seasons of Opta chance-creation tracking.",
+          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi out-created Ronaldo in Expected Assists (xA) in every shared European season.",
+        "footnote": "*Seasonal Expected Assists (xA) across European league campaigns (2014/15\u20132022/23; Ronaldo's 2021/22 combines Serie A and Premier League minutes). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Expected Assists (xA) per Season (2014/15\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                17.61,
+                15.87,
+                13.96,
+                15.1,
+                15.34,
+                16.59,
+                11.42,
+                8.68,
+                15.24
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                13.6,
+                8.61,
+                4.59,
+                5.52,
+                5.19,
+                6.07,
+                3.85,
+                4.46,
+                0.31
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 20.0,
+          "x_title": "Season",
+          "y_title": "Expected Assists (xA)",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "m_data": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "r_data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "y_min": -1,
+          "y_max": 10,
+          "unit": "Seasons Led"
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Ronaldo's teammates slightly outperformed xA; Messi's finished slightly below expectation.",
+        "footnote": "*Teammate finishing surplus = Actual Assists minus Expected Assists (xA) per season (2014/15\u20132022/23). Positive values indicate teammates converted chances above expectation. Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Teammate Finishing Surplus per Season (Assists - xA)",
+          "type": "bar",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.39,
+                0.13,
+                -4.96,
+                -3.1,
+                -2.34,
+                3.41,
+                -2.42,
+                4.32,
+                0.76
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                2.4,
+                2.39,
+                1.41,
+                -0.52,
+                2.81,
+                -1.07,
+                -0.85,
+                -1.46,
+                -0.31
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": -5.6,
+          "y_max": 4.9,
+          "x_title": "Season",
+          "y_title": "Assists - xA",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Per 90 minutes, Messi generated roughly triple Ronaldo's Expected Assists every season.",
+        "footnote": "*xA per 90 minutes (2015/16\u20132022/23). 2014/15 is left null because the shot-level mirror lacks season playing minutes (no synthetic estimation). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
+        "chart": {
+          "title": "Expected Assists (xA) per 90 Minutes by Season (2015/16\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                0.524,
+                0.444,
+                0.454,
+                0.511,
+                0.519,
+                0.341,
+                0.363,
+                0.48
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                null,
+                0.243,
+                0.162,
+                0.216,
+                0.174,
+                0.187,
+                0.123,
+                0.161,
+                0.054
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.59,
+          "x_title": "Season",
+          "y_title": "xA / 90",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      }
+    ],
+    "answer": "Messi generates far higher Expected Assists (xA), key passes & big chances created.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +77.78 xA"
+      ],
+      [
+        "messi",
+        "Messi +240 Big Chances"
+      ],
+      [
+        "messi",
+        "Messi +424 Throughballs"
+      ]
+    ],
+    "ref": "2.2.2",
+    "cat_num": "2.2",
+    "cat_title": "Playmaking & Passing (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Generates higher chance-creation efficiency and creative pass quality?",
+    "define_by": "Per-90 assist rate, Expected Assists (xA), defence-splitting throughballs, Big Chances Created, and Key Passes delivered.",
+    "metrics": "Assists per 90, Expected Assists (xA), accurate throughballs, Big Chances Created, and Key Passes.",
+    "reliability": {
+      "level": "High",
+      "score": 2.44,
+      "coverage": "Opta all-time European Big Chances, throughballs & key passes (15+ seasons) + 9-season Understat xA model.",
+      "why": "Opta chance-creation totals span 15+ European seasons, while Understat xA covers 9 tracked seasons (2014/15 onwards)."
+    }
+  },
+  {
+    "id": "q2_2_3",
+    "chapter": 2,
+    "question": "Who exhibits broader passing mechanics and progressive range?",
+    "myth": "Messi only plays short passes; Ronaldo is just as involved in build-up.",
+    "insight_badge": "Passes/match: Messi 52.5 vs Ronaldo 27.4",
+    "summary": "Across Transfermarkt matches with passing data (412 Messi, 404 Ronaldo), Messi attempted 52.5 passes per match (83.3% completed) vs Ronaldo's 27.4 (83.3%). In StatsBomb's tournament sample, Messi was more accurate at every range.",
+    "insights": [
+      {
+        "headline": "Messi attempts and completes nearly 2\u00d7 as many passes per match.",
+        "footnote": "*Transfermarkt matches with passing data (412 Messi, 404 Ronaldo); StatsBomb = 14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) | <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "Passing Volume per Match",
+          "type": "bar",
+          "labels": [
+            "TM Completed",
+            "TM Attempted",
+            "StatsBomb Completed"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                43.7,
+                52.5,
+                48.4
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                22.8,
+                27.4,
+                21.9
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 59.0,
+          "x_title": "Metric",
+          "y_title": "Passes per Match",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi leads pass completion (%) across every distance range.",
+        "footnote": "*StatsBomb pass length in yards: short <15, medium 15-30, long >=30. 14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "Pass Completion by Range (%)",
+          "type": "bar",
+          "labels": [
+            "Short (<15y)",
+            "Medium (15-30y)",
+            "Long (>=30y)"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                87.9,
+                85.0,
+                67.0
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                83.5,
+                74.8,
+                62.5
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 99.0,
+          "x_title": "Range",
+          "y_title": "Completion (%)",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi completes far more long passes and switches of play.",
+        "footnote": "*Totals in the StatsBomb sample (14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
+        "chart": {
+          "title": "Long Passes & Switches (Totals)",
+          "type": "bar",
+          "labels": [
+            "Completed Long Passes (>=30y)",
+            "Switches of Play"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                69,
+                17
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                10,
+                5
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 78.0,
+          "x_title": "Metric",
+          "y_title": "Count",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Both favour ground passes, Messi slightly more often.",
+        "footnote": "*Share of all passes by height. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised H2H Sample))",
+        "chart": {
+          "title": "Pass Delivery Height Profile (%)",
+          "type": "bar",
+          "labels": [
+            "Ground Passes",
+            "Low Passes",
+            "High Passes"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                80.6,
+                8.6,
+                10.8
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                77.3,
+                11.2,
+                11.5
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 91.0,
+          "x_title": "Height Category",
+          "y_title": "Share of Passes (%)",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi completes roughly 5\u00d7 more progressive passes.",
+        "footnote": "*StatsBomb event telemetry across 27 shared head-to-head fixtures. Progressive pass definition: completed forward pass moving ball >=10 yards closer to goal from outside own defensive 40%. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Event Telemetry (2009\u20132018; N=32 H2H matches)</a> (Official Open Data Git Repository)",
+        "chart": {
+          "title": "Passing Volume & Progressive Counts (StatsBomb Sample)",
+          "type": "bar",
+          "labels": [
+            "Total Passes Attempted",
+            "Completed Passes",
+            "Progressive Passes (>=10 yds)"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                805,
+                678,
+                105
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                384,
+                307,
+                21
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 910.0,
+          "x_title": "Passing Category",
+          "y_title": "Passes",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": false
+      },
+      {
+        "headline": "A far larger share of Messi's passes progress the ball upfield.",
+        "footnote": "*Share of passes that successfully advance play towards the opponent's goal line. StatsBomb sample. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Event Telemetry (2009\u20132018; N=32 H2H matches)</a> (Official Open Data Git Repository)",
+        "chart": {
+          "title": "Passing Accuracy & Progressive Share (%)",
+          "type": "bar",
+          "labels": [
+            "Pass Completion Rate (%)",
+            "Progressive % of Total Passes",
+            "Progressive % of Completed Passes"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                84.2,
+                13.0,
+                15.5
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                79.9,
+                5.5,
+                6.8
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 95.0,
+          "x_title": "Metric",
+          "y_title": "Percent",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
+          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi cleared the Big-5 90th percentile for passes/90; Ronaldo sat below playmakers.",
+        "footnote": "*FBref Big-5 league match logs (2017/18\u20132024/25, >=5 matches & >=270 mins/season). Dashed lines: Top-10 & 90th percentile among all Big-5 attackers and midfielders (N=896\u2013980 players/season with >=900 mins). Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_advanced_match_stats\" target=\"_blank\" rel=\"noopener noreferrer\">FBref / Opta Advanced Team & Player Match Telemetry (2017\u20132025)</a> (Open Data Release) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Completed Passes per 90 Minutes by Season (2017/18\u20132024/25)",
+          "type": "line",
+          "labels": [
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                46.3,
+                49.9,
+                52.3,
+                57.7,
+                58.1,
+                51.2,
+                41.0,
+                41.9
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                24.2,
+                29.4,
+                31.6,
+                26.0,
+                26.6,
+                20.7,
+                null,
+                null
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Big-5 Att/Mid",
+              "data": [
+                86.07,
+                82.47,
+                81.43,
+                85.62,
+                79.11,
+                80.25,
+                88.28,
+                89.36
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Big-5 Att/Mid (N=896\u2013980/yr)",
+              "data": [
+                51.31,
+                51.92,
+                50.95,
+                52.97,
+                50.85,
+                50.63,
+                52.14,
+                51.11
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 101.0,
+          "x_title": "Season",
+          "y_title": "Completed Passes / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi matched or beat Big-5 Top-10 progressive passers every European season.",
+        "footnote": "*Progressive passes per 90 minutes across FBref Big-5 league match logs (2017/18\u20132024/25). Dashed lines: Top-10 & 90th percentile Big-5 attackers/midfielders (N=896\u2013980 players/season with >=900 mins). Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_advanced_match_stats\" target=\"_blank\" rel=\"noopener noreferrer\">FBref / Opta Advanced Team & Player Match Telemetry (2017\u20132025)</a> (Open Data Release) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Progressive Passes per 90 Minutes by Season (2017/18\u20132024/25)",
+          "type": "line",
+          "labels": [
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                9.99,
+                10.88,
+                10.09,
+                5.98,
+                0.0,
+                0.0,
+                9.78,
+                9.75
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                3.9,
+                0.0,
+                0.0,
+                0.0,
+                2.32,
+                2.06,
+                null,
+                null
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Big-5 Att/Mid",
+              "data": [
+                10.18,
+                9.56,
+                9.3,
+                8.84,
+                8.21,
+                10.5,
+                10.44,
+                10.34
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Big-5 Att/Mid (N=896\u2013980/yr)",
+              "data": [
+                5.72,
+                5.59,
+                5.4,
+                5.36,
+                5.15,
+                6.52,
+                6.34,
+                6.29
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 13.0,
+          "x_title": "Season",
+          "y_title": "Progressive Passes / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      }
+    ],
+    "leader": "messi",
+    "leader_badge": "Messi +25.1 Passes/Match",
+    "answer": "Messi attempts & completes far more passes per match across every range.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +25.1 Passes/Match"
+      ],
+      [
+        "messi",
+        "Messi +4.4% Short Pass Acc"
+      ],
+      [
+        "messi",
+        "Messi +59 Long Passes"
+      ]
+    ],
+    "ref": "2.2.3",
+    "cat_num": "2.2",
+    "cat_title": "Playmaking & Passing (Volume, Efficiency & Variety)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Exhibits broader passing mechanics and progressive range?",
+    "define_by": "Passing volume, completion rates across short/medium/long ranges, switches of play, and progressive passing rates.",
+    "metrics": "Passes/match, completion % by distance range, completed long passes & switches, and progressive pass volume & share.",
+    "reliability": {
+      "level": "Low",
+      "score": 1.25,
+      "coverage": "Transfermarkt match passes + FBref/Opta seasonal passing (2017/18\u20132024/25) + StatsBomb Open Data progressive sample.",
+      "why": "Only 5\u20138 recent seasons have uniform FBref progressive/range tracking, and StatsBomb Open Data has asymmetric club coverage (19 Messi vs 9 Ronaldo seasons)."
+    }
+  },
+  {
+    "id": "q2_3_1",
+    "chapter": 1,
+    "question": "Who dribbles more across career volume and per-90 frequency?",
+    "myth": "Both operated with similar dribbling frequency and take-on volume.",
+    "insight_badge": "Opta European Dribbles: Messi 3,093 (4.58/90) vs Ronaldo 1,655 (2.22/90)",
+    "summary": "Messi completed 3,093 successful European dribbles (4.58 per 90) vs Ronaldo's 1,655 (2.22 per 90), and led in every tracked Opta season from 2009/10 to 2023/24.",
+    "insights": [
+      {
+        "headline": "Messi completed nearly 2\u00d7 as many European dribbles.",
+        "footnote": "*Opta / WhoScored all-time European League & UEFA Champions League records. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "All-Time Successful Dribbles (Opta)",
+          "type": "bar",
+          "labels": [
+            "Domestic League",
+            "UEFA Champions League",
+            "Combined Career"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                2406,
+                687,
+                3093
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1219,
+                436,
+                1655
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 3500.0,
+          "x_title": "Competition Tier",
+          "y_title": "Successful Dribbles",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi averages 2\u00d7+ Ronaldo's successful dribbles per 90.",
+        "footnote": "*Dribbles per 90 minutes across all instrumented European club minutes. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Successful Dribbles per 90 Minutes (Opta)",
+          "type": "bar",
+          "labels": [
+            "Domestic League",
+            "UEFA Champions League",
+            "Combined Career"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                4.59,
+                4.55,
+                4.58
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                2.1,
+                2.46,
+                2.22
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 5.2,
+          "x_title": "Competition Tier",
+          "y_title": "Dribbles / 90m",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi led dribbles in every Opta season, clearing the Big-5 Top-10 average.",
+        "footnote": "*Season-by-season successful take-ons across domestic league and European competition from Opta telemetry (2009/10\u20132023/24). Dashed lines (2017/18\u20132023/24): Big-5 domestic league Top-10 & 90th percentile among attackers/midfielders (N=923\u2013970 players/season with >=900 mins). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Successful Dribbles per Season (2009/10\u20132023/24)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                206,
+                265,
+                222,
+                143,
+                169,
+                266,
+                151,
+                154,
+                222,
+                169,
+                239,
+                188,
+                87,
+                116,
+                62
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                105,
+                107,
+                102,
+                81,
+                92,
+                79,
+                60,
+                40,
+                53,
+                63,
+                67,
+                68,
+                30,
+                27,
+                17
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Big-5 Att/Mid (League)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                124.7,
+                120.4,
+                124.9,
+                111.5,
+                99.5,
+                89.2,
+                96.7
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Big-5 (N=923\u2013970/yr)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                55.0,
+                49.0,
+                53.0,
+                50.0,
+                46.0,
+                45.6,
+                42.0
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 300.0,
+          "x_title": "Season",
+          "y_title": "Successful Dribbles",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi stayed well above Big-5 Top-10 dribbles/90; Ronaldo sat below the 90th pct.",
+        "footnote": "*Opta seasonal successful dribbles normalised by official Transfermarkt minutes played per season (2009/10\u20132023/24). Dashed benchmarks (2017/18\u20132023/24): Big-5 Top-10 & 90th percentile dribbles/90 (N=923\u2013970 players/season with >=900 mins). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Successful Dribbles per 90 Minutes by Season (2009/10\u20132023/24)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                4.21,
+                5.21,
+                3.83,
+                3.16,
+                4.06,
+                4.73,
+                3.21,
+                3.11,
+                4.47,
+                3.78,
+                5.64,
+                4.04,
+                2.73,
+                2.21,
+                2.81
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                3.24,
+                2.09,
+                1.87,
+                1.57,
+                2.05,
+                1.53,
+                1.26,
+                0.87,
+                1.3,
+                1.56,
+                1.48,
+                1.63,
+                0.84,
+                0.88,
+                0.39
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Big-5 Drib/90",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                5.15,
+                4.96,
+                5.0,
+                4.61,
+                4.3,
+                4.19,
+                4.09
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Big-5 Drib/90 (N=923\u2013970/yr)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                2.36,
+                2.11,
+                2.42,
+                2.21,
+                2.07,
+                1.97,
+                2.01
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 6.4,
+          "x_title": "Season",
+          "y_title": "Dribbles / 90",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      }
+    ],
+    "leader": "messi",
+    "leader_badge": "Messi +1,438 Dribbles",
+    "answer": "Messi completed nearly twice as many European dribbles and led per-ninety take-ons in every tracked season.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +1,438 Dribbles"
+      ],
+      [
+        "messi",
+        "Messi +2.36 Dribbles/90"
+      ]
+    ],
+    "ref": "2.3.1",
+    "cat_num": "2.3",
+    "cat_title": "Dribbling & 1v1 Ball Progression (Opta European Telemetry)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Dribbles more across career volume and per-90 frequency?",
+    "define_by": "Career successful take-ons, seasonal dribble totals, and dribbles per 90 minutes across European competition.",
+    "metrics": "Opta career successful dribbles, dribbles per 90 minutes, and seasonal dribble volume & per-90 trajectories (2009/10\u20132023/24).",
+    "reliability": {
+      "level": "High",
+      "score": 3.0,
+      "coverage": "Opta European league & UCL dribbling telemetry across 15 consecutive seasons (2009/10\u20132023/24).",
+      "why": "Covers 15 consecutive European prime seasons (\u226566% threshold) with consistent Opta take-on definitions for both players."
+    }
+  },
+  {
+    "id": "q2_4_1",
+    "chapter": 3,
+    "question": "Who produces more combined Goals + Assists across career, seasons, and ages?",
+    "myth": "Ronaldo's goal lead makes him the bigger overall contributor.",
+    "insight_badge": "G+A: Messi 1404 vs Ronaldo 1286",
+    "summary": "Messi has 1404 goal contributions in 1184 matches (1.19 per match, 1.3 per 90) vs Ronaldo's 1286 in 1337 (0.96, 1.06).",
+    "insights": [
+      {
+        "headline": "Messi leads combined Goals + Assists; Ronaldo's goals keep the gap relatively close.",
+        "footnote": "*G+A = goals + assists per Transfermarkt match records. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Career Goals + Assists",
+          "type": "bar",
+          "labels": [
+            "Gross G+A",
+            "Official G+A"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                1404,
+                1326
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1286,
+                1252
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1600.0,
+          "x_title": "Scope",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi leads domestic league G+A; Ronaldo leads UCL and international G+A.",
+        "footnote": "*Official competitions. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "G+A by Competition",
+          "type": "bar",
+          "labels": [
+            "League",
+            "Champions League",
+            "Domestic & Other Cups",
+            "International (official)"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                861,
+                174,
+                174,
+                117
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                795,
+                190,
+                110,
+                157
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 970.0,
+          "x_title": "Competition",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi posts a higher G+A rate per match and per 90 minutes.",
+        "footnote": "*Played matches: 1184 Messi (97440 min), 1337 Ronaldo (109271 min). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "G+A Rate",
+          "type": "bar",
+          "labels": [
+            "Per Match",
+            "Per 90 Minutes"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                1.19,
+                1.3
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.96,
+                1.06
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1.5,
+          "x_title": "Rate",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi hit the higher G+A peak; both towered above Top-10 European attackers.",
+        "footnote": "*Season = Aug-Jul, club + country. Dashed benchmarks (2012/13\u20132025/26): Transfermarkt Top-10 attackers & 90th percentile G+A across club competitions (N=909\u20131,066 attackers/season with >=900 mins). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
+        "chart": {
+          "title": "Goals + Assists per Season",
+          "type": "line",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                null,
+                1,
+                19,
+                26,
+                38,
+                62,
+                61,
+                90,
+                118,
+                89,
+                65,
+                97,
+                78,
+                79,
+                75,
+                77,
+                59,
+                65,
+                39,
+                66,
+                45,
+                51,
+                75,
+                29
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                11,
+                19,
+                31,
+                25,
+                52,
+                56,
+                39,
+                48,
+                76,
+                87,
+                75,
+                82,
+                89,
+                74,
+                70,
+                65,
+                45,
+                55,
+                55,
+                37,
+                28,
+                67,
+                48,
+                43,
+                9
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Top 10 Forwards G+A (Club)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                50.1,
+                47.0,
+                49.6,
+                56.8,
+                52.0,
+                50.1,
+                48.7,
+                46.4,
+                46.3,
+                47.6,
+                44.2,
+                43.7,
+                49.0,
+                51.7,
+                null
+              ],
+              "borderColor": "#facc15",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                6,
+                4
+              ],
+              "borderWidth": 2.0,
+              "pointRadius": 2.0,
+              "tension": 0.25,
+              "fill": false
+            },
+            {
+              "label": "90th Pct Forwards (N=909\u20131,066/yr)",
+              "data": [
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                null,
+                22.2,
+                22.0,
+                20.0,
+                21.0,
+                21.0,
+                22.0,
+                21.0,
+                20.8,
+                20.0,
+                20.6,
+                20.0,
+                21.0,
+                21.0,
+                19.0,
+                null
+              ],
+              "borderColor": "#94a3b8",
+              "backgroundColor": "transparent",
+              "borderDash": [
+                3,
+                3
+              ],
+              "borderWidth": 1.8,
+              "pointRadius": 1.5,
+              "tension": 0.25,
+              "fill": false
+            }
+          ],
+          "y_min": 0,
+          "y_max": 140.0,
+          "x_title": "Season",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi out-produced Ronaldo in G+A across most shared seasons.",
+        "footnote": "*Bar = Messi G+A - Ronaldo G+A. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Season G+A Difference (Messi - Ronaldo)",
+          "type": "bar",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "stacked": true,
+          "datasets": [
+            {
+              "label": "Messi Leads (+)",
+              "data": [
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                23,
+                13,
+                14,
+                31,
+                14,
+                0,
+                8,
+                4,
+                9,
+                10,
+                32,
+                4,
+                10,
+                2,
+                38,
+                0,
+                3,
+                32,
+                20
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo Leads (-)",
+              "data": [
+                -11,
+                -19,
+                -30,
+                -6,
+                -26,
+                -18,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -17,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                0,
+                -22,
+                0,
+                0,
+                0
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": -34.0,
+          "y_max": 43.0,
+          "x_title": "Season",
+          "y_title": "Difference",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "m_data": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            14,
+            15,
+            16,
+            17
+          ],
+          "r_data": [
+            0,
+            0,
+            -1,
+            -2,
+            -3,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -4,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -6,
+            -6,
+            -6,
+            -6
+          ],
+          "y_min": -7,
+          "y_max": 18,
+          "unit": "Seasons Led"
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi led G+A across most biological ages; Ronaldo led at earliest & latest ages.",
+        "footnote": "*G+A in matches played at each integer age. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "G+A at Each Biological Age",
+          "type": "line",
+          "labels": [
+            "Age 18",
+            "Age 19",
+            "Age 20",
+            "Age 21",
+            "Age 22",
+            "Age 23",
+            "Age 24",
+            "Age 25",
+            "Age 26",
+            "Age 27",
+            "Age 28",
+            "Age 29",
+            "Age 30",
+            "Age 31",
+            "Age 32",
+            "Age 33",
+            "Age 34",
+            "Age 35",
+            "Age 36",
+            "Age 37",
+            "Age 38",
+            "Age 39",
+            "Age 40",
+            "Age 41"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                19,
+                23,
+                41,
+                62,
+                60,
+                88,
+                121,
+                89,
+                62,
+                97,
+                81,
+                79,
+                72,
+                79,
+                49,
+                69,
+                45,
+                63,
+                48,
+                40,
+                80,
+                36,
+                null,
+                null
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                7,
+                34,
+                24,
+                42,
+                54,
+                46,
+                34,
+                76,
+                77,
+                83,
+                83,
+                82,
+                78,
+                68,
+                66,
+                64,
+                53,
+                49,
+                47,
+                22,
+                62,
+                58,
+                41,
+                26
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 140.0,
+          "x_title": "Age",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Ages Led (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "Age 18",
+            "Age 19",
+            "Age 20",
+            "Age 21",
+            "Age 22",
+            "Age 23",
+            "Age 24",
+            "Age 25",
+            "Age 26",
+            "Age 27",
+            "Age 28",
+            "Age 29",
+            "Age 30",
+            "Age 31",
+            "Age 32",
+            "Age 33",
+            "Age 34",
+            "Age 35",
+            "Age 36",
+            "Age 37",
+            "Age 38",
+            "Age 39",
+            "Age 40",
+            "Age 41"
+          ],
+          "m_data": [
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            7,
+            8,
+            8,
+            8,
+            8,
+            9,
+            9,
+            10,
+            10,
+            11,
+            12,
+            13,
+            14,
+            14,
+            14,
+            14
+          ],
+          "r_data": [
+            0,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -1,
+            -2,
+            -2,
+            -3,
+            -4,
+            -5,
+            -5,
+            -6,
+            -6,
+            -7,
+            -7,
+            -7,
+            -7,
+            -7,
+            -8,
+            -8,
+            -8
+          ],
+          "y_min": -9,
+          "y_max": 15,
+          "unit": "Ages Led"
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi held a clear cumulative G+A lead at every shared biological age.",
+        "footnote": "Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Cumulative G+A by Biological Age",
+          "type": "line",
+          "labels": [
+            "Age 18",
+            "Age 19",
+            "Age 20",
+            "Age 21",
+            "Age 22",
+            "Age 23",
+            "Age 24",
+            "Age 25",
+            "Age 26",
+            "Age 27",
+            "Age 28",
+            "Age 29",
+            "Age 30",
+            "Age 31",
+            "Age 32",
+            "Age 33",
+            "Age 34",
+            "Age 35",
+            "Age 36",
+            "Age 37",
+            "Age 38",
+            "Age 39",
+            "Age 40",
+            "Age 41"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                20,
+                43,
+                84,
+                146,
+                206,
+                294,
+                415,
+                504,
+                566,
+                663,
+                744,
+                823,
+                895,
+                974,
+                1023,
+                1092,
+                1137,
+                1200,
+                1248,
+                1288,
+                1368,
+                1404,
+                null,
+                null
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                17,
+                51,
+                75,
+                117,
+                171,
+                217,
+                251,
+                327,
+                404,
+                487,
+                570,
+                652,
+                730,
+                798,
+                864,
+                928,
+                981,
+                1030,
+                1077,
+                1099,
+                1161,
+                1219,
+                1260,
+                1286
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1600.0,
+          "x_title": "Age",
+          "y_title": "Cumulative G+A",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
+          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
+        },
+        "hero": true
+      }
+    ],
+    "leader": "messi",
+    "leader_badge": "Messi +118 G+A",
+    "answer": "Messi leads combined Goals + Assists across gross & official play in fewer appearances.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +118 G+A"
+      ],
+      [
+        "messi",
+        "Messi +0.24 G+A/90"
+      ],
+      [
+        "messi",
+        "Messi +0.23 G+A/Match"
+      ]
+    ],
+    "ref": "2.4.1",
+    "cat_num": "2.4",
+    "cat_title": "Combined Attacking Output (G+A Aggregator of 2.1 & 2.2)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Produces more combined Goals + Assists across career, seasons, and ages?",
+    "define_by": "Total direct goal contributions (Goals + Assists) across all senior levels, competitions, seasonal timelines, and biological ages.",
+    "metrics": "Gross & official G+A, League/UCL/International G+A, G+A per match & per 90, seasonal G+A difference, and same-age cumulative G+A.",
+    "reliability": {
+      "level": "High",
+      "score": 3.0,
+      "coverage": "Complete 25-season senior career Goals + Assists across all club and international competitions.",
+      "why": "100% full-career coverage combining verified goal and assist logs across seasons, competitions, and matched ages."
+    }
+  },
+  {
+    "id": "q2_4_2",
+    "chapter": 3,
+    "question": "Who accounts for a higher share of team goals while on the pitch?",
+    "myth": "Both were involved in roughly the same share of team goals while on the pitch.",
+    "insight_badge": "Messi led on-pitch goal involvement in 17 seasons vs Ronaldo's 6",
+    "summary": "Measures the percentage of team goals scored while on the pitch that were directly scored or assisted by the player.",
+    "insights": [
+      {
+        "headline": "Messi led on-pitch team goal involvement share in most seasons.",
+        "footnote": "*(Goals + assists) \u00c3\u00b7 team goals scored while the player was on the pitch. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Share of Team Goals Involved In While On Pitch (%)",
+          "type": "line",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                null,
+                null,
+                25.0,
+                35.8,
+                32.9,
+                46.9,
+                43.1,
+                45.5,
+                60.4,
+                62.1,
+                60.5,
+                56.5,
+                56.1,
+                51.3,
+                54.5,
+                54.7,
+                63.1,
+                65.6,
+                48.9,
+                41.9,
+                49.3,
+                59.2,
+                62.2,
+                60.0,
+                69.0
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                44.0,
+                30.2,
+                38.3,
+                27.8,
+                46.0,
+                50.5,
+                41.9,
+                45.3,
+                55.1,
+                47.0,
+                51.0,
+                57.3,
+                60.1,
+                49.7,
+                47.3,
+                52.8,
+                61.6,
+                53.9,
+                48.2,
+                50.7,
+                37.3,
+                49.3,
+                47.1,
+                38.7,
+                39.1
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 78.0,
+          "x_title": "Season",
+          "y_title": "Share (%)",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "lead_sub_chart": {
+          "title": "Cumulative Seasons Leading (Top: Messi | Bottom: Ronaldo)",
+          "labels": [
+            "02-03",
+            "03-04",
+            "04-05",
+            "05-06",
+            "06-07",
+            "07-08",
+            "08-09",
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26",
+            "26-27*"
+          ],
+          "m_data": [
+            0,
+            0,
+            0,
+            1,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            6,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ],
+          "r_data": [
+            0,
+            0,
+            -1,
+            -1,
+            -2,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -3,
+            -4,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -5,
+            -6,
+            -6,
+            -6,
+            -6,
+            -6,
+            -6
+          ],
+          "y_min": -7,
+          "y_max": 18,
+          "unit": "Seasons Led"
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "Full senior career team scoring & on-pitch involvement logs (25 seasons).",
+          "why": "Complete career match-by-match goal and assist share coverage."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Combined G+A: Messi edges Top-4 clubs and leads clearly vs Bottom-4.",
+        "footnote": "*Combined G+A vs clubs finishing in that season's eventual Top 4 (Messi N=61, Ronaldo N=57) and eventual Bottom 4 (Messi N=71, Ronaldo N=64) across 2012/13\u20132024/25. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "G+A vs Eventual Season Top-4 & Bottom-4 Clubs (2012/13\u20132024/25)",
+          "type": "bar",
+          "labels": [
+            "vs Eventual Top 4",
+            "vs Eventual Bottom 4"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                50,
+                120
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                43,
+                79
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 140.0,
+          "x_title": "Opponent Tier",
+          "y_title": "G+A",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Per match, Messi leads G+A against both Top-4 and Bottom-4 clubs.",
+        "footnote": "*Combined G+A per match vs eventual Top-4 (Messi N=61, Ronaldo N=57) and eventual Bottom-4 league clubs (Messi N=71, Ronaldo N=64) across 2012/13\u20132024/25. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "G+A per Match vs Eventual Season Top-4 & Bottom-4 Clubs",
+          "type": "bar",
+          "labels": [
+            "vs Eventual Top 4",
+            "vs Eventual Bottom 4"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.82,
+                1.69
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.75,
+                1.23
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1.9,
+          "x_title": "Opponent Tier",
+          "y_title": "G+A / Match",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Seasonal G+A vs Top-4 clubs tracks closely; Messi edges via assists.",
+        "footnote": "*Combined G+A per season vs clubs finishing in that season's eventual Top 4 (2012/13\u20132022/23 paired European seasons). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "G+A vs Eventual Season Top-4 Clubs by Season (2012/13\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                8,
+                6,
+                6,
+                2,
+                7,
+                5,
+                5,
+                4,
+                2,
+                1,
+                4
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                6,
+                5,
+                4,
+                1,
+                6,
+                4,
+                4,
+                6,
+                1,
+                6,
+                0
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 9.0,
+          "x_title": "Season",
+          "y_title": "G+A vs Top 4",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Both sustained high seasonal G+A against eventual Bottom-4 clubs.",
+        "footnote": "*Combined G+A per season vs clubs finishing in that season's eventual Bottom 4 (2012/13\u20132022/23 paired European seasons). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "G+A vs Eventual Season Bottom-4 Clubs by Season (2012/13\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                12,
+                8,
+                16,
+                14,
+                11,
+                12,
+                9,
+                13,
+                8,
+                9,
+                8
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                12,
+                6,
+                15,
+                10,
+                5,
+                5,
+                6,
+                7,
+                5,
+                7,
+                1
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 18.0,
+          "x_title": "Season",
+          "y_title": "G+A vs Bottom 4",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Team G+A share: Ronaldo edges QF/SF; Messi leads Finals & Top-4 league matches.",
+        "footnote": "*Combined player (Goals + Assists) divided by total team goals scored in matches played across each knockout round and eventual Top-4 league fixtures (2012/13\u20132024/25). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
+        "chart": {
+          "title": "Share of Team Goals Involved In (G+A %) in Knockouts & vs Top-4 Opponents",
+          "type": "bar",
+          "labels": [
+            "All Knockouts",
+            "Round of 16",
+            "Quarter-Finals",
+            "Semi-Finals",
+            "Finals",
+            "vs Eventual Top-4",
+            "vs Eventual Bottom-4"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                48.4,
+                59.7,
+                33.3,
+                41.5,
+                54.0,
+                51.0,
+                51.1
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                51.4,
+                60.3,
+                60.0,
+                48.7,
+                35.6,
+                47.8,
+                40.3
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 68.0,
+          "x_title": "Competition / Stage",
+          "y_title": "% of Team Goals (G+A Share)",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": true
+      }
+    ],
+    "leader": "messi",
+    "leader_badge": "Messi +11 Team Share Seasons",
+    "answer": "Messi accounted for a higher share of on-pitch team goals across most shared seasons.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +11 Team Share Seasons"
+      ],
+      [
+        "messi",
+        "Messi +7 Top-4 G+A"
+      ]
+    ],
+    "ref": "2.4.2",
+    "cat_num": "2.4",
+    "cat_title": "Combined Attacking Output (G+A Aggregator of 2.1 & 2.2)",
+    "pillar_num": "2.0",
+    "pillar_title": "Attack",
+    "who_is": "Accounts for a higher share of team goals while on the pitch?",
+    "define_by": "Percentage of team goals scored while the player was on the pitch that were directly scored or assisted by the player.",
+    "metrics": "On-pitch team goal involvement share (%) and combined G+A vs eventual season Top-4 and Bottom-4 clubs.",
+    "reliability": {
+      "level": "Medium",
+      "score": 2.17,
+      "coverage": "Full-career team goal involvement (%) + 2012/13\u20132024/25 league Top-4/Bottom-4 and knockout G+A splits.",
+      "why": "Full-season team goal involvement spans all 25 seasons; opponent-tier G+A splits cover 2012/13\u20132024/25."
+    }
+  },
+  {
+    "id": "q3_1",
+    "chapter": 4,
+    "leader": "messi",
+    "leader_badge": "Messi +2.10 Pressures/90",
+    "question": "Who works harder off the ball in pressures, tackles, and interceptions?",
+    "myth": "Messi walks and never contributes defensively; Ronaldo presses continuously.",
+    "insight_badge": "Pressures/90: Messi 10.04 vs Ronaldo 7.94; Tackles/90: Messi 0.65 vs Ronaldo 0.38",
+    "summary": "In Opta's defensive tracking per 90 minutes across European club football, Messi leads in active ground pressing (10.04 pressures vs 7.94 per 90) and tackles (0.65 vs 0.38 per 90), while Ronaldo provides defensive clearance height inside the box (0.65 clearances vs 0.01 per 90).",
+    "insights": [
+      {
+        "headline": "Messi leads tackles & pressures/90; Ronaldo leads set-piece clearances/90.",
+        "footnote": "*Opta / WhoScored defensive action telemetry across European league and continental competitions. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Defensive Actions per 90 Minutes (Opta)",
+          "type": "bar",
+          "labels": [
+            "Tackles / 90m",
+            "Interceptions / 90m",
+            "Passes Blocked / 90m",
+            "Clearances / 90m",
+            "Pressures / 90m"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.65,
+                0.35,
+                0.25,
+                0.01,
+                10.04
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.38,
+                0.3,
+                0.17,
+                0.65,
+                7.94
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 12.0,
+          "x_title": "Defensive Metric",
+          "y_title": "Per 90 Minutes",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
+          "why": "Strong 14-season European sample, just below the 15-season High threshold."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Messi recorded higher European tackling rates/90 across seasons.",
+        "footnote": "*Opta / WhoScored seasonal total tackles per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Total Tackles per 90 Minutes by Season (2009/10\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.87,
+                0.74,
+                0.63,
+                0.57,
+                0.49,
+                0.82,
+                0.43,
+                0.82,
+                0.62,
+                0.56,
+                0.58,
+                0.58,
+                0.42,
+                0.78
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.49,
+                0.5,
+                0.57,
+                0.45,
+                0.59,
+                0.24,
+                0.29,
+                0.22,
+                0.31,
+                0.34,
+                0.37,
+                0.16,
+                0.35,
+                0.35
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.98,
+          "x_title": "Season",
+          "y_title": "Tackles / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
+          "why": "Strong 14-season European sample, just below the 15-season High threshold."
+        },
+        "hero": false
+      },
+      {
+        "headline": "In recent seasons, Messi continued winning more tackles per 90.",
+        "footnote": "*Transfermarkt match logs with recorded duel statistics (all senior club & country fixtures tracked, 2018/19\u20132025/26; seasons with \u226510 tracked games). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Tackles Won per 90 Minutes by Season (2018/19\u20132025/26)",
+          "type": "line",
+          "labels": [
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.49,
+                0.25,
+                0.4,
+                0.12,
+                0.51,
+                0.4,
+                0.6,
+                0.47
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.26,
+                0.26,
+                0.15,
+                0.2,
+                0.15,
+                0.15,
+                0.09,
+                0.07
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.68,
+          "x_title": "Season",
+          "y_title": "Tackles Won / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi intercepted more passes in early Barcelona years before converging in their 30s.",
+        "footnote": "*Opta / WhoScored seasonal interceptions per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Interceptions per 90 Minutes by Season (2009/10\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                1.2,
+                0.69,
+                0.55,
+                0.39,
+                0.17,
+                0.28,
+                0.19,
+                0.17,
+                0.24,
+                0.15,
+                0.23,
+                0.2,
+                0.13,
+                0.13
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.52,
+                0.73,
+                0.55,
+                0.38,
+                0.13,
+                0.04,
+                0.23,
+                0.29,
+                0.23,
+                0.24,
+                0.25,
+                0.19,
+                0.06,
+                0.17
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1.4,
+          "x_title": "Season",
+          "y_title": "Interceptions / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
+          "why": "Strong 14-season European sample, just below the 15-season High threshold."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi applied more defensive pressures/90 in every tracked season.",
+        "footnote": "*Opta / StatsPerform domestic league defensive pressures per 90 minutes (2017/18\u20132021/22). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Defensive Pressures per 90 Minutes by Season (2017/18\u20132021/22)",
+          "type": "line",
+          "labels": [
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                12.4,
+                10.76,
+                8.97,
+                8.67,
+                9.21
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                8.85,
+                9.4,
+                7.65,
+                7.22,
+                6.66
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 14.0,
+          "x_title": "Season",
+          "y_title": "Pressures / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Low",
+          "score": 1,
+          "coverage": "5\u20136 season European league telemetry window.",
+          "why": "Covers fewer than 7 seasons (<35% of career span) due to provider availability."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi blocked slightly more passes/90 across most European campaigns.",
+        "footnote": "*Opta / WhoScored seasonal passes blocked per 90 minutes across League and UEFA Champions League fixtures (2013/14\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Passes Blocked per 90 Minutes by Season (2013/14\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.23,
+                0.72,
+                0.19,
+                0.22,
+                0.33,
+                0.41,
+                0.3,
+                0.35,
+                0.29,
+                0.37
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.28,
+                0.37,
+                0.13,
+                0.26,
+                0.31,
+                0.16,
+                0.2,
+                0.21,
+                0.41,
+                0.0
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 0.81,
+          "x_title": "Season",
+          "y_title": "Passes Blocked / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "Medium",
+          "score": 2,
+          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
+          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
+        },
+        "hero": false
+      }
+    ],
+    "answer": "Messi logs more pressures, tackles, interceptions & pass blocks per ninety.",
+    "metric_tags": [
+      [
+        "messi",
+        "Messi +0.27 Tackles/90"
+      ],
+      [
+        "messi",
+        "Messi +2.10 Pressures/90"
+      ],
+      [
+        "ronaldo",
+        "Ronaldo +0.64 Clearances/90"
+      ]
+    ],
+    "ref": "3.1",
+    "cat_num": "3.1",
+    "cat_title": "Active Ground Defending & Pressing Disruptions",
+    "pillar_num": "3.0",
+    "pillar_title": "Defence",
+    "who_is": "Works harder off the ball in pressures, tackles, and interceptions?",
+    "define_by": "Out-of-possession work rate measured by Opta defensive actions per 90 minutes and seasonal trajectories across European & senior competition.",
+    "metrics": "Tackles/90m, interceptions/90m, pressures/90m, passes blocked/90m, and Transfermarkt tackles won/90m by season.",
+    "reliability": {
+      "level": "Medium",
+      "score": 1.83,
+      "coverage": "Opta European tackles/interceptions/blocks (2009/10\u20132022/23) + FBref pressures (2017/18\u20132021/22) + Transfermarkt tackles (2018/19\u20132025/26).",
+      "why": "Tackles and interceptions cover 14 European seasons (just under 15), while defensive pressures only exist in a 5-season FBref window."
+    }
+  },
+  {
+    "id": "q3_2",
+    "chapter": 2,
+    "leader": "ronaldo",
+    "leader_badge": "Ronaldo +616 Aerials Won",
+    "question": "Who wins more aerial duels, box clearances, and physical contests?",
+    "myth": "Both players contest and win individual duels in identical areas of the pitch.",
+    "insight_badge": "Aerial duels won: Ronaldo 737 (1.38/90m) vs Messi 121 (0.2/90m)",
+    "summary": "The statistical contrast reveals two distinct physical profiles: Messi dominates ground take-ons (3093 vs 1655 dribbles), while Ronaldo dominates the aerial battleground, winning 737 aerial duels (1.38 per 90) vs Messi's 121 (0.2 per 90) \u2014 a 6.9x margin for Ronaldo in the air.",
+    "insights": [
+      {
+        "headline": "Sharp physical contrast: Messi dominates ground take-ons vs Ronaldo in the air.",
+        "footnote": "*Opta / WhoScored European League & Champions League records. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Ground Take-Ons vs Aerial Duels Won (Opta)",
+          "type": "bar",
+          "labels": [
+            "Ground Dribbles Won",
+            "Aerial Duels Won"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                3093,
+                121
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1655,
+                737
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 3500.0,
+          "x_title": "Duel Type",
+          "y_title": "Total Duels Won",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Per 90: Messi wins 2\u00d7+ ground take-ons vs Ronaldo's aerial dominance.",
+        "footnote": "*Duels per 90 minutes across instrumented European club minutes. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Duels Won per 90 Minutes (Opta)",
+          "type": "bar",
+          "labels": [
+            "Ground Dribbles / 90m",
+            "Aerial Duels / 90m"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                4.58,
+                0.2
+              ],
+              "backgroundColor": "#38bdf8",
+              "borderRadius": 6
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                2.22,
+                1.38
+              ],
+              "backgroundColor": "#f97316",
+              "borderRadius": 6
+            }
+          ],
+          "y_min": 0,
+          "y_max": 5.2,
+          "x_title": "Duel Type",
+          "y_title": "Duels / 90m",
+          "hide_axes": false,
+          "show_labels": true
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": true
+      },
+      {
+        "headline": "Ronaldo won far more aerial duels in every tracked season.",
+        "footnote": "*Opta seasonal aerial duels won across domestic leagues and continental competition (2009/10\u20132024/25). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Aerial Duels Won per Season (2009/10\u20132024/25)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                9,
+                5,
+                4,
+                8,
+                7,
+                19,
+                8,
+                7,
+                10,
+                8,
+                13,
+                8,
+                7,
+                2,
+                4,
+                3
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                37,
+                68,
+                40,
+                74,
+                71,
+                75,
+                71,
+                54,
+                56,
+                51,
+                47,
+                27,
+                51,
+                39,
+                33,
+                28
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 85.0,
+          "x_title": "Season",
+          "y_title": "Aerial Duels Won",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Ronaldo's aerial duels/90 cleared Messi's rate several times over.",
+        "footnote": "*Opta seasonal aerial duels won normalised by official Transfermarkt league + Champions League minutes played (2009/10\u20132024/25). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape) | <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Aerial Duels Won per 90 Minutes by Season (2009/10\u20132024/25)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.21,
+                0.12,
+                0.08,
+                0.21,
+                0.2,
+                0.38,
+                0.21,
+                0.17,
+                0.24,
+                0.2,
+                0.35,
+                0.19,
+                0.23,
+                0.05,
+                0.26,
+                0.13
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1.14,
+                1.56,
+                0.84,
+                1.75,
+                1.81,
+                1.62,
+                1.49,
+                1.3,
+                1.45,
+                1.34,
+                1.19,
+                0.7,
+                1.48,
+                1.8,
+                1.12,
+                0.96
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 2.1,
+          "x_title": "Season",
+          "y_title": "Aerial Duels / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Ronaldo contributed steady box clearances; Messi rarely dropped to clear.",
+        "footnote": "*Opta / WhoScored seasonal defensive clearances per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
+        "chart": {
+          "title": "Defensive Clearances per 90 Minutes by Season (2009/10\u20132022/23)",
+          "type": "line",
+          "labels": [
+            "09-10",
+            "10-11",
+            "11-12",
+            "12-13",
+            "13-14",
+            "14-15",
+            "15-16",
+            "16-17",
+            "17-18",
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                0.0,
+                0.0,
+                0.04,
+                0.03,
+                0.0,
+                0.02,
+                0.0,
+                0.02,
+                0.0,
+                0.0,
+                0.03,
+                0.0,
+                0.0,
+                0.0
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                0.25,
+                0.71,
+                0.57,
+                0.73,
+                0.56,
+                0.82,
+                0.44,
+                0.48,
+                0.62,
+                0.94,
+                0.62,
+                0.53,
+                1.05,
+                1.38
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 1.6,
+          "x_title": "Season",
+          "y_title": "Clearances / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      },
+      {
+        "headline": "Messi consistently drew more fouls per 90 in recent seasons.",
+        "footnote": "*Transfermarkt match logs with recorded fouls gained (all senior club & country fixtures tracked, 2018/19\u20132025/26; seasons with \u226510 tracked games). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
+        "chart": {
+          "title": "Fouls Drawn per 90 Minutes by Season (2018/19\u20132025/26)",
+          "type": "line",
+          "labels": [
+            "18-19",
+            "19-20",
+            "20-21",
+            "21-22",
+            "22-23",
+            "23-24",
+            "24-25",
+            "25-26"
+          ],
+          "datasets": [
+            {
+              "label": "Messi",
+              "data": [
+                2.36,
+                2.28,
+                2.97,
+                1.78,
+                1.57,
+                2.04,
+                2.03,
+                1.69
+              ],
+              "borderColor": "#38bdf8",
+              "backgroundColor": "#38bdf81f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            },
+            {
+              "label": "Ronaldo",
+              "data": [
+                1.82,
+                1.65,
+                1.4,
+                0.82,
+                1.24,
+                0.94,
+                1.03,
+                0.63
+              ],
+              "borderColor": "#f97316",
+              "backgroundColor": "#f973161f",
+              "fill": true,
+              "tension": 0.3,
+              "borderWidth": 2.5,
+              "pointRadius": 2.5
+            }
+          ],
+          "y_min": 0,
+          "y_max": 3.4,
+          "x_title": "Season",
+          "y_title": "Fouls Drawn / 90m",
+          "hide_axes": false,
+          "show_labels": false
+        },
+        "reliability": {
+          "level": "High",
+          "score": 3,
+          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
+          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
+        },
+        "hero": false
+      }
+    ],
+    "answer": "Ronaldo dominates aerial duels & box clearances; Messi draws more ground fouls.",
+    "metric_tags": [
+      [
+        "ronaldo",
+        "Ronaldo +616 Aerials"
+      ],
+      [
+        "ronaldo",
+        "Ronaldo +1.18 Aerials/90"
+      ],
+      [
+        "ronaldo",
+        "Ronaldo +0.64 Clearances/90"
+      ]
+    ],
+    "ref": "3.2",
+    "cat_num": "3.2",
+    "cat_title": "Physical Contests & Aerial Box Defending",
+    "pillar_num": "3.0",
+    "pillar_title": "Defence",
+    "who_is": "Wins more aerial duels, box clearances, and physical contests?",
+    "define_by": "Seasonal Opta aerial duels won (total & per 90m), Opta defensive clearances per 90m, and Transfermarkt fouls won per 90m.",
+    "metrics": "Aerial duels won/90m (2009\u20132025), clearances/90m (2009\u20132023), and fouls drawn/90m (2018\u20132026).",
+    "reliability": {
+      "level": "High",
+      "score": 3.0,
+      "coverage": "Opta European aerial duels won & clearances (2009/10\u20132024/25, 16 seasons) + Transfermarkt fouls drawn.",
+      "why": "Covers 16 European seasons (\u226566% threshold) with uniform Opta aerial and box-clearance tracking."
+    }
+  },
+  {
+    "id": "q4_1",
     "chapter": 1,
     "question": "Who delivers more decisive goals in wins, knockouts, and vs top opponents?",
     "myth": "Both carried identical shares of their team's scoring and match-winning outcomes.",
@@ -7377,11 +11968,11 @@ window.INSIGHTS_DATA = [
         "Tied 44-44 KO GWG"
       ]
     ],
-    "ref": "1.1.4",
-    "cat_num": "1.1",
-    "cat_title": "Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
+    "ref": "4.1",
+    "cat_num": "4.0",
+    "cat_title": "Big-Game Impact, Win Lift & Holistic Match Dominance",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Delivers more decisive goals in wins, knockouts, and vs top opponents?",
     "define_by": "Share of team's full-season goals, seasonal and career game-winning goals, knockout-round scoring and winners, and opponent strength across league (eventual Top-4 and Bottom-4) and international tiers.",
     "metrics": "Team goal share %, GWGs, knockout goals, G/90 & % of team goals by round, Top-6 GWGs, eventual Top-4 & Bottom-4 league goals, and international goals (% share & G/90) by FIFA rank.",
@@ -7393,1735 +11984,9 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q2_1",
+    "id": "q4_2",
     "chapter": 2,
-    "question": "Who produces more total career assists and multi-assist match feats?",
-    "myth": "Ronaldo matches Messi's creative output once longevity is accounted for.",
-    "insight_badge": "Assists: Messi 467 vs Ronaldo 307",
-    "summary": "Messi has 467 senior assists (444 official) vs Ronaldo's 307 (295 official). Messi out-assisted Ronaldo in 18 charted seasons, Ronaldo in 5. Peaks: 36 (2011-12) vs 24 (2006-07).",
-    "insights": [
-      {
-        "headline": "Messi holds a decisive lead in gross and official career assists.",
-        "footnote": "*Official excludes friendlies. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Senior Assists: Gross vs Official",
-          "type": "bar",
-          "labels": [
-            "Gross Senior Assists",
-            "Official Competitive"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                467,
-                444
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                307,
-                295
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 530.0,
-          "x_title": "Scope",
-          "y_title": "Assists",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi led most shared seasons and routinely cleared Top-10 European creators.",
-        "footnote": "*Season = Aug-Jul. Dashed benchmarks (2012/13\u20132025/26): Transfermarkt Top-10 attackers/midfielders avg & 90th percentile assists in club competitions (N=2,070\u20132,278 players/season with >=900 mins). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Senior Assists per Season",
-          "type": "line",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                null,
-                null,
-                0,
-                9,
-                5,
-                19,
-                21,
-                13,
-                33,
-                36,
-                20,
-                17,
-                35,
-                28,
-                22,
-                23,
-                23,
-                27,
-                20,
-                17,
-                26,
-                17,
-                15,
-                30,
-                11
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                6,
-                11,
-                15,
-                10,
-                24,
-                10,
-                12,
-                14,
-                20,
-                18,
-                16,
-                20,
-                23,
-                17,
-                14,
-                11,
-                14,
-                9,
-                7,
-                5,
-                5,
-                16,
-                5,
-                5,
-                0
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Att/Mid Avg (Club)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                22.7,
-                19.3,
-                22.2,
-                22.7,
-                21.8,
-                19.6,
-                20.0,
-                22.2,
-                19.0,
-                20.3,
-                20.1,
-                18.9,
-                20.2,
-                21.6,
-                null
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Att/Mid (N=2,070\u20132,278/yr)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                8.0,
-                8.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                7.0,
-                null
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 41.0,
-          "x_title": "Season",
-          "y_title": "Assists",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "lead_sub_chart": {
-          "title": "Cumulative Seasons Leading (Top: Messi | Bottom: Ronaldo)",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "m_data": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            2,
-            3,
-            4,
-            5,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17,
-            18
-          ],
-          "r_data": [
-            0,
-            0,
-            -1,
-            -2,
-            -3,
-            -3,
-            -3,
-            -4,
-            -4,
-            -4,
-            -4,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5
-          ],
-          "y_min": -6,
-          "y_max": 19,
-          "unit": "Seasons Led"
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi pulled away in cumulative assists from early in their careers.",
-        "footnote": "Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Cumulative Senior Assists",
-          "type": "line",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                null,
-                null,
-                0,
-                9,
-                14,
-                33,
-                54,
-                67,
-                100,
-                136,
-                156,
-                173,
-                208,
-                236,
-                258,
-                281,
-                304,
-                331,
-                351,
-                368,
-                394,
-                411,
-                426,
-                456,
-                467
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                6,
-                17,
-                32,
-                42,
-                66,
-                76,
-                88,
-                102,
-                122,
-                140,
-                156,
-                176,
-                199,
-                216,
-                230,
-                241,
-                255,
-                264,
-                271,
-                276,
-                281,
-                297,
-                302,
-                307,
-                307
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 530.0,
-          "x_title": "Season",
-          "y_title": "Assists",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi dominates league assists; Ronaldo edges Champions League assists.",
-        "footnote": "*Official competitions; friendlies excluded from the international column. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Assists by Competition",
-          "type": "bar",
-          "labels": [
-            "League",
-            "Champions League",
-            "Domestic & Other Cups",
-            "International (official)"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                289,
-                45,
-                64,
-                46
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                187,
-                50,
-                25,
-                33
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 330.0,
-          "x_title": "Competition",
-          "y_title": "Assists",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi: 2\u00d7+ multi-assist matches and 3\u00d7 assist hat-tricks.",
-        "footnote": "*Senior club and international matches with assist tracking from Transfermarkt match performance logs. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Multi-Assist Matches & Single-Game Feats",
-          "type": "bar",
-          "labels": [
-            "Matches with >=2 Assists",
-            "Hat-tricks of Assists (>=3)",
-            "Max Assists in Single Game"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                85,
-                12,
-                5
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                37,
-                4,
-                4
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 96.0,
-          "x_title": "Metric",
-          "y_title": "Count",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      }
-    ],
-    "leader": "messi",
-    "leader_badge": "Messi +160 Assists",
-    "answer": "Messi leads decisively in career assists, assist rate & seasons out-assisting Ronaldo.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +160 Assists"
-      ],
-      [
-        "messi",
-        "Messi +149 Official Assists"
-      ],
-      [
-        "messi",
-        "Messi +13 Assist Seasons"
-      ]
-    ],
-    "ref": "1.2.1",
-    "cat_num": "1.2",
-    "cat_title": "Playmaking & Passing (Volume, Efficiency, Variety & Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Produces more total career assists and multi-assist match feats?",
-    "define_by": "All-time career assists across gross senior fixtures and official competitions, seasonal assist totals, competition splits, and multi-assist match outbursts.",
-    "metrics": "Gross & official career assists, seasonal assists, competition splits (League, UCL, International), and 2+ / 3+ assist matches.",
-    "reliability": {
-      "level": "High",
-      "score": 3.0,
-      "coverage": "Complete 25-season senior career assist logs (774 assists across Transfermarkt & official competition records).",
-      "why": "100% full-career coverage across gross, official, competition, and multi-assist match records."
-    }
-  },
-  {
-    "id": "q2_3",
-    "chapter": 2,
-    "leader": "messi",
-    "leader_badge": "Messi +77.78 xA",
-    "question": "Who generates higher chance-creation efficiency and creative pass quality?",
-    "myth": "Ronaldo creates as many chances as Messi.",
-    "insight_badge": "Expected Assists (xA): Messi 129.86 vs Ronaldo 52.08",
-    "summary": "In Understat's 9-season predictive xA model (2014-2023), Messi generated 129.86 expected assists (delivering 128.0 actual assists) vs Ronaldo's 52.08 xA (57.0 actual assists) \u2014 producing 2.5x more creative expected assists. In Opta telemetry since 2009/10, Messi created 419 big chances vs 179 (2.3x) and delivered 505 defence-splitting throughballs vs 81 (6.2x).",
-    "insights": [
-      {
-        "headline": "Messi averages nearly double Ronaldo's assists per 90 minutes.",
-        "footnote": "*European club & continental appearances with minutes (529 Messi, 485 Ronaldo). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "Assists per 90 (European Club Sample)",
-          "type": "bar",
-          "labels": [
-            "Assists per 90"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.45
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.25
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 0.51,
-          "x_title": "Sample",
-          "y_title": "A/90",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi generated 2\u00d7+ Ronaldo's Expected Assists (xA); both matched xA.",
-        "footnote": "*Understat predictive shot-assist model across European league campaigns (2014-2023). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
-        "chart": {
-          "title": "9-Season Expected Assists (xA) & Actual Assists \u2014 Understat Model",
-          "type": "bar",
-          "labels": [
-            "Expected Assists (xA)",
-            "Actual Assists Delivered"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                129.86,
-                128.0
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                52.08,
-                57.0
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 150.0,
-          "x_title": "Playmaking Metric",
-          "y_title": "Assists / xA",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi: 2\u00d7+ Big Chances and 6\u00d7+ accurate throughballs.",
-        "footnote": "*Opta event telemetry across European League & UEFA Champions League fixtures. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Creative Quality Metrics (Opta All-Time)",
-          "type": "bar",
-          "labels": [
-            "Big Chances Created",
-            "Defence-Splitting Throughballs"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                419,
-                505
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                179,
-                81
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 570.0,
-          "x_title": "Playmaking Metric",
-          "y_title": "Count",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15+ European seasons of Opta chance-creation tracking.",
-          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi delivered 6\u00d7+ more accurate throughballs across Europe.",
-        "footnote": "*Opta event telemetry across European league and UEFA Champions League fixtures since 2009/10. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Accurate Defence-Splitting Throughballs (Opta)",
-          "type": "bar",
-          "labels": [
-            "Combined (League + UCL)",
-            "Domestic Leagues",
-            "UEFA Champions League"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                505,
-                413,
-                92
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                81,
-                67,
-                14
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 570.0,
-          "x_title": "Competition Tier",
-          "y_title": "Throughballs",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15+ European seasons of Opta chance-creation tracking.",
-          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi created 2\u00d7+ more Big Chances in European club play.",
-        "footnote": "*Opta definition: clear-cut opportunity where a player is reasonably expected to score. Tracked since 2010/11. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Big Chances Created (Opta)",
-          "type": "bar",
-          "labels": [
-            "Combined (League + UCL)",
-            "Domestic Leagues",
-            "UEFA Champions League"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                419,
-                342,
-                77
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                179,
-                134,
-                45
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 470.0,
-          "x_title": "Competition Tier",
-          "y_title": "Big Chances Created",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15+ European seasons of Opta chance-creation tracking.",
-          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi delivered far more key passes across European competition.",
-        "footnote": "*Final pass leading directly to a teammate shot attempt. Opta telemetry since 2009/10. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta Playmaking Archive & Transfermarkt Logs (2004\u20132026; N=774 career assists)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Key Passes Delivered (Opta)",
-          "type": "bar",
-          "labels": [
-            "Combined (League + UCL)",
-            "Domestic Leagues",
-            "UEFA Champions League"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                1544,
-                1253,
-                291
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                890,
-                677,
-                213
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1800.0,
-          "x_title": "Competition Tier",
-          "y_title": "Key Passes",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15+ European seasons of Opta chance-creation tracking.",
-          "why": "Meets the 15+ season threshold for Big Chances, throughballs, and key passes."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi out-created Ronaldo in Expected Assists (xA) in every shared European season.",
-        "footnote": "*Seasonal Expected Assists (xA) across European league campaigns (2014/15\u20132022/23; Ronaldo's 2021/22 combines Serie A and Premier League minutes). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
-        "chart": {
-          "title": "Expected Assists (xA) per Season (2014/15\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                17.61,
-                15.87,
-                13.96,
-                15.1,
-                15.34,
-                16.59,
-                11.42,
-                8.68,
-                15.24
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                13.6,
-                8.61,
-                4.59,
-                5.52,
-                5.19,
-                6.07,
-                3.85,
-                4.46,
-                0.31
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 20.0,
-          "x_title": "Season",
-          "y_title": "Expected Assists (xA)",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "lead_sub_chart": {
-          "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
-          "labels": [
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "m_data": [
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            8,
-            9
-          ],
-          "r_data": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            0
-          ],
-          "y_min": -1,
-          "y_max": 10,
-          "unit": "Seasons Led"
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Ronaldo's teammates slightly outperformed xA; Messi's finished slightly below expectation.",
-        "footnote": "*Teammate finishing surplus = Actual Assists minus Expected Assists (xA) per season (2014/15\u20132022/23). Positive values indicate teammates converted chances above expectation. Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
-        "chart": {
-          "title": "Teammate Finishing Surplus per Season (Assists - xA)",
-          "type": "bar",
-          "labels": [
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.39,
-                0.13,
-                -4.96,
-                -3.1,
-                -2.34,
-                3.41,
-                -2.42,
-                4.32,
-                0.76
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                2.4,
-                2.39,
-                1.41,
-                -0.52,
-                2.81,
-                -1.07,
-                -0.85,
-                -1.46,
-                -0.31
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": -5.6,
-          "y_max": 4.9,
-          "x_title": "Season",
-          "y_title": "Assists - xA",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Per 90 minutes, Messi generated roughly triple Ronaldo's Expected Assists every season.",
-        "footnote": "*xA per 90 minutes (2015/16\u20132022/23). 2014/15 is left null because the shot-level mirror lacks season playing minutes (no synthetic estimation). Source: <a href=\"https://huggingface.co/datasets/aloobun/fbref_understat_combined\" target=\"_blank\" rel=\"noopener noreferrer\">Understat Predictive Shot & Assist Models (2014\u20132023)</a> (Verified Open Mirror)",
-        "chart": {
-          "title": "Expected Assists (xA) per 90 Minutes by Season (2015/16\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                null,
-                0.524,
-                0.444,
-                0.454,
-                0.511,
-                0.519,
-                0.341,
-                0.363,
-                0.48
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                null,
-                0.243,
-                0.162,
-                0.216,
-                0.174,
-                0.187,
-                0.123,
-                0.161,
-                0.054
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 0.59,
-          "x_title": "Season",
-          "y_title": "xA / 90",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      }
-    ],
-    "answer": "Messi generates far higher Expected Assists (xA), key passes & big chances created.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +77.78 xA"
-      ],
-      [
-        "messi",
-        "Messi +240 Big Chances"
-      ],
-      [
-        "messi",
-        "Messi +424 Throughballs"
-      ]
-    ],
-    "ref": "1.2.2",
-    "cat_num": "1.2",
-    "cat_title": "Playmaking & Passing (Volume, Efficiency, Variety & Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Generates higher chance-creation efficiency and creative pass quality?",
-    "define_by": "Per-90 assist rate, Expected Assists (xA), defence-splitting throughballs, Big Chances Created, and Key Passes delivered.",
-    "metrics": "Assists per 90, Expected Assists (xA), accurate throughballs, Big Chances Created, and Key Passes.",
-    "reliability": {
-      "level": "High",
-      "score": 2.44,
-      "coverage": "Opta all-time European Big Chances, throughballs & key passes (15+ seasons) + 9-season Understat xA model.",
-      "why": "Opta chance-creation totals span 15+ European seasons, while Understat xA covers 9 tracked seasons (2014/15 onwards)."
-    }
-  },
-  {
-    "id": "q2_2",
-    "chapter": 2,
-    "question": "Who exhibits broader passing mechanics and progressive range?",
-    "myth": "Messi only plays short passes; Ronaldo is just as involved in build-up.",
-    "insight_badge": "Passes/match: Messi 52.5 vs Ronaldo 27.4",
-    "summary": "Across Transfermarkt matches with passing data (412 Messi, 404 Ronaldo), Messi attempted 52.5 passes per match (83.3% completed) vs Ronaldo's 27.4 (83.3%). In StatsBomb's tournament sample, Messi was more accurate at every range.",
-    "insights": [
-      {
-        "headline": "Messi attempts and completes nearly 2\u00d7 as many passes per match.",
-        "footnote": "*Transfermarkt matches with passing data (412 Messi, 404 Ronaldo); StatsBomb = 14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) | <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
-        "chart": {
-          "title": "Passing Volume per Match",
-          "type": "bar",
-          "labels": [
-            "TM Completed",
-            "TM Attempted",
-            "StatsBomb Completed"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                43.7,
-                52.5,
-                48.4
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                22.8,
-                27.4,
-                21.9
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 59.0,
-          "x_title": "Metric",
-          "y_title": "Passes per Match",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi leads pass completion (%) across every distance range.",
-        "footnote": "*StatsBomb pass length in yards: short <15, medium 15-30, long >=30. 14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
-        "chart": {
-          "title": "Pass Completion by Range (%)",
-          "type": "bar",
-          "labels": [
-            "Short (<15y)",
-            "Medium (15-30y)",
-            "Long (>=30y)"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                87.9,
-                85.0,
-                67.0
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                83.5,
-                74.8,
-                62.5
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 99.0,
-          "x_title": "Range",
-          "y_title": "Completion (%)",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi completes far more long passes and switches of play.",
-        "footnote": "*Totals in the StatsBomb sample (14 Messi / 14 Ronaldo matches in supplementary StatsBomb H2H/tournament sample). Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised Asymmetric Sample))",
-        "chart": {
-          "title": "Long Passes & Switches (Totals)",
-          "type": "bar",
-          "labels": [
-            "Completed Long Passes (>=30y)",
-            "Switches of Play"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                69,
-                17
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                10,
-                5
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 78.0,
-          "x_title": "Metric",
-          "y_title": "Count",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Both favour ground passes, Messi slightly more often.",
-        "footnote": "*Share of all passes by height. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Open Data (Supplementary Open Data Sample)</a> (Official Open Data Git Repository (Deprioritised H2H Sample))",
-        "chart": {
-          "title": "Pass Delivery Height Profile (%)",
-          "type": "bar",
-          "labels": [
-            "Ground Passes",
-            "Low Passes",
-            "High Passes"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                80.6,
-                8.6,
-                10.8
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                77.3,
-                11.2,
-                11.5
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 91.0,
-          "x_title": "Height Category",
-          "y_title": "Share of Passes (%)",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi completes roughly 5\u00d7 more progressive passes.",
-        "footnote": "*StatsBomb event telemetry across 27 shared head-to-head fixtures. Progressive pass definition: completed forward pass moving ball >=10 yards closer to goal from outside own defensive 40%. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Event Telemetry (2009\u20132018; N=32 H2H matches)</a> (Official Open Data Git Repository)",
-        "chart": {
-          "title": "Passing Volume & Progressive Counts (StatsBomb Sample)",
-          "type": "bar",
-          "labels": [
-            "Total Passes Attempted",
-            "Completed Passes",
-            "Progressive Passes (>=10 yds)"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                805,
-                678,
-                105
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                384,
-                307,
-                21
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 910.0,
-          "x_title": "Passing Category",
-          "y_title": "Passes",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": false
-      },
-      {
-        "headline": "A far larger share of Messi's passes progress the ball upfield.",
-        "footnote": "*Share of passes that successfully advance play towards the opponent's goal line. StatsBomb sample. Source: <a href=\"https://github.com/statsbomb/open-data\" target=\"_blank\" rel=\"noopener noreferrer\">StatsBomb Event Telemetry (2009\u20132018; N=32 H2H matches)</a> (Official Open Data Git Repository)",
-        "chart": {
-          "title": "Passing Accuracy & Progressive Share (%)",
-          "type": "bar",
-          "labels": [
-            "Pass Completion Rate (%)",
-            "Progressive % of Total Passes",
-            "Progressive % of Completed Passes"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                84.2,
-                13.0,
-                15.5
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                79.9,
-                5.5,
-                6.8
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 95.0,
-          "x_title": "Metric",
-          "y_title": "Percent",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "StatsBomb Open Data sample (asymmetric club coverage between players).",
-          "why": "StatsBomb open event data covers many more Messi Barcelona seasons than Ronaldo seasons."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi cleared the Big-5 90th percentile for passes/90; Ronaldo sat below playmakers.",
-        "footnote": "*FBref Big-5 league match logs (2017/18\u20132024/25, >=5 matches & >=270 mins/season). Dashed lines: Top-10 & 90th percentile among all Big-5 attackers and midfielders (N=896\u2013980 players/season with >=900 mins). Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_advanced_match_stats\" target=\"_blank\" rel=\"noopener noreferrer\">FBref / Opta Advanced Team & Player Match Telemetry (2017\u20132025)</a> (Open Data Release) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Completed Passes per 90 Minutes by Season (2017/18\u20132024/25)",
-          "type": "line",
-          "labels": [
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                46.3,
-                49.9,
-                52.3,
-                57.7,
-                58.1,
-                51.2,
-                41.0,
-                41.9
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                24.2,
-                29.4,
-                31.6,
-                26.0,
-                26.6,
-                20.7,
-                null,
-                null
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Big-5 Att/Mid",
-              "data": [
-                86.07,
-                82.47,
-                81.43,
-                85.62,
-                79.11,
-                80.25,
-                88.28,
-                89.36
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Big-5 Att/Mid (N=896\u2013980/yr)",
-              "data": [
-                51.31,
-                51.92,
-                50.95,
-                52.97,
-                50.85,
-                50.63,
-                52.14,
-                51.11
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 101.0,
-          "x_title": "Season",
-          "y_title": "Completed Passes / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi matched or beat Big-5 Top-10 progressive passers every European season.",
-        "footnote": "*Progressive passes per 90 minutes across FBref Big-5 league match logs (2017/18\u20132024/25). Dashed lines: Top-10 & 90th percentile Big-5 attackers/midfielders (N=896\u2013980 players/season with >=900 mins). Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_advanced_match_stats\" target=\"_blank\" rel=\"noopener noreferrer\">FBref / Opta Advanced Team & Player Match Telemetry (2017\u20132025)</a> (Open Data Release) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Progressive Passes per 90 Minutes by Season (2017/18\u20132024/25)",
-          "type": "line",
-          "labels": [
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                9.99,
-                10.88,
-                10.09,
-                5.98,
-                0.0,
-                0.0,
-                9.78,
-                9.75
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                3.9,
-                0.0,
-                0.0,
-                0.0,
-                2.32,
-                2.06,
-                null,
-                null
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Big-5 Att/Mid",
-              "data": [
-                10.18,
-                9.56,
-                9.3,
-                8.84,
-                8.21,
-                10.5,
-                10.44,
-                10.34
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Big-5 Att/Mid (N=896\u2013980/yr)",
-              "data": [
-                5.72,
-                5.59,
-                5.4,
-                5.36,
-                5.15,
-                6.52,
-                6.34,
-                6.29
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 13.0,
-          "x_title": "Season",
-          "y_title": "Progressive Passes / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      }
-    ],
-    "leader": "messi",
-    "leader_badge": "Messi +25.1 Passes/Match",
-    "answer": "Messi attempts & completes far more passes per match across every range.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +25.1 Passes/Match"
-      ],
-      [
-        "messi",
-        "Messi +4.4% Short Pass Acc"
-      ],
-      [
-        "messi",
-        "Messi +59 Long Passes"
-      ]
-    ],
-    "ref": "1.2.3",
-    "cat_num": "1.2",
-    "cat_title": "Playmaking & Passing (Volume, Efficiency, Variety & Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Exhibits broader passing mechanics and progressive range?",
-    "define_by": "Passing volume, completion rates across short/medium/long ranges, switches of play, and progressive passing rates.",
-    "metrics": "Passes/match, completion % by distance range, completed long passes & switches, and progressive pass volume & share.",
-    "reliability": {
-      "level": "Low",
-      "score": 1.25,
-      "coverage": "Transfermarkt match passes + FBref/Opta seasonal passing (2017/18\u20132024/25) + StatsBomb Open Data progressive sample.",
-      "why": "Only 5\u20138 recent seasons have uniform FBref progressive/range tracking, and StatsBomb Open Data has asymmetric club coverage (19 Messi vs 9 Ronaldo seasons)."
-    }
-  },
-  {
-    "id": "q2_team",
-    "chapter": 2,
-    "question": "Who carries a larger share of team build-up and big-game assists?",
+    "question": "Who delivers more big-game assists in knockouts and against top-4 opponents?",
     "myth": "Both accounted for similar shares of their team's on-ball progression.",
     "insight_badge": "Messi leads team passing, dribbling, and carry-distance share",
     "summary": "Measures the share of total team passes, completed dribbles, and ball-carrying distance executed by each player.",
@@ -9907,8 +12772,8 @@ window.INSIGHTS_DATA = [
       }
     ],
     "leader": "messi",
-    "leader_badge": "Messi +23.3% Team Dribbles",
-    "answer": "Messi carried far more of his team's passes, dribbles & carry distance, and assisted a wider set of teammates.",
+    "leader_badge": "Messi +25 KO Assists",
+    "answer": "Messi delivered far more tracked knockout assists and higher assist output against top-table opposition.",
     "metric_tags": [
       [
         "messi",
@@ -9927,14 +12792,14 @@ window.INSIGHTS_DATA = [
         "Messi +25 KO Assists"
       ]
     ],
-    "ref": "1.2.4",
-    "cat_num": "1.2",
-    "cat_title": "Playmaking & Passing (Volume, Efficiency, Variety & Importance)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Carries a larger share of team build-up and big-game assists?",
-    "define_by": "Proportion of team total passes, dribbles, and carry distance executed, breadth of teammates assisted, knockout-round assists, and assists vs eventual Top-4 and Bottom-4 clubs.",
-    "metrics": "Player % of team passes/dribbles/carry distance, unique teammates assisted, knockout assists (total & per 90), and assists vs eventual Top-4 & Bottom-4 clubs.",
+    "ref": "4.2",
+    "cat_num": "4.0",
+    "cat_title": "Big-Game Impact, Win Lift & Holistic Match Dominance",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
+    "who_is": "Delivers more big-game assists in knockouts and against top-4 opponents?",
+    "define_by": "Knockout-round assists (total & per 90) and assists vs eventual Top-4 and Bottom-4 clubs.",
+    "metrics": "Knockout assists (total & per 90) and assists vs eventual Top-4 & Bottom-4 clubs.",
     "reliability": {
       "level": "Medium",
       "score": 2.0,
@@ -9943,2872 +12808,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q4_1",
-    "chapter": 1,
-    "question": "Who dribbles more across career volume and per-90 frequency?",
-    "myth": "Both operated with similar dribbling frequency and take-on volume.",
-    "insight_badge": "Opta European Dribbles: Messi 3,093 (4.58/90) vs Ronaldo 1,655 (2.22/90)",
-    "summary": "Messi completed 3,093 successful European dribbles (4.58 per 90) vs Ronaldo's 1,655 (2.22 per 90), and led in every tracked Opta season from 2009/10 to 2023/24.",
-    "insights": [
-      {
-        "headline": "Messi completed nearly 2\u00d7 as many European dribbles.",
-        "footnote": "*Opta / WhoScored all-time European League & UEFA Champions League records. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "All-Time Successful Dribbles (Opta)",
-          "type": "bar",
-          "labels": [
-            "Domestic League",
-            "UEFA Champions League",
-            "Combined Career"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                2406,
-                687,
-                3093
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                1219,
-                436,
-                1655
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 3500.0,
-          "x_title": "Competition Tier",
-          "y_title": "Successful Dribbles",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi averages 2\u00d7+ Ronaldo's successful dribbles per 90.",
-        "footnote": "*Dribbles per 90 minutes across all instrumented European club minutes. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Successful Dribbles per 90 Minutes (Opta)",
-          "type": "bar",
-          "labels": [
-            "Domestic League",
-            "UEFA Champions League",
-            "Combined Career"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                4.59,
-                4.55,
-                4.58
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                2.1,
-                2.46,
-                2.22
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 5.2,
-          "x_title": "Competition Tier",
-          "y_title": "Dribbles / 90m",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi led dribbles in every Opta season, clearing the Big-5 Top-10 average.",
-        "footnote": "*Season-by-season successful take-ons across domestic league and European competition from Opta telemetry (2009/10\u20132023/24). Dashed lines (2017/18\u20132023/24): Big-5 domestic league Top-10 & 90th percentile among attackers/midfielders (N=923\u2013970 players/season with >=900 mins). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Successful Dribbles per Season (2009/10\u20132023/24)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                206,
-                265,
-                222,
-                143,
-                169,
-                266,
-                151,
-                154,
-                222,
-                169,
-                239,
-                188,
-                87,
-                116,
-                62
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                105,
-                107,
-                102,
-                81,
-                92,
-                79,
-                60,
-                40,
-                53,
-                63,
-                67,
-                68,
-                30,
-                27,
-                17
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Big-5 Att/Mid (League)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                124.7,
-                120.4,
-                124.9,
-                111.5,
-                99.5,
-                89.2,
-                96.7
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Big-5 (N=923\u2013970/yr)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                55.0,
-                49.0,
-                53.0,
-                50.0,
-                46.0,
-                45.6,
-                42.0
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 300.0,
-          "x_title": "Season",
-          "y_title": "Successful Dribbles",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi stayed well above Big-5 Top-10 dribbles/90; Ronaldo sat below the 90th pct.",
-        "footnote": "*Opta seasonal successful dribbles normalised by official Transfermarkt minutes played per season (2009/10\u20132023/24). Dashed benchmarks (2017/18\u20132023/24): Big-5 Top-10 & 90th percentile dribbles/90 (N=923\u2013970 players/season with >=900 mins). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download) | <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Successful Dribbles per 90 Minutes by Season (2009/10\u20132023/24)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                4.21,
-                5.21,
-                3.83,
-                3.16,
-                4.06,
-                4.73,
-                3.21,
-                3.11,
-                4.47,
-                3.78,
-                5.64,
-                4.04,
-                2.73,
-                2.21,
-                2.81
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                3.24,
-                2.09,
-                1.87,
-                1.57,
-                2.05,
-                1.53,
-                1.26,
-                0.87,
-                1.3,
-                1.56,
-                1.48,
-                1.63,
-                0.84,
-                0.88,
-                0.39
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Big-5 Drib/90",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                5.15,
-                4.96,
-                5.0,
-                4.61,
-                4.3,
-                4.19,
-                4.09
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Big-5 Drib/90 (N=923\u2013970/yr)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                2.36,
-                2.11,
-                2.42,
-                2.21,
-                2.07,
-                1.97,
-                2.01
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 6.4,
-          "x_title": "Season",
-          "y_title": "Dribbles / 90",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      }
-    ],
-    "leader": "messi",
-    "leader_badge": "Messi +1,438 Dribbles",
-    "answer": "Messi completed nearly twice as many European dribbles and led per-ninety take-ons in every tracked season.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +1,438 Dribbles"
-      ],
-      [
-        "messi",
-        "Messi +2.36 Dribbles/90"
-      ]
-    ],
-    "ref": "1.3.1",
-    "cat_num": "1.3",
-    "cat_title": "Dribbling & 1v1 Ball Progression (Opta European Telemetry)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Dribbles more across career volume and per-90 frequency?",
-    "define_by": "Career successful take-ons, seasonal dribble totals, and dribbles per 90 minutes across European competition.",
-    "metrics": "Opta career successful dribbles, dribbles per 90 minutes, and seasonal dribble volume & per-90 trajectories (2009/10\u20132023/24).",
-    "reliability": {
-      "level": "High",
-      "score": 3.0,
-      "coverage": "Opta European league & UCL dribbling telemetry across 15 consecutive seasons (2009/10\u20132023/24).",
-      "why": "Covers 15 consecutive European prime seasons (\u226566% threshold) with consistent Opta take-on definitions for both players."
-    }
-  },
-  {
-    "id": "q3_1",
-    "chapter": 3,
-    "question": "Who produces more combined Goals + Assists across career, seasons, and ages?",
-    "myth": "Ronaldo's goal lead makes him the bigger overall contributor.",
-    "insight_badge": "G+A: Messi 1404 vs Ronaldo 1286",
-    "summary": "Messi has 1404 goal contributions in 1184 matches (1.19 per match, 1.3 per 90) vs Ronaldo's 1286 in 1337 (0.96, 1.06).",
-    "insights": [
-      {
-        "headline": "Messi leads combined Goals + Assists; Ronaldo's goals keep the gap relatively close.",
-        "footnote": "*G+A = goals + assists per Transfermarkt match records. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Career Goals + Assists",
-          "type": "bar",
-          "labels": [
-            "Gross G+A",
-            "Official G+A"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                1404,
-                1326
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                1286,
-                1252
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1600.0,
-          "x_title": "Scope",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi leads domestic league G+A; Ronaldo leads UCL and international G+A.",
-        "footnote": "*Official competitions. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "G+A by Competition",
-          "type": "bar",
-          "labels": [
-            "League",
-            "Champions League",
-            "Domestic & Other Cups",
-            "International (official)"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                861,
-                174,
-                174,
-                117
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                795,
-                190,
-                110,
-                157
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 970.0,
-          "x_title": "Competition",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi posts a higher G+A rate per match and per 90 minutes.",
-        "footnote": "*Played matches: 1184 Messi (97440 min), 1337 Ronaldo (109271 min). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "G+A Rate",
-          "type": "bar",
-          "labels": [
-            "Per Match",
-            "Per 90 Minutes"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                1.19,
-                1.3
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.96,
-                1.06
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1.5,
-          "x_title": "Rate",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi hit the higher G+A peak; both towered above Top-10 European attackers.",
-        "footnote": "*Season = Aug-Jul, club + country. Dashed benchmarks (2012/13\u20132025/26): Transfermarkt Top-10 attackers & 90th percentile G+A across club competitions (N=909\u20131,066 attackers/season with >=900 mins). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint) Source: <a href=\"https://github.com/JaseZiv/worldfootballR_data/releases/tag/fb_big5_advanced_season_stats\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt European Attackers & FBref Big-5 Peer Benchmarks (2012\u20132026)</a> (Peer Benchmark Audit)",
-        "chart": {
-          "title": "Goals + Assists per Season",
-          "type": "line",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                null,
-                null,
-                1,
-                19,
-                26,
-                38,
-                62,
-                61,
-                90,
-                118,
-                89,
-                65,
-                97,
-                78,
-                79,
-                75,
-                77,
-                59,
-                65,
-                39,
-                66,
-                45,
-                51,
-                75,
-                29
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                11,
-                19,
-                31,
-                25,
-                52,
-                56,
-                39,
-                48,
-                76,
-                87,
-                75,
-                82,
-                89,
-                74,
-                70,
-                65,
-                45,
-                55,
-                55,
-                37,
-                28,
-                67,
-                48,
-                43,
-                9
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Top 10 Forwards G+A (Club)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                50.1,
-                47.0,
-                49.6,
-                56.8,
-                52.0,
-                50.1,
-                48.7,
-                46.4,
-                46.3,
-                47.6,
-                44.2,
-                43.7,
-                49.0,
-                51.7,
-                null
-              ],
-              "borderColor": "#facc15",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                6,
-                4
-              ],
-              "borderWidth": 2.0,
-              "pointRadius": 2.0,
-              "tension": 0.25,
-              "fill": false
-            },
-            {
-              "label": "90th Pct Forwards (N=909\u20131,066/yr)",
-              "data": [
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                null,
-                22.2,
-                22.0,
-                20.0,
-                21.0,
-                21.0,
-                22.0,
-                21.0,
-                20.8,
-                20.0,
-                20.6,
-                20.0,
-                21.0,
-                21.0,
-                19.0,
-                null
-              ],
-              "borderColor": "#94a3b8",
-              "backgroundColor": "transparent",
-              "borderDash": [
-                3,
-                3
-              ],
-              "borderWidth": 1.8,
-              "pointRadius": 1.5,
-              "tension": 0.25,
-              "fill": false
-            }
-          ],
-          "y_min": 0,
-          "y_max": 140.0,
-          "x_title": "Season",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi out-produced Ronaldo in G+A across most shared seasons.",
-        "footnote": "*Bar = Messi G+A - Ronaldo G+A. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Season G+A Difference (Messi - Ronaldo)",
-          "type": "bar",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "stacked": true,
-          "datasets": [
-            {
-              "label": "Messi Leads (+)",
-              "data": [
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                23,
-                13,
-                14,
-                31,
-                14,
-                0,
-                8,
-                4,
-                9,
-                10,
-                32,
-                4,
-                10,
-                2,
-                38,
-                0,
-                3,
-                32,
-                20
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo Leads (-)",
-              "data": [
-                -11,
-                -19,
-                -30,
-                -6,
-                -26,
-                -18,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -17,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                0,
-                -22,
-                0,
-                0,
-                0
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": -34.0,
-          "y_max": 43.0,
-          "x_title": "Season",
-          "y_title": "Difference",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "lead_sub_chart": {
-          "title": "Cumulative Seasons Led (Top: Messi | Bottom: Ronaldo)",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "m_data": [
-            0,
-            0,
-            0,
-            0,
-            0,
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            5,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            13,
-            14,
-            14,
-            15,
-            16,
-            17
-          ],
-          "r_data": [
-            0,
-            0,
-            -1,
-            -2,
-            -3,
-            -4,
-            -4,
-            -4,
-            -4,
-            -4,
-            -4,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -6,
-            -6,
-            -6,
-            -6
-          ],
-          "y_min": -7,
-          "y_max": 18,
-          "unit": "Seasons Led"
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi led G+A across most biological ages; Ronaldo led at earliest & latest ages.",
-        "footnote": "*G+A in matches played at each integer age. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "G+A at Each Biological Age",
-          "type": "line",
-          "labels": [
-            "Age 18",
-            "Age 19",
-            "Age 20",
-            "Age 21",
-            "Age 22",
-            "Age 23",
-            "Age 24",
-            "Age 25",
-            "Age 26",
-            "Age 27",
-            "Age 28",
-            "Age 29",
-            "Age 30",
-            "Age 31",
-            "Age 32",
-            "Age 33",
-            "Age 34",
-            "Age 35",
-            "Age 36",
-            "Age 37",
-            "Age 38",
-            "Age 39",
-            "Age 40",
-            "Age 41"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                19,
-                23,
-                41,
-                62,
-                60,
-                88,
-                121,
-                89,
-                62,
-                97,
-                81,
-                79,
-                72,
-                79,
-                49,
-                69,
-                45,
-                63,
-                48,
-                40,
-                80,
-                36,
-                null,
-                null
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                7,
-                34,
-                24,
-                42,
-                54,
-                46,
-                34,
-                76,
-                77,
-                83,
-                83,
-                82,
-                78,
-                68,
-                66,
-                64,
-                53,
-                49,
-                47,
-                22,
-                62,
-                58,
-                41,
-                26
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 140.0,
-          "x_title": "Age",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "lead_sub_chart": {
-          "title": "Cumulative Ages Led (Top: Messi | Bottom: Ronaldo)",
-          "labels": [
-            "Age 18",
-            "Age 19",
-            "Age 20",
-            "Age 21",
-            "Age 22",
-            "Age 23",
-            "Age 24",
-            "Age 25",
-            "Age 26",
-            "Age 27",
-            "Age 28",
-            "Age 29",
-            "Age 30",
-            "Age 31",
-            "Age 32",
-            "Age 33",
-            "Age 34",
-            "Age 35",
-            "Age 36",
-            "Age 37",
-            "Age 38",
-            "Age 39",
-            "Age 40",
-            "Age 41"
-          ],
-          "m_data": [
-            1,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            7,
-            7,
-            8,
-            8,
-            8,
-            8,
-            9,
-            9,
-            10,
-            10,
-            11,
-            12,
-            13,
-            14,
-            14,
-            14,
-            14
-          ],
-          "r_data": [
-            0,
-            -1,
-            -1,
-            -1,
-            -1,
-            -1,
-            -1,
-            -1,
-            -2,
-            -2,
-            -3,
-            -4,
-            -5,
-            -5,
-            -6,
-            -6,
-            -7,
-            -7,
-            -7,
-            -7,
-            -7,
-            -8,
-            -8,
-            -8
-          ],
-          "y_min": -9,
-          "y_max": 15,
-          "unit": "Ages Led"
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi held a clear cumulative G+A lead at every shared biological age.",
-        "footnote": "Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Cumulative G+A by Biological Age",
-          "type": "line",
-          "labels": [
-            "Age 18",
-            "Age 19",
-            "Age 20",
-            "Age 21",
-            "Age 22",
-            "Age 23",
-            "Age 24",
-            "Age 25",
-            "Age 26",
-            "Age 27",
-            "Age 28",
-            "Age 29",
-            "Age 30",
-            "Age 31",
-            "Age 32",
-            "Age 33",
-            "Age 34",
-            "Age 35",
-            "Age 36",
-            "Age 37",
-            "Age 38",
-            "Age 39",
-            "Age 40",
-            "Age 41"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                20,
-                43,
-                84,
-                146,
-                206,
-                294,
-                415,
-                504,
-                566,
-                663,
-                744,
-                823,
-                895,
-                974,
-                1023,
-                1092,
-                1137,
-                1200,
-                1248,
-                1288,
-                1368,
-                1404,
-                null,
-                null
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                17,
-                51,
-                75,
-                117,
-                171,
-                217,
-                251,
-                327,
-                404,
-                487,
-                570,
-                652,
-                730,
-                798,
-                864,
-                928,
-                981,
-                1030,
-                1077,
-                1099,
-                1161,
-                1219,
-                1260,
-                1286
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1600.0,
-          "x_title": "Age",
-          "y_title": "Cumulative G+A",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career / complete official tournament or award records (20\u201325 seasons / 100% coverage).",
-          "why": "Cross-verified official match, goal, assist, or honours records covering \u226566% (up to 100%) of both careers."
-        },
-        "hero": true
-      }
-    ],
-    "leader": "messi",
-    "leader_badge": "Messi +118 G+A",
-    "answer": "Messi leads combined Goals + Assists across gross & official play in fewer appearances.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +118 G+A"
-      ],
-      [
-        "messi",
-        "Messi +0.24 G+A/90"
-      ],
-      [
-        "messi",
-        "Messi +0.23 G+A/Match"
-      ]
-    ],
-    "ref": "1.4.1",
-    "cat_num": "1.4",
-    "cat_title": "Combined Attacking Output (G+A Aggregator of 1.1 & 1.2)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Produces more combined Goals + Assists across career, seasons, and ages?",
-    "define_by": "Total direct goal contributions (Goals + Assists) across all senior levels, competitions, seasonal timelines, and biological ages.",
-    "metrics": "Gross & official G+A, League/UCL/International G+A, G+A per match & per 90, seasonal G+A difference, and same-age cumulative G+A.",
-    "reliability": {
-      "level": "High",
-      "score": 3.0,
-      "coverage": "Complete 25-season senior career Goals + Assists across all club and international competitions.",
-      "why": "100% full-career coverage combining verified goal and assist logs across seasons, competitions, and matched ages."
-    }
-  },
-  {
-    "id": "q3_team",
-    "chapter": 3,
-    "question": "Who accounts for a higher share of team goals while on the pitch?",
-    "myth": "Both were involved in roughly the same share of team goals while on the pitch.",
-    "insight_badge": "Messi led on-pitch goal involvement in 17 seasons vs Ronaldo's 6",
-    "summary": "Measures the percentage of team goals scored while on the pitch that were directly scored or assisted by the player.",
-    "insights": [
-      {
-        "headline": "Messi led on-pitch team goal involvement share in most seasons.",
-        "footnote": "*(Goals + assists) \u00c3\u00b7 team goals scored while the player was on the pitch. Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Share of Team Goals Involved In While On Pitch (%)",
-          "type": "line",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                null,
-                null,
-                25.0,
-                35.8,
-                32.9,
-                46.9,
-                43.1,
-                45.5,
-                60.4,
-                62.1,
-                60.5,
-                56.5,
-                56.1,
-                51.3,
-                54.5,
-                54.7,
-                63.1,
-                65.6,
-                48.9,
-                41.9,
-                49.3,
-                59.2,
-                62.2,
-                60.0,
-                69.0
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                44.0,
-                30.2,
-                38.3,
-                27.8,
-                46.0,
-                50.5,
-                41.9,
-                45.3,
-                55.1,
-                47.0,
-                51.0,
-                57.3,
-                60.1,
-                49.7,
-                47.3,
-                52.8,
-                61.6,
-                53.9,
-                48.2,
-                50.7,
-                37.3,
-                49.3,
-                47.1,
-                38.7,
-                39.1
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 78.0,
-          "x_title": "Season",
-          "y_title": "Share (%)",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "lead_sub_chart": {
-          "title": "Cumulative Seasons Leading (Top: Messi | Bottom: Ronaldo)",
-          "labels": [
-            "02-03",
-            "03-04",
-            "04-05",
-            "05-06",
-            "06-07",
-            "07-08",
-            "08-09",
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26",
-            "26-27*"
-          ],
-          "m_data": [
-            0,
-            0,
-            0,
-            1,
-            1,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6,
-            6,
-            6,
-            7,
-            8,
-            9,
-            10,
-            11,
-            12,
-            12,
-            13,
-            14,
-            15,
-            16,
-            17
-          ],
-          "r_data": [
-            0,
-            0,
-            -1,
-            -1,
-            -2,
-            -3,
-            -3,
-            -3,
-            -3,
-            -3,
-            -3,
-            -4,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -5,
-            -6,
-            -6,
-            -6,
-            -6,
-            -6,
-            -6
-          ],
-          "y_min": -7,
-          "y_max": 18,
-          "unit": "Seasons Led"
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "Full senior career team scoring & on-pitch involvement logs (25 seasons).",
-          "why": "Complete career match-by-match goal and assist share coverage."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Combined G+A: Messi edges Top-4 clubs and leads clearly vs Bottom-4.",
-        "footnote": "*Combined G+A vs clubs finishing in that season's eventual Top 4 (Messi N=61, Ronaldo N=57) and eventual Bottom 4 (Messi N=71, Ronaldo N=64) across 2012/13\u20132024/25. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "G+A vs Eventual Season Top-4 & Bottom-4 Clubs (2012/13\u20132024/25)",
-          "type": "bar",
-          "labels": [
-            "vs Eventual Top 4",
-            "vs Eventual Bottom 4"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                50,
-                120
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                43,
-                79
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 140.0,
-          "x_title": "Opponent Tier",
-          "y_title": "G+A",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Per match, Messi leads G+A against both Top-4 and Bottom-4 clubs.",
-        "footnote": "*Combined G+A per match vs eventual Top-4 (Messi N=61, Ronaldo N=57) and eventual Bottom-4 league clubs (Messi N=71, Ronaldo N=64) across 2012/13\u20132024/25. Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "G+A per Match vs Eventual Season Top-4 & Bottom-4 Clubs",
-          "type": "bar",
-          "labels": [
-            "vs Eventual Top 4",
-            "vs Eventual Bottom 4"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.82,
-                1.69
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.75,
-                1.23
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1.9,
-          "x_title": "Opponent Tier",
-          "y_title": "G+A / Match",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Seasonal G+A vs Top-4 clubs tracks closely; Messi edges via assists.",
-        "footnote": "*Combined G+A per season vs clubs finishing in that season's eventual Top 4 (2012/13\u20132022/23 paired European seasons). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "G+A vs Eventual Season Top-4 Clubs by Season (2012/13\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                8,
-                6,
-                6,
-                2,
-                7,
-                5,
-                5,
-                4,
-                2,
-                1,
-                4
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                6,
-                5,
-                4,
-                1,
-                6,
-                4,
-                4,
-                6,
-                1,
-                6,
-                0
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 9.0,
-          "x_title": "Season",
-          "y_title": "G+A vs Top 4",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Both sustained high seasonal G+A against eventual Bottom-4 clubs.",
-        "footnote": "*Combined G+A per season vs clubs finishing in that season's eventual Bottom 4 (2012/13\u20132022/23 paired European seasons). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "G+A vs Eventual Season Bottom-4 Clubs by Season (2012/13\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                12,
-                8,
-                16,
-                14,
-                11,
-                12,
-                9,
-                13,
-                8,
-                9,
-                8
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                12,
-                6,
-                15,
-                10,
-                5,
-                5,
-                6,
-                7,
-                5,
-                7,
-                1
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 18.0,
-          "x_title": "Season",
-          "y_title": "G+A vs Bottom 4",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Team G+A share: Ronaldo edges QF/SF; Messi leads Finals & Top-4 league matches.",
-        "footnote": "*Combined player (Goals + Assists) divided by total team goals scored in matches played across each knockout round and eventual Top-4 league fixtures (2012/13\u20132024/25). Source: <a href=\"https://github.com/dcaribou/transfermarkt-datasets\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match-Level Datasets (dcaribou)</a> (Open Data Release Download)",
-        "chart": {
-          "title": "Share of Team Goals Involved In (G+A %) in Knockouts & vs Top-4 Opponents",
-          "type": "bar",
-          "labels": [
-            "All Knockouts",
-            "Round of 16",
-            "Quarter-Finals",
-            "Semi-Finals",
-            "Finals",
-            "vs Eventual Top-4",
-            "vs Eventual Bottom-4"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                48.4,
-                59.7,
-                33.3,
-                41.5,
-                54.0,
-                51.0,
-                51.1
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                51.4,
-                60.3,
-                60.0,
-                48.7,
-                35.6,
-                47.8,
-                40.3
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 68.0,
-          "x_title": "Competition / Stage",
-          "y_title": "% of Team Goals (G+A Share)",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": true
-      }
-    ],
-    "leader": "messi",
-    "leader_badge": "Messi +11 Team Share Seasons",
-    "answer": "Messi accounted for a higher share of on-pitch team goals across most shared seasons.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +11 Team Share Seasons"
-      ],
-      [
-        "messi",
-        "Messi +7 Top-4 G+A"
-      ]
-    ],
-    "ref": "1.4.2",
-    "cat_num": "1.4",
-    "cat_title": "Combined Attacking Output (G+A Aggregator of 1.1 & 1.2)",
-    "pillar_num": "1.0",
-    "pillar_title": "Contribution to Attack (In Possession)",
-    "who_is": "Accounts for a higher share of team goals while on the pitch?",
-    "define_by": "Percentage of team goals scored while the player was on the pitch that were directly scored or assisted by the player.",
-    "metrics": "On-pitch team goal involvement share (%) and combined G+A vs eventual season Top-4 and Bottom-4 clubs.",
-    "reliability": {
-      "level": "Medium",
-      "score": 2.17,
-      "coverage": "Full-career team goal involvement (%) + 2012/13\u20132024/25 league Top-4/Bottom-4 and knockout G+A splits.",
-      "why": "Full-season team goal involvement spans all 25 seasons; opponent-tier G+A splits cover 2012/13\u20132024/25."
-    }
-  },
-  {
-    "id": "q4_2",
-    "chapter": 4,
-    "leader": "messi",
-    "leader_badge": "Messi +2.10 Pressures/90",
-    "question": "Who works harder off the ball in pressures, tackles, and interceptions?",
-    "myth": "Messi walks and never contributes defensively; Ronaldo presses continuously.",
-    "insight_badge": "Pressures/90: Messi 10.04 vs Ronaldo 7.94; Tackles/90: Messi 0.65 vs Ronaldo 0.38",
-    "summary": "In Opta's defensive tracking per 90 minutes across European club football, Messi leads in active ground pressing (10.04 pressures vs 7.94 per 90) and tackles (0.65 vs 0.38 per 90), while Ronaldo provides defensive clearance height inside the box (0.65 clearances vs 0.01 per 90).",
-    "insights": [
-      {
-        "headline": "Messi leads tackles & pressures/90; Ronaldo leads set-piece clearances/90.",
-        "footnote": "*Opta / WhoScored defensive action telemetry across European league and continental competitions. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Defensive Actions per 90 Minutes (Opta)",
-          "type": "bar",
-          "labels": [
-            "Tackles / 90m",
-            "Interceptions / 90m",
-            "Passes Blocked / 90m",
-            "Clearances / 90m",
-            "Pressures / 90m"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.65,
-                0.35,
-                0.25,
-                0.01,
-                10.04
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.38,
-                0.3,
-                0.17,
-                0.65,
-                7.94
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 12.0,
-          "x_title": "Defensive Metric",
-          "y_title": "Per 90 Minutes",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
-          "why": "Strong 14-season European sample, just below the 15-season High threshold."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Messi recorded higher European tackling rates/90 across seasons.",
-        "footnote": "*Opta / WhoScored seasonal total tackles per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Total Tackles per 90 Minutes by Season (2009/10\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.87,
-                0.74,
-                0.63,
-                0.57,
-                0.49,
-                0.82,
-                0.43,
-                0.82,
-                0.62,
-                0.56,
-                0.58,
-                0.58,
-                0.42,
-                0.78
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.49,
-                0.5,
-                0.57,
-                0.45,
-                0.59,
-                0.24,
-                0.29,
-                0.22,
-                0.31,
-                0.34,
-                0.37,
-                0.16,
-                0.35,
-                0.35
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 0.98,
-          "x_title": "Season",
-          "y_title": "Tackles / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
-          "why": "Strong 14-season European sample, just below the 15-season High threshold."
-        },
-        "hero": false
-      },
-      {
-        "headline": "In recent seasons, Messi continued winning more tackles per 90.",
-        "footnote": "*Transfermarkt match logs with recorded duel statistics (all senior club & country fixtures tracked, 2018/19\u20132025/26; seasons with \u226510 tracked games). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Tackles Won per 90 Minutes by Season (2018/19\u20132025/26)",
-          "type": "line",
-          "labels": [
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.49,
-                0.25,
-                0.4,
-                0.12,
-                0.51,
-                0.4,
-                0.6,
-                0.47
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.26,
-                0.26,
-                0.15,
-                0.2,
-                0.15,
-                0.15,
-                0.09,
-                0.07
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 0.68,
-          "x_title": "Season",
-          "y_title": "Tackles Won / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi intercepted more passes in early Barcelona years before converging in their 30s.",
-        "footnote": "*Opta / WhoScored seasonal interceptions per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Interceptions per 90 Minutes by Season (2009/10\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                1.2,
-                0.69,
-                0.55,
-                0.39,
-                0.17,
-                0.28,
-                0.19,
-                0.17,
-                0.24,
-                0.15,
-                0.23,
-                0.2,
-                0.13,
-                0.13
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.52,
-                0.73,
-                0.55,
-                0.38,
-                0.13,
-                0.04,
-                0.23,
-                0.29,
-                0.23,
-                0.24,
-                0.25,
-                0.19,
-                0.06,
-                0.17
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1.4,
-          "x_title": "Season",
-          "y_title": "Interceptions / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "14 seasons of Opta European defensive tracking (2009/10\u20132022/23).",
-          "why": "Strong 14-season European sample, just below the 15-season High threshold."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi applied more defensive pressures/90 in every tracked season.",
-        "footnote": "*Opta / StatsPerform domestic league defensive pressures per 90 minutes (2017/18\u20132021/22). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Defensive Pressures per 90 Minutes by Season (2017/18\u20132021/22)",
-          "type": "line",
-          "labels": [
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                12.4,
-                10.76,
-                8.97,
-                8.67,
-                9.21
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                8.85,
-                9.4,
-                7.65,
-                7.22,
-                6.66
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 14.0,
-          "x_title": "Season",
-          "y_title": "Pressures / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Low",
-          "score": 1,
-          "coverage": "5\u20136 season European league telemetry window.",
-          "why": "Covers fewer than 7 seasons (<35% of career span) due to provider availability."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi blocked slightly more passes/90 across most European campaigns.",
-        "footnote": "*Opta / WhoScored seasonal passes blocked per 90 minutes across League and UEFA Champions League fixtures (2013/14\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Passes Blocked per 90 Minutes by Season (2013/14\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.23,
-                0.72,
-                0.19,
-                0.22,
-                0.33,
-                0.41,
-                0.3,
-                0.35,
-                0.29,
-                0.37
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.28,
-                0.37,
-                0.13,
-                0.26,
-                0.31,
-                0.16,
-                0.2,
-                0.21,
-                0.41,
-                0.0
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 0.81,
-          "x_title": "Season",
-          "y_title": "Passes Blocked / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "Medium",
-          "score": 2,
-          "coverage": "Multi-season tracked European league window (7\u201314 seasons / 35\u201365% career coverage).",
-          "why": "Solid multi-season provider sample (Understat/Opta/FBref/Transfermarkt) covering shared prime years."
-        },
-        "hero": false
-      }
-    ],
-    "answer": "Messi logs more pressures, tackles, interceptions & pass blocks per ninety.",
-    "metric_tags": [
-      [
-        "messi",
-        "Messi +0.27 Tackles/90"
-      ],
-      [
-        "messi",
-        "Messi +2.10 Pressures/90"
-      ],
-      [
-        "ronaldo",
-        "Ronaldo +0.64 Clearances/90"
-      ]
-    ],
-    "ref": "2.1.1",
-    "cat_num": "2.1",
-    "cat_title": "Active Ground Defending & Pressing Disruptions",
-    "pillar_num": "2.0",
-    "pillar_title": "Contribution to Defence (Out of Possession)",
-    "who_is": "Works harder off the ball in pressures, tackles, and interceptions?",
-    "define_by": "Out-of-possession work rate measured by Opta defensive actions per 90 minutes and seasonal trajectories across European & senior competition.",
-    "metrics": "Tackles/90m, interceptions/90m, pressures/90m, passes blocked/90m, and Transfermarkt tackles won/90m by season.",
-    "reliability": {
-      "level": "Medium",
-      "score": 1.83,
-      "coverage": "Opta European tackles/interceptions/blocks (2009/10\u20132022/23) + FBref pressures (2017/18\u20132021/22) + Transfermarkt tackles (2018/19\u20132025/26).",
-      "why": "Tackles and interceptions cover 14 European seasons (just under 15), while defensive pressures only exist in a 5-season FBref window."
-    }
-  },
-  {
     "id": "q4_3",
-    "chapter": 2,
-    "leader": "ronaldo",
-    "leader_badge": "Ronaldo +616 Aerials Won",
-    "question": "Who wins more aerial duels, box clearances, and physical contests?",
-    "myth": "Both players contest and win individual duels in identical areas of the pitch.",
-    "insight_badge": "Aerial duels won: Ronaldo 737 (1.38/90m) vs Messi 121 (0.2/90m)",
-    "summary": "The statistical contrast reveals two distinct physical profiles: Messi dominates ground take-ons (3093 vs 1655 dribbles), while Ronaldo dominates the aerial battleground, winning 737 aerial duels (1.38 per 90) vs Messi's 121 (0.2 per 90) \u2014 a 6.9x margin for Ronaldo in the air.",
-    "insights": [
-      {
-        "headline": "Sharp physical contrast: Messi dominates ground take-ons vs Ronaldo in the air.",
-        "footnote": "*Opta / WhoScored European League & Champions League records. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Ground Take-Ons vs Aerial Duels Won (Opta)",
-          "type": "bar",
-          "labels": [
-            "Ground Dribbles Won",
-            "Aerial Duels Won"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                3093,
-                121
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                1655,
-                737
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 3500.0,
-          "x_title": "Duel Type",
-          "y_title": "Total Duels Won",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Per 90: Messi wins 2\u00d7+ ground take-ons vs Ronaldo's aerial dominance.",
-        "footnote": "*Duels per 90 minutes across instrumented European club minutes. Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/successful-dribbles/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Dribbling Telemetry (2004\u20132023; N=4,748 dribbles)</a> (Opta Telemetry Scrape) | <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Duels Won per 90 Minutes (Opta)",
-          "type": "bar",
-          "labels": [
-            "Ground Dribbles / 90m",
-            "Aerial Duels / 90m"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                4.58,
-                0.2
-              ],
-              "backgroundColor": "#38bdf8",
-              "borderRadius": 6
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                2.22,
-                1.38
-              ],
-              "backgroundColor": "#f97316",
-              "borderRadius": 6
-            }
-          ],
-          "y_min": 0,
-          "y_max": 5.2,
-          "x_title": "Duel Type",
-          "y_title": "Duels / 90m",
-          "hide_axes": false,
-          "show_labels": true
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": true
-      },
-      {
-        "headline": "Ronaldo won far more aerial duels in every tracked season.",
-        "footnote": "*Opta seasonal aerial duels won across domestic leagues and continental competition (2009/10\u20132024/25). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Aerial Duels Won per Season (2009/10\u20132024/25)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                9,
-                5,
-                4,
-                8,
-                7,
-                19,
-                8,
-                7,
-                10,
-                8,
-                13,
-                8,
-                7,
-                2,
-                4,
-                3
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                37,
-                68,
-                40,
-                74,
-                71,
-                75,
-                71,
-                54,
-                56,
-                51,
-                47,
-                27,
-                51,
-                39,
-                33,
-                28
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 85.0,
-          "x_title": "Season",
-          "y_title": "Aerial Duels Won",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Ronaldo's aerial duels/90 cleared Messi's rate several times over.",
-        "footnote": "*Opta seasonal aerial duels won normalised by official Transfermarkt league + Champions League minutes played (2009/10\u20132024/25). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/aerial-duels/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Aerial Duels Telemetry (2004\u20132023; N=858 aerials)</a> (Opta Telemetry Scrape) | <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Aerial Duels Won per 90 Minutes by Season (2009/10\u20132024/25)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.21,
-                0.12,
-                0.08,
-                0.21,
-                0.2,
-                0.38,
-                0.21,
-                0.17,
-                0.24,
-                0.2,
-                0.35,
-                0.19,
-                0.23,
-                0.05,
-                0.26,
-                0.13
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                1.14,
-                1.56,
-                0.84,
-                1.75,
-                1.81,
-                1.62,
-                1.49,
-                1.3,
-                1.45,
-                1.34,
-                1.19,
-                0.7,
-                1.48,
-                1.8,
-                1.12,
-                0.96
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 2.1,
-          "x_title": "Season",
-          "y_title": "Aerial Duels / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Ronaldo contributed steady box clearances; Messi rarely dropped to clear.",
-        "footnote": "*Opta / WhoScored seasonal defensive clearances per 90 minutes across League and UEFA Champions League fixtures (2009/10\u20132022/23). Source: <a href=\"https://www.messivsronaldo.app/detailed-stats/defensive-stats/\" target=\"_blank\" rel=\"noopener noreferrer\">Opta / WhoScored European Defensive Telemetry (2004\u20132023)</a> (Opta Telemetry Scrape)",
-        "chart": {
-          "title": "Defensive Clearances per 90 Minutes by Season (2009/10\u20132022/23)",
-          "type": "line",
-          "labels": [
-            "09-10",
-            "10-11",
-            "11-12",
-            "12-13",
-            "13-14",
-            "14-15",
-            "15-16",
-            "16-17",
-            "17-18",
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                0.0,
-                0.0,
-                0.04,
-                0.03,
-                0.0,
-                0.02,
-                0.0,
-                0.02,
-                0.0,
-                0.0,
-                0.03,
-                0.0,
-                0.0,
-                0.0
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                0.25,
-                0.71,
-                0.57,
-                0.73,
-                0.56,
-                0.82,
-                0.44,
-                0.48,
-                0.62,
-                0.94,
-                0.62,
-                0.53,
-                1.05,
-                1.38
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 1.6,
-          "x_title": "Season",
-          "y_title": "Clearances / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      },
-      {
-        "headline": "Messi consistently drew more fouls per 90 in recent seasons.",
-        "footnote": "*Transfermarkt match logs with recorded fouls gained (all senior club & country fixtures tracked, 2018/19\u20132025/26; seasons with \u226510 tracked games). Source: <a href=\"https://tmapi.transfermarkt.technology/player/28003/performance-game\" target=\"_blank\" rel=\"noopener noreferrer\">Transfermarkt Match Performance API (2002\u20132026; N=3,260 appearances)</a> (Official JSON API Endpoint)",
-        "chart": {
-          "title": "Fouls Drawn per 90 Minutes by Season (2018/19\u20132025/26)",
-          "type": "line",
-          "labels": [
-            "18-19",
-            "19-20",
-            "20-21",
-            "21-22",
-            "22-23",
-            "23-24",
-            "24-25",
-            "25-26"
-          ],
-          "datasets": [
-            {
-              "label": "Messi",
-              "data": [
-                2.36,
-                2.28,
-                2.97,
-                1.78,
-                1.57,
-                2.04,
-                2.03,
-                1.69
-              ],
-              "borderColor": "#38bdf8",
-              "backgroundColor": "#38bdf81f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            },
-            {
-              "label": "Ronaldo",
-              "data": [
-                1.82,
-                1.65,
-                1.4,
-                0.82,
-                1.24,
-                0.94,
-                1.03,
-                0.63
-              ],
-              "borderColor": "#f97316",
-              "backgroundColor": "#f973161f",
-              "fill": true,
-              "tension": 0.3,
-              "borderWidth": 2.5,
-              "pointRadius": 2.5
-            }
-          ],
-          "y_min": 0,
-          "y_max": 3.4,
-          "x_title": "Season",
-          "y_title": "Fouls Drawn / 90m",
-          "hide_axes": false,
-          "show_labels": false
-        },
-        "reliability": {
-          "level": "High",
-          "score": 3,
-          "coverage": "15\u201316 European seasons of Opta tracking (2009/10\u20132024/25).",
-          "why": "Exceeds the 15-season / \u226566% threshold across consistent Opta European league telemetry."
-        },
-        "hero": false
-      }
-    ],
-    "answer": "Ronaldo dominates aerial duels & box clearances; Messi draws more ground fouls.",
-    "metric_tags": [
-      [
-        "ronaldo",
-        "Ronaldo +616 Aerials"
-      ],
-      [
-        "ronaldo",
-        "Ronaldo +1.18 Aerials/90"
-      ],
-      [
-        "ronaldo",
-        "Ronaldo +0.64 Clearances/90"
-      ]
-    ],
-    "ref": "2.2.1",
-    "cat_num": "2.2",
-    "cat_title": "Physical Contests & Aerial Box Defending",
-    "pillar_num": "2.0",
-    "pillar_title": "Contribution to Defence (Out of Possession)",
-    "who_is": "Wins more aerial duels, box clearances, and physical contests?",
-    "define_by": "Seasonal Opta aerial duels won (total & per 90m), Opta defensive clearances per 90m, and Transfermarkt fouls won per 90m.",
-    "metrics": "Aerial duels won/90m (2009\u20132025), clearances/90m (2009\u20132023), and fouls drawn/90m (2018\u20132026).",
-    "reliability": {
-      "level": "High",
-      "score": 3.0,
-      "coverage": "Opta European aerial duels won & clearances (2009/10\u20132024/25, 16 seasons) + Transfermarkt fouls drawn.",
-      "why": "Covers 16 European seasons (\u226566% threshold) with uniform Opta aerial and box-clearance tracking."
-    }
-  },
-  {
-    "id": "q4_4",
     "chapter": 4,
     "question": "Who provides greater on-pitch win rate lift and points-per-game impact?",
     "myth": "Their teams would win just as much without them.",
@@ -13923,11 +13923,11 @@ window.INSIGHTS_DATA = [
         "Messi +5.4% Win Lift"
       ]
     ],
-    "ref": "3.1.1",
-    "cat_num": "3.1",
-    "cat_title": "Net Two-Way Pitch Impact, Win Lift & Holistic Match Dominance",
-    "pillar_num": "3.0",
-    "pillar_title": "Overall On-Pitch Impact",
+    "ref": "4.3",
+    "cat_num": "4.0",
+    "cat_title": "Big-Game Impact, Win Lift & Holistic Match Dominance",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Provides greater on-pitch win rate lift and points-per-game impact?",
     "define_by": "Team performance differential comparing team points-per-game (PPG) and win percentage with the player on the pitch versus off the pitch.",
     "metrics": "Team PPG & win rate (with vs without), when-played seasonal curves, and seasonal With \u2212 Without PPG & win-rate differences.",
@@ -13939,7 +13939,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q4_5",
+    "id": "q4_4",
     "chapter": 4,
     "question": "Who commands higher holistic match dominance and match rating supremacy?",
     "myth": "Algorithmic ratings and Man of the Match awards are subjective and favour one particular playstyle.",
@@ -14351,11 +14351,11 @@ window.INSIGHTS_DATA = [
         "Messi +21.0% MOTM Rate"
       ]
     ],
-    "ref": "3.1.2",
-    "cat_num": "3.1",
-    "cat_title": "Net Two-Way Pitch Impact, Win Lift & Holistic Match Dominance",
-    "pillar_num": "3.0",
-    "pillar_title": "Overall On-Pitch Impact",
+    "ref": "4.4",
+    "cat_num": "4.0",
+    "cat_title": "Big-Game Impact, Win Lift & Holistic Match Dominance",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Commands higher holistic match dominance and match rating supremacy?",
     "define_by": "Algorithmic composite match ratings aggregating every on-ball action (shots, key passes, dribbles, tackles, duels, turnovers) across 18 seasons of Opta / WhoScored / SofaScore data.",
     "metrics": "Algorithmic career average match ratings by season, Man-of-the-Match totals, MOTM % rate by competition, and seasonal MOTM totals & rates.",
@@ -14367,7 +14367,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_1",
+    "id": "q5_1_1",
     "chapter": 8,
     "title": "Ballon d'Or, World Player Voting & Universal Tournament MVPs",
     "desc": "Combined analysis of Ballon d'Or / FIFA World Player voting consensus alongside Laureus multi-sport and major tournament MVP honours.",
@@ -14587,11 +14587,11 @@ window.INSIGHTS_DATA = [
         "Messi +2 WC Golden Balls"
       ]
     ],
-    "ref": "4.1.1",
-    "cat_num": "4.1",
+    "ref": "5.1.1",
+    "cat_num": "5.1",
     "cat_title": "Institutional Accolades & Scoring Crowns",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Commands higher recognition in individual voting awards and universal tournament MVP honours?",
     "define_by": "Official global voting awards honouring single-season excellence alongside FIFA tournament MVP awards and multi-sport Laureus honours.",
     "metrics": "Ballon d'Or wins, Top-3 podiums, FIFA World Player / The Best wins, Laureus World Sportsman awards, FIFA World Cup Golden Balls, and Continental MVPs.",
@@ -14604,7 +14604,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_2",
+    "id": "q5_1_2",
     "chapter": 8,
     "title": "European Golden Shoes & League Top-Scorer Timeline",
     "desc": "Evaluation of official scoring crowns across Europe and a club-highlighted timeline of when each icon finished as national league top scorer.",
@@ -14889,11 +14889,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +3 Leagues"
       ]
     ],
-    "ref": "4.1.2",
-    "cat_num": "4.1",
+    "ref": "5.1.2",
+    "cat_num": "5.1",
     "cat_title": "Institutional Accolades & Scoring Crowns",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Captured more continental and domestic top-scorer crowns across distinct leagues?",
     "define_by": "Official European Golden Shoes, UCL scoring titles, and a year-by-year club-coded timeline of domestic league Golden Boots.",
     "metrics": "European Golden Shoes, domestic league top-scorer trophies, UCL Golden Boots, and club-highlighted timeline by league.",
@@ -14906,7 +14906,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_10",
+    "id": "q5_1_3",
     "chapter": 8,
     "title": "All-Time Career Records Held (World, World Cup, Guinness, UEFA, La Liga & Club)",
     "desc": "Categorised summary of documented all-time football and cultural records across 8 arenas, with the full searchable ledger in Extra Analysis 6.",
@@ -15043,11 +15043,11 @@ window.INSIGHTS_DATA = [
         "Messi 29 Listed Guinness"
       ]
     ],
-    "ref": "4.1.3",
-    "cat_num": "4.1",
+    "ref": "5.1.3",
+    "cat_num": "5.1",
     "cat_title": "Institutional Accolades & Scoring Crowns",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Holds more documented all-time career records across major arenas?",
     "define_by": "Categorised audit of documented all-time football and cultural records from Wikipedia's Career Achievements ledgers for both players across 8 standardised arenas (with full searchable ledger in Extra Analysis 6).",
     "metrics": "Total documented records, domain breakdown across World / Global, FIFA World Cup, Guinness World Records, UEFA & European, La Liga & Spain, Other Domestic Leagues, International & Continental, and Club Records.",
@@ -15060,7 +15060,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_4",
+    "id": "q5_2_1",
     "chapter": 8,
     "title": "Complete Senior Silverware Breakdown by Trophy Type & Era",
     "desc": "Comprehensive senior trophy breakdown by competition type (side-by-side pies), FIFA/continental national titles, UCL & trebles, and cumulative trajectory.",
@@ -15385,11 +15385,11 @@ window.INSIGHTS_DATA = [
         "Messi +2 Trebles"
       ]
     ],
-    "ref": "4.2.1",
-    "cat_num": "4.2",
+    "ref": "5.2.1",
+    "cat_num": "5.2",
     "cat_title": "Championship Pedigree & Collective Trophy Haul",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Has accumulated the more decorated senior silverware collection across club and country?",
     "define_by": "Complete official senior team trophies broken down by competition type (leagues, cups, UCL, international, trebles) and cumulative evolution.",
     "metrics": "Trophy type composition (side-by-side pies), senior international titles, UEFA Champions League & treble sweeps, and cumulative career silverware.",
@@ -15402,7 +15402,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_7",
+    "id": "q5_3_1",
     "chapter": 8,
     "title": "Global Digital Reach, Social Following & Cultural Moments",
     "desc": "Verified cross-platform social media audience alongside peak all-time cultural engagement milestones.",
@@ -15556,11 +15556,11 @@ window.INSIGHTS_DATA = [
         "Messi +32.9M IG Post Likes"
       ]
     ],
-    "ref": "4.3.1",
-    "cat_num": "4.3",
+    "ref": "5.3.1",
+    "cat_num": "5.3",
     "cat_title": "Cultural Reach, Live Attendance & Global Inspiration",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Commands greater global digital reach, social media audience, and peak cultural resonance?",
     "define_by": "Verified social media followers across Instagram, Facebook, X, and YouTube alongside all-time single-post cultural engagement milestones.",
     "metrics": "Cross-platform total followers, per-platform breakdown, and Guinness World Record post likes.",
@@ -15573,7 +15573,7 @@ window.INSIGHTS_DATA = [
     }
   },
   {
-    "id": "q8_9",
+    "id": "q5_3_2",
     "chapter": 8,
     "title": "Live Match Attendance & Matchday Economics",
     "desc": "Matchday stadium attendance (career overall, Home/Away, and season-by-season), before-vs-after post-arrival league turnstile change, and mega-venue peak crowds.",
@@ -15873,11 +15873,11 @@ window.INSIGHTS_DATA = [
         "Ronaldo +49.0% SPL Lift"
       ]
     ],
-    "ref": "4.3.2",
-    "cat_num": "4.3",
+    "ref": "5.3.2",
+    "cat_num": "5.3",
     "cat_title": "Cultural Reach, Live Attendance & Global Inspiration",
-    "pillar_num": "4.0",
-    "pillar_title": "Accolades, Recognition & Ability to Inspire (Institutional & Cultural Legacy)",
+    "pillar_num": "5.0",
+    "pillar_title": "Accolades & Reach",
     "who_is": "Generates greater live stadium attendance and matchday economic draw?",
     "define_by": "Verified matchday stadium attendance overall and by season (2012/13\u20132022/23, Home vs Away), post-move league before-vs-after road attendance (absolute & % gap), and peak stadium crowds (noting where seasonal TV viewership & confidential shirt sales lack auditable series).",
     "metrics": "Career & seasonal matchday attendance, Home vs Away attendance, MLS/SPL before-vs-after road crowds, and peak single-match crowd.",
@@ -16049,8 +16049,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.1",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Scores more goals and knockout strikes at the FIFA World Cup?",
     "define_by": "All-time FIFA World Cup goals, group vs knockout splits, and minutes per goal across editions.",
     "metrics": "Total World Cup goals, non-penalty goals, knockout goals, and minutes per goal.",
@@ -16303,8 +16303,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.2",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Creates more assists and chances at the FIFA World Cup?",
     "define_by": "World Cup assists, knockout assists, key passes per match, and Expected Assists (xA).",
     "metrics": "World Cup assists, knockout assists, key passes, and Expected Assists (xA).",
@@ -16563,8 +16563,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.3",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Contributes more on-ball dribbles, passes, pressures, and tackles at the FIFA World Cup?",
     "define_by": "Open-play dribbles, passing volume, pressing actions, recoveries, tackles, and fouls won in tracked World Cups.",
     "metrics": "Completed dribbles, passes completed/attempted, pressures, recoveries, tackles, and fouls won.",
@@ -16718,8 +16718,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.4",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Produced greater cumulative G+A trajectory across World Cup editions?",
     "define_by": "Goals + Assists across each tournament edition (2006\u20132026) and knockout-round G+A totals.",
     "metrics": "Edition-by-edition G+A and cumulative knockout G+A.",
@@ -16936,8 +16936,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.5",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Carried a larger share of national team World Cup goals and match results?",
     "define_by": "Team goal share, World Cup win rate and PPG, and goals by opponent FIFA ranking tier.",
     "metrics": "On-pitch G+A share %, World Cup win rate & PPG, and goals by opponent FIFA rank.",
@@ -17542,6 +17542,7 @@ window.INSIGHTS_DATA = [
     ],
     "leader": "tied",
     "leader_badge": "Tied 3-3 Squad Value",
+    "answer": "Both entered World Cups with comparable national supporting squads, while Messi's sides held slightly stronger pre-tournament FIFA seeding.",
     "metric_tags": [
       [
         "tied",
@@ -17563,8 +17564,8 @@ window.INSIGHTS_DATA = [
     "ref": "WC.6",
     "cat_num": "wc",
     "cat_title": "FIFA World Cup Arena",
-    "pillar_num": "EA.2",
-    "pillar_title": "FIFA World Cup Arena",
+    "pillar_num": "4.0",
+    "pillar_title": "Overall Impact",
     "who_is": "Entered World Cups with stronger squads, seeding, and pre-tournament form?",
     "define_by": "Pre-tournament national supporting squad Transfermarkt valuation excluding Messi and Ronaldo, each player's % contribution to national squad value, tournament squad value rank and pre-tournament FIFA World Ranking among all participants, plus last-10 international match form.",
     "metrics": "Supporting squad value excl. self (\u20acM), mean teammate value (\u20acM), player % share of squad value, WC squad value rank & FIFA rank among participants, Last-10 Win % & PPG.",
