@@ -3217,7 +3217,7 @@
           <span class="foreword-date">November 2026</span>
         </div>
         <p id="foreword-teaser" class="foreword-lead" style="margin-bottom:10px;font-size:14px;color:#e4e4e7;line-height:1.55;">
-          Growing up in Vietnam, football was everywhere — from the roar of entire neighbourhoods in 2003 to high-school FIFA and IT-lab highlights in England. Full disclosure: neither Messi nor Ronaldo is my favourite player (that belongs to Son Heung-min, Zlatan Ibrahimović, and Thomas Müller), which is why I broke the GOAT debate into verifiable tests to keep bias out.
+          Growing up in Vietnam, football was everywhere, from the roar of entire neighbourhoods in 2003 to high-school FIFA and IT-lab highlights in England. Full disclosure: neither Messi nor Ronaldo is my favourite player (that belongs to Son Heung-min, Zlatan Ibrahimović, and Thomas Müller), which is why I broke the GOAT debate into verifiable tests to keep bias out.
         </p>
         <details id="foreword-full-details" class="more-charts-expander" style="margin-top:6px;" ontoggle="const t=document.getElementById('foreword-teaser'); if(t) t.style.display=this.open?'none':'block';">
           <summary id="foreword-toggle-summary" onclick="setTimeout(() => { const d=document.getElementById('foreword-full-details'); const s=document.getElementById('foreword-toggle-summary'); if(d&&s) s.innerHTML = d.open ? 'Hide full author's note &#9652;' : 'Read full author's note (2 min) &#9662;'; }, 0);">Read full author's note (2 min) &#9662;</summary>
@@ -3322,7 +3322,7 @@
       <div class="sec-collapse-body">
       <div class="goat-sliders-card issue-reveal">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;">
-          <div style="font-size:13.5px;font-weight:700;color:#ffffff;">Weight what matters most to you (0–10) — watch the GOAT tug-of-war shift live</div>
+          <div style="font-size:13.5px;font-weight:700;color:#ffffff;">Weight what matters most to you (0–10) and watch the GOAT tug-of-war shift live</div>
           <div style="display:flex;align-items:center;gap:8px;">
             <span id="goat-persona-badge" class="leader-badge leader-tied">THE ALL-ROUNDER</span>
             <button type="button" class="btn-def-tool" id="copy-goat-btn" onclick="copyGoatBreakdown()">Copy My GOAT Breakdown</button>
@@ -4232,7 +4232,7 @@
             </div>
           </div>
           <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi delivers higher overall on-pitch impact across win lift & match ratings</h3>
-          <div class="chapter-story-lead">Every winning goal, knockout assist, World Cup decider, and on/off team lift: their Knockout GWGs sit at a 44–44 dead heat — split cleanly between UCL and World Cup.</div>
+          <div class="chapter-story-lead">Every winning goal, knockout assist, World Cup decider, and on/off team lift: their Knockout GWGs sit at a 44–44 dead heat, split cleanly between UCL and World Cup.</div>
           <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Knockout GWGs</span><span class="chs-val chs-tied">44–44 Dead Heat</span></div><div class="chapter-hero-stat"><span class="chs-lbl">World Cup KO Goals</span><span class="chs-val chs-messi">7 vs 1</span></div><div class="chapter-hero-stat"><span class="chs-lbl">UCL Top-6 GWGs</span><span class="chs-val chs-ronaldo">21 vs 31</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Team On/Off PPG</span><span class="chs-val chs-messi">+0.18 vs +0.02</span></div></div>
           <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
         </div>
@@ -7519,7 +7519,7 @@ const POPULAR_NARRATIVES = {
         currentEngineMode = 'telemetry';
         badge.textContent = 'Active: Instant Telemetry (0 MB)';
         badge.style.color = '#34d399';
-        msg.textContent = 'Using Instant Telemetry Engine — deterministic retrieval across 175 verified charts.';
+        msg.textContent = 'Using Instant Telemetry Engine: deterministic retrieval across 175 verified charts.';
         return;
       }
       if (choice === 'ollama-local') {
@@ -7548,13 +7548,13 @@ const POPULAR_NARRATIVES = {
       }
       badge.textContent = `Ready: ${choice} (WebGPU detected · Sandboxed)`;
       badge.style.color = '#fbbf24';
-      msg.textContent = `WebGPU adapter detected for ${choice}. External model CDN downloads are disabled by DataIsFun strict zero-CDN privacy policy — use "Copy Grounded Context" or local Ollama for open-weights synthesis.`;
+      msg.textContent = `WebGPU adapter detected for ${choice}. External model CDN downloads are disabled by DataIsFun strict zero-CDN privacy policy; use "Copy Grounded Context" or local Ollama for open-weights synthesis.`;
     }
 
     function copyGroundedContextPrompt() {
       const msg = document.getElementById('llm-connect-msg');
       const ctxPrompt = [
-        'Use ONLY these verified DataIsFun Issue 01 career figures (Messi vs Ronaldo):',
+        'Use ONLY these verified DataIsFun Issue 01 career figures (Messi vs Ronaldo). Keep answers concise in bullet points and do not use em dashes:',
         '- Senior Goals: Messi 936 vs Ronaldo 979 (NPG: Messi 817 vs Ronaldo 793; Pens: 119 vs 186)',
         '- Shot Conv: Messi 18.35% vs Ronaldo 15.55% | xG Surplus: +52.7 vs +14.8',
         '- Assists: Messi 467 vs Ronaldo 307 | G+A: 1404 vs 1286',
@@ -8421,18 +8421,18 @@ const POPULAR_NARRATIVES = {
         const zeroed = dims.filter(d => d.w === 0).map(d => d.name);
         const bullets = [];
         if (!active.length) {
-          bullets.push('All sliders are at 0 — move any trait above 0 to compute a personalised verdict.');
+          bullets.push('All sliders are at 0: move any trait above 0 to compute a personalised verdict.');
         } else {
           const top1 = active[0];
           const top2 = active[1];
-          bullets.push(`<strong>Top Priority — ${top1.name} (${top1.w}/10):</strong> ${top1.edge}`);
+          bullets.push(`<strong>Top Priority (${top1.name}, ${top1.w}/10):</strong> ${top1.edge}`);
           if (top2) {
-            bullets.push(`<strong>Second Priority — ${top2.name} (${top2.w}/10):</strong> ${top2.edge}`);
+            bullets.push(`<strong>Second Priority (${top2.name}, ${top2.w}/10):</strong> ${top2.edge}`);
           }
           const topNames = active.slice(0, 2).map(d => d.name).join(' and ');
           const ignoredTxt = zeroed.length ? ` (Excluded at 0: ${zeroed.join(', ')}.)` : '';
           if (mPct >= 52) {
-            bullets.push(`<strong>Bottom Line:</strong> Your active weights — led by ${topNames} — tilt the model to Messi (${mPct.toFixed(1)}% vs ${rPct.toFixed(1)}%).${ignoredTxt}`);
+            bullets.push(`<strong>Bottom Line:</strong> Your active weights (led by ${topNames}) tilt the model to Messi (${mPct.toFixed(1)}% vs ${rPct.toFixed(1)}%).${ignoredTxt}`);
           } else if (rPct >= 52) {
             bullets.push(`<strong>Bottom Line:</strong> Emphasising ${topNames} puts Ronaldo ahead (${rPct.toFixed(1)}% vs ${mPct.toFixed(1)}%).${ignoredTxt}`);
           } else {
@@ -8447,7 +8447,7 @@ const POPULAR_NARRATIVES = {
       const persona = (document.getElementById('goat-persona-badge') || {}).textContent || 'THE ALL-ROUNDER';
       const mTxt = (document.getElementById('sl-score-m') || {}).textContent || '';
       const rTxt = (document.getElementById('sl-score-r') || {}).textContent || '';
-      const txt = `My DataIsFun GOAT Philosophy (${persona}): ${mTxt} vs ${rTxt} — built on verified career data: ${window.location.href.split('#')[0]}`;
+      const txt = `My DataIsFun GOAT Philosophy (${persona}): ${mTxt} vs ${rTxt} (built on verified career data): ${window.location.href.split('#')[0]}`;
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(txt).then(() => {
           const btn = document.getElementById('copy-goat-btn');
