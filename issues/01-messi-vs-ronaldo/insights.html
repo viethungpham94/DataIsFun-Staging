@@ -2905,9 +2905,14 @@
     }
     .goat-slider-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(3, 1fr);
       gap: 12px 18px;
       margin: 12px 0 16px 0;
+    }
+    @media (max-width: 720px) {
+      .goat-slider-grid {
+        grid-template-columns: 1fr;
+      }
     }
     .goat-slider-item label {
       display: flex;
@@ -2947,6 +2952,60 @@
       line-height: 1.55;
     }
     .sl-rationale-list li { margin-bottom: 3px; }
+    .tm-lens-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .tm-lens-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #cbd5e1;
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tm-lens-btn:hover {
+      border-color: rgba(56, 189, 248, 0.5);
+      color: #ffffff;
+    }
+    .tm-lens-btn.active {
+      background: rgba(56, 189, 248, 0.16);
+      border-color: #38bdf8;
+      color: #ffffff;
+    }
+    .tm-lens-pane { display: none; }
+    .tm-lens-pane.active { display: block; }
+    .tm-lens-pane .chapter-card {
+      border: none !important;
+      background: transparent !important;
+      margin: 0 !important;
+      box-shadow: none !important;
+    }
+    .tm-lens-pane .chapter-card > .chapter-header { display: none !important; }
+    .tm-lens-pane .chapter-card > .chapter-body {
+      display: block !important;
+      padding: 0 !important;
+      border: none !important;
+    }
+    .llm-drawer-box {
+      display: none;
+      margin: 0 16px 12px 16px;
+      padding: 12px 14px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 8px;
+      font-size: 12.5px;
+      color: #d4d4d8;
+      line-height: 1.5;
+    }
+    .llm-drawer-box.open { display: block; }
     .tm-metric-pills {
       display: flex;
       flex-wrap: wrap;
@@ -2981,13 +3040,13 @@
     }
     .tm-chart-wrap {
       position: relative;
-      height: 255px;
+      height: 175px;
       width: 100%;
       margin-top: 4px;
     }
     @media (max-width: 640px) {
       .tm-compact-strip { grid-template-columns: 1fr; }
-      .tm-chart-wrap { height: 220px; }
+      .tm-chart-wrap { height: 165px; }
     }
 
 
@@ -3068,7 +3127,7 @@
     #dribble-pitch-canvas {
       aspect-ratio: 900 / 560;
       width: 100%;
-      height: 100%;
+      height: auto;
       max-height: 350px;
       object-fit: contain;
       display: block;
@@ -3189,22 +3248,41 @@
     <section class="release-section" id="quick-insights">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('quick-insights')">
         <div>
-          <div class="section-eyebrow">Data Assistant &amp; Pub Fact-Check</div>
           <h2 class="section-heading-lg">Ask Issue 01 &amp; Bust the Myths</h2>
         </div>
-        <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
+          <button type="button" class="btn-def-tool" id="llm-toggle-btn" onclick="toggleLlmDrawer()" title="Load an advanced open-source LLM in browser">Open-Source LLM &#9662;</button>
+          <button type="button" class="insight-help-btn" onclick="toggleChatHelpDrawer()" title="How the assistant &amp; local LLM work" aria-label="Chatbot help">?</button>
+          <svg class="sec-collapse-chevron" onclick="toggleReleaseSection('quick-insights')" style="cursor:pointer;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
       </div>
 
       <div class="sec-collapse-body">
       <div class="chat-wrapper issue-reveal" style="border-radius: 12px; border: 1px solid rgba(255,255,255,0.12); background: #09090d;">
-        <div class="chat-messages" id="chat-messages-container" style="padding: 16px 18px; min-height: 150px; max-height: 440px;">
+        <div id="chat-help-drawer" class="llm-drawer-box">
+          <strong>How this assistant works:</strong> By default, queries run on our zero-latency <strong>Instant Telemetry Engine</strong> (0 MB download, strictly grounded in 175 verified charts and 30 audited sub-dimensions — zero hallucination). Optionally, click <strong>Open-Source LLM</strong> to connect an open-weights model via WebGPU or local Ollama, or copy a grounded prompt with exact verified figures.
+        </div>
+        <div id="llm-model-drawer" class="llm-drawer-box" style="border-color: rgba(192, 132, 252, 0.35);">
+          <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;">
+            <strong style="color:#c084fc;">Advanced Open-Source LLM Engine</strong>
+            <span id="llm-status-badge" style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#34d399;">Active: Instant Telemetry (0 MB)</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <select id="llm-model-select" style="flex:1;min-width:210px;background:#111118;color:#f4f4f5;border:1px solid rgba(255,255,255,0.16);border-radius:6px;padding:6px 10px;font-size:12px;">
+              <option value="telemetry">Instant Telemetry Engine (0 MB · Recommended)</option>
+              <option value="qwen2.5-0.5b">Qwen2.5-0.5B-Instruct (Open-Source · WebGPU ~350 MB)</option>
+              <option value="llama3.2-1b">Llama-3.2-1B-Instruct (Open-Source · WebGPU ~700 MB)</option>
+              <option value="smollm2-360m">SmolLM2-360M-Instruct (Open-Source · WebGPU ~220 MB)</option>
+              <option value="ollama-local">Local Ollama (http://localhost:11434 · Any GGUF)</option>
+            </select>
+            <button type="button" class="btn-def-tool" onclick="activateSelectedLlmEngine()">Connect Model</button>
+            <button type="button" class="btn-def-tool" onclick="copyGroundedContextPrompt()">Copy Grounded Context</button>
+          </div>
+          <div id="llm-connect-msg" style="margin-top:6px;font-size:11.5px;color:#a1a1aa;"></div>
+        </div>
+        <div class="chat-messages" id="chat-messages-container" style="padding: 16px 18px; min-height: 140px; max-height: 440px;">
           <div class="chat-msg assistant">
             <div class="chat-bubble" style="background: transparent; border: none; padding: 0;">
-              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
-                <span style="font-family:'JetBrains Mono',monospace;font-size:11px;font-weight:700;color:#38bdf8;text-transform:uppercase;letter-spacing:0.06em;">Instant Verdict · Sharp Bullet Answers</span>
-                <span style="font-family:'JetBrains Mono',monospace;font-size:10.5px;color:#71717a;">175 charts &middot; 1,915 goals</span>
-              </div>
-              <p style="font-size:13.5px;color:#e4e4e7;margin-bottom:10px;">Tap a popular pub debate or ask any question — get sharp, bulleted facts and jump straight to the underlying chart.</p>
               <div class="chat-quick-chips">
                 <button type="button" class="chat-chip" onclick="askQuickPrompt('Did Ronaldo only beat Messi because of penalties?', 'myth')">Penalties Myth</button>
                 <button type="button" class="chat-chip" onclick="askQuickPrompt('Who is more clutch in knockouts and the World Cup?', 'qa')">Clutch &amp; World Cup</button>
@@ -3234,12 +3312,11 @@
     </section>
 
     <!-- ================================================================= -->
-    <!-- PERSONALISE YOUR GOAT ANSWER (MOVED UP · WITH RATIONALE SUMMARY)  -->
+    <!-- PERSONALISE YOUR GOAT ANSWER (3x2 DESKTOP · 1-COL MOBILE)         -->
     <!-- ================================================================= -->
     <section class="release-section" id="defining-your-answer">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('defining-your-answer')">
         <div>
-          <div class="section-eyebrow">Interactive Philosophy Builder</div>
           <h2 class="section-heading-lg">Personalise Your GOAT Answer</h2>
         </div>
         <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
@@ -3248,10 +3325,7 @@
       <div class="sec-collapse-body">
       <div class="goat-sliders-card issue-reveal">
         <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px;">
-          <div>
-            <div class="v2-eyebrow" style="margin-bottom:2px;">10-Second Football Philosophy Test</div>
-            <div style="font-size:14px;font-weight:700;color:#ffffff;">Drag what matters most to you (0–10) — watch the GOAT tug-of-war shift live</div>
-          </div>
+          <div style="font-size:13.5px;font-weight:700;color:#ffffff;">Weight what matters most to you (0–10) — watch the GOAT tug-of-war shift live</div>
           <div style="display:flex;align-items:center;gap:8px;">
             <span id="goat-persona-badge" class="leader-badge leader-tied">THE ALL-ROUNDER</span>
             <button type="button" class="btn-def-tool" id="copy-goat-btn" onclick="copyGoatBreakdown()">Copy My GOAT Breakdown</button>
@@ -3261,6 +3335,10 @@
           <div class="goat-slider-item">
             <label for="sl-goals"><span>Pure Goalscoring &amp; Longevity</span><span id="sl-val-goals">7</span></label>
             <input type="range" id="sl-goals" min="0" max="10" value="7" oninput="updateGoatSliders()" />
+          </div>
+          <div class="goat-slider-item">
+            <label for="sl-eff"><span>Shot Efficiency &amp; xG</span><span id="sl-val-eff">7</span></label>
+            <input type="range" id="sl-eff" min="0" max="10" value="7" oninput="updateGoatSliders()" />
           </div>
           <div class="goat-slider-item">
             <label for="sl-play"><span>Playmaking &amp; Vision</span><span id="sl-val-play">7</span></label>
@@ -3289,7 +3367,7 @@
           <div id="sl-bar-r" style="background:#f97316;width:50%;transition:width 0.2s ease;"></div>
         </div>
         <div class="sl-rationale-box" id="sl-rationale-box">
-          <div class="sl-rationale-title">Summary of Rationale · Why Your Weights Produce This Verdict</div>
+          <div class="sl-rationale-title">Summary of Rationale</div>
           <ul class="sl-rationale-list" id="sl-rationale-list"></ul>
         </div>
       </div>
@@ -3369,107 +3447,64 @@
     </section>
 
     <!-- ================================================================= -->
-    <!-- CAREER TIME-MACHINE (MULTI-METRIC STACKED BAR · SEASON VS AGE)    -->
+    <!-- 20-YEAR TIMELINE HUB (HORIZONTAL BAR + SPATIAL + DRIBBLE + GAMES) -->
     <!-- ================================================================= -->
     <section class="release-section" id="career-timemachine">
       <div class="v2-card issue-reveal" style="border-left: 3px solid #38bdf8;">
         <div class="tm-header-row">
           <div>
-            <div class="v2-eyebrow">Interactive Career Time-Machine</div>
-            <h2 style="font-size:20px;font-weight:800;color:#ffffff;margin-bottom:2px;">Scrub 20+ Years: <span id="tm-current-label" style="color:#38bdf8;">2011–12</span></h2>
+            <h2 style="font-size:20px;font-weight:800;color:#ffffff;margin-bottom:2px;">20-Year Career Explorer: <span id="tm-current-label" style="color:#38bdf8;">2011–12</span></h2>
           </div>
-          <div class="tm-mode-switch" role="group" aria-label="Comparison axis toggle">
+          <div class="tm-mode-switch" role="group" aria-label="Comparison axis toggle" id="tm-axis-toggle">
             <button type="button" class="tm-mode-btn active" id="tm-btn-season" onclick="setTimemachineMode('season')">By Season (2004–2025)</button>
             <button type="button" class="tm-mode-btn" id="tm-btn-age" onclick="setTimemachineMode('age')">By Biological Age (18–39)</button>
           </div>
         </div>
-        <div class="tm-metric-pills" role="group" aria-label="Time-Machine metric selector">
-          <button type="button" class="tm-metric-btn active" data-metric="ga" onclick="setTimemachineMetric('ga')">G+A</button>
-          <button type="button" class="tm-metric-btn" data-metric="goals" onclick="setTimemachineMetric('goals')">Goals</button>
-          <button type="button" class="tm-metric-btn" data-metric="assists" onclick="setTimemachineMetric('assists')">Assists</button>
-          <button type="button" class="tm-metric-btn" data-metric="trophies" onclick="setTimemachineMetric('trophies')">Trophies</button>
-          <button type="button" class="tm-metric-btn" data-metric="bdo" onclick="setTimemachineMetric('bdo')">Ballon d'Or</button>
+
+        <div class="tm-lens-tabs" role="tablist" aria-label="20-Year Explorer lenses">
+          <button type="button" class="tm-lens-btn active" id="tm-tab-stats" onclick="switchTimemachineTab('stats')">Career Stats</button>
+          <button type="button" class="tm-lens-btn" id="tm-tab-spatial" onclick="switchTimemachineTab('spatial')">Spatial Evolution</button>
+          <button type="button" class="tm-lens-btn" id="tm-tab-dribble" onclick="switchTimemachineTab('dribble')">Dribble Trajectories</button>
+          <button type="button" class="tm-lens-btn" id="tm-tab-virtual" onclick="switchTimemachineTab('virtual')">Virtual Arena (FIFA / PES / FM)</button>
         </div>
-        <div class="tm-controls-row">
-          <button type="button" class="btn-def-tool" id="tm-play-btn" onclick="toggleTimemachinePlay()" style="min-width:74px;">&#9654; Play</button>
-          <input type="range" id="tm-slider" class="tm-slider" min="0" max="20" value="7" oninput="renderTimemachineFrame(Number(this.value))" aria-label="Career Time-Machine slider" />
-          <span id="tm-step-badge" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#e4e4e7;min-width:64px;text-align:right;">2011–12</span>
-        </div>
-        <div class="tm-compact-strip">
-          <div class="tm-player-card tm-m" style="padding:10px 12px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <strong style="color:#38bdf8;font-size:13.5px;">Lionel Messi</strong>
-              <span id="tm-m-club" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#a1a1aa;"></span>
-            </div>
-            <div id="tm-m-summary" style="font-size:12px;color:#e4e4e7;margin-top:4px;font-family:'JetBrains Mono',monospace;"></div>
+
+        <div class="tm-lens-pane active" id="tm-pane-stats">
+          <div class="tm-metric-pills" role="group" aria-label="Time-Machine metric selector">
+            <button type="button" class="tm-metric-btn active" data-metric="ga" onclick="setTimemachineMetric('ga')">G+A</button>
+            <button type="button" class="tm-metric-btn" data-metric="goals" onclick="setTimemachineMetric('goals')">Goals</button>
+            <button type="button" class="tm-metric-btn" data-metric="assists" onclick="setTimemachineMetric('assists')">Assists</button>
+            <button type="button" class="tm-metric-btn" data-metric="trophies" onclick="setTimemachineMetric('trophies')">Trophies</button>
+            <button type="button" class="tm-metric-btn" data-metric="bdo" onclick="setTimemachineMetric('bdo')">Ballon d'Or</button>
           </div>
-          <div class="tm-player-card tm-r" style="padding:10px 12px;">
-            <div style="display:flex;justify-content:space-between;align-items:center;">
-              <strong style="color:#fb923c;font-size:13.5px;">Cristiano Ronaldo</strong>
-              <span id="tm-r-club" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#a1a1aa;"></span>
-            </div>
-            <div id="tm-r-summary" style="font-size:12px;color:#e4e4e7;margin-top:4px;font-family:'JetBrains Mono',monospace;"></div>
+          <div class="tm-controls-row">
+            <button type="button" class="btn-def-tool" id="tm-play-btn" onclick="toggleTimemachinePlay()" style="min-width:74px;">&#9654; Play</button>
+            <input type="range" id="tm-slider" class="tm-slider" min="0" max="20" value="7" oninput="renderTimemachineFrame(Number(this.value))" aria-label="Career Time-Machine slider" />
+            <span id="tm-step-badge" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#e4e4e7;min-width:64px;text-align:right;">2011–12</span>
           </div>
-        </div>
-        <div class="tm-chart-wrap">
-          <canvas id="tm-chart-canvas"></canvas>
-        </div>
-        <div id="tm-note-box" style="margin-top:10px;font-size:12.5px;color:#d4d4d8;background:rgba(56,189,248,0.06);border-left:2px solid #38bdf8;padding:7px 10px;border-radius:4px;"></div>
-      </div>
-    </section>
-
-    <!-- ================================================================= -->
-    <!-- 5 MAGAZINE CHAPTERS: DEEP EVIDENCE & CHARTS                       -->
-    <!-- ================================================================= -->
-    <section class="release-section" id="detail-insights">
-      <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('detail-insights')">
-        <div>
-          <div class="section-eyebrow">The 5 Chapters</div>
-          <h2 class="section-heading-lg">Deep Evidence &amp; Verified Charts</h2>
-        </div>
-        <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </div>
-
-      <div class="sec-collapse-body">
-        <div class="chapters-stack">
-
-          <!-- Overall Remark (Collapsed by default) -->
-          <details class="findings-details">
-            <summary>
-              <span>Remark</span>
-              <span style="font-size: 11px; color: #71717a; margin-left: auto;">(Click to view / hide)</span>
-            </summary>
-            <div class="findings-body">
-              <p>Across 1,915 senior goals, 774 assists, and 25 shared seasons across club and international football:</p>
-<ul>
-  <li><strong>Messi leads</strong> in all-round playmaking (+160 assists, 2.3&times; Big Chances Created), non-penalty scoring (+24 NPG), finishing efficiency (+37.95 Opta 13-season league xG surplus margin), total attacking volume (1,404 vs 1,286 G+A), ball progression (3,093 vs 1,655 dribbles), goals vs FIFA Top-20 nations (34 vs 29), and FIFA World Cup knockout delivery (7 vs 1 knockout goals; 21 vs 11 overall).</li>
-  <li><strong>Ronaldo leads</strong> in gross career volume (+43 gross goals: 979 vs 936), penalty execution (+67 converted PKs: 186 vs 119), aerial duel dominance (+616 Opta aerial duels won; +103 headers), UEFA Champions League scoring crowns (+1) &amp; titles (5 vs 4), and carried squads with lower average on-pitch teammate market value (&euro;33.2M vs &euro;37.5M).</li>
-  <li><strong>Knockout game-winners stand at an exact dead heat:</strong> 44&ndash;44 career game-winning goals in knockout matches (while Messi leads total knockout goals 152 vs 133).</li>
-</ul>
+          <div class="tm-compact-strip">
+            <div class="tm-player-card tm-m" style="padding:10px 12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="color:#38bdf8;font-size:13.5px;">Lionel Messi</strong>
+                <span id="tm-m-club" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#a1a1aa;"></span>
+              </div>
+              <div id="tm-m-summary" style="font-size:12px;color:#e4e4e7;margin-top:4px;font-family:'JetBrains Mono',monospace;"></div>
             </div>
-          </details>
-
-
-      <!-- PILLAR 0.0 ACCORDION -->
-      <div class="pillar-accordion context issue-reveal" id="pillar-0-0" data-merged-chapter="chapter-0-0">
-        <div class="pillar-header" onclick="togglePillar('pillar-0-0')" style="padding: 18px 20px;">
-          <div class="pillar-header-top">
-            <div class="pillar-label-group">
-              <div class="pillar-badge"><span class="pb-num">CHAPTER 1 · TWO COMPLETELY DIFFERENT JOBS</span></div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '0.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
-              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            <div class="tm-player-card tm-r" style="padding:10px 12px;">
+              <div style="display:flex;justify-content:space-between;align-items:center;">
+                <strong style="color:#fb923c;font-size:13.5px;">Cristiano Ronaldo</strong>
+                <span id="tm-r-club" style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#a1a1aa;"></span>
+              </div>
+              <div id="tm-r-summary" style="font-size:12px;color:#e4e4e7;margin-top:4px;font-family:'JetBrains Mono',monospace;"></div>
             </div>
           </div>
-          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Both led dominant teams; Messi: possession-based playmaking roles vs Ronaldo: direct & goalscoring roles</h3>
-          <div class="chapter-story-lead">Before comparing a single goal, look at the pitch: Messi dropped deeper into a central playmaker pocket while Ronaldo morphed into a pure penalty-box finisher.</div>
-          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Messi Role</span><span class="chs-val chs-messi">RW / False 9 / Playmaker Hub</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Ronaldo Role</span><span class="chs-val chs-ronaldo">LW → Penalty-Box Poacher</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Avg Teammate Value</span><span class="chs-val chs-tied">€37.5M vs €33.2M</span></div></div>
-          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+          <div class="tm-chart-wrap">
+            <canvas id="tm-chart-canvas"></canvas>
+          </div>
+          <div id="tm-note-box" style="margin-top:10px;font-size:12.5px;color:#d4d4d8;background:rgba(56,189,248,0.06);border-left:2px solid #38bdf8;padding:7px 10px;border-radius:4px;"></div>
         </div>
-        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
 
-
+        <div class="tm-lens-pane" id="tm-pane-spatial">
+          
         <!-- EXTRA ANALYSIS 3: SPATIAL EVOLUTION HEATMAP -->
         <div class="chapter-card issue-reveal" id="chapter-extra-3">
           <div class="chapter-header" onclick="toggleChapter('chapter-extra-3')">
@@ -3600,97 +3635,10 @@
           </div>
         </div>
     
-          <div class="questions-stack" id="category-0-0-container"></div>
         </div>
-      </div>
-        
 
-      <!-- PILLAR 1.0 ACCORDION -->
-      <div class="pillar-accordion attack issue-reveal" id="pillar-1-0">
-        <div class="pillar-header" onclick="togglePillar('pillar-1-0')" style="padding: 18px 20px;">
-          <div class="pillar-header-top">
-            <div class="pillar-label-group">
-              <div class="pillar-badge"><span class="pb-num">CHAPTER 2 · THE FINISHER VS THE SYSTEM</span></div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '1.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
-              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Ronaldo: gross goals & aerials vs Messi: G+A, efficiency, playmaking & dribbling</h3>
-          <div class="chapter-story-lead">Ronaldo holds the all-time gross goal record and dominates in the air; Messi leads non-penalty goals, shot conversion, assists, dribbles, and combined Goals + Assists.</div>
-          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Gross Senior Goals</span><span class="chs-val chs-ronaldo">936 vs 979</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Non-Penalty Goals</span><span class="chs-val chs-messi">817 vs 793</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Career Assists</span><span class="chs-val chs-messi">467 vs 307</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Combined G+A</span><span class="chs-val chs-messi">1,404 vs 1,286</span></div></div>
-          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
-        </div>
-        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
-
-
-
-        <!-- SUB-CHAPTER 2.1 (1.1): Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance) -->
-        <div class="chapter-card issue-reveal" id="chapter-1-1">
-          <div class="chapter-header" onclick="toggleChapter('chapter-1-1')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">2.1 &middot; Goalscoring Mastery</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.1')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Ronaldo: total goals & headers vs Messi: non-penalty goals, conversion & age pace</div>
-            <div class="card-key-question">Who is the superior and more influential goalscorer?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-ronaldo">Ronaldo +43 Gross Goals</span><span class="leader-badge-sm leader-ronaldo">Ronaldo +103 Headers & +67 Pens</span><span class="leader-badge-sm leader-messi">Messi +24 NPG</span><span class="leader-badge-sm leader-messi">Messi +2.80% Conv & +38.0 xG Surplus</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-1-1-container"></div>
-            
-          </div>
-        </div>
-                
-
-        <!-- SUB-CHAPTER 2.2 (1.2): Playmaking & Passing (Volume, Efficiency, Variety & Importance) -->
-        <div class="chapter-card issue-reveal" id="chapter-1-2">
-          <div class="chapter-header" onclick="toggleChapter('chapter-1-2')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">2.2 &middot; Playmaking & Passing</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.2')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Messi dominates playmaking: far more assists, xA, big chances & throughballs</div>
-            <div class="card-key-question">Who is the better creator and passer?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +160 Assists</span><span class="leader-badge-sm leader-messi">Messi +77.8 xA & 2.3× Big Chances</span><span class="leader-badge-sm leader-messi">Messi +25.1 Passes/Match</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-1-2-container"></div>
-            
-          </div>
-        </div>
-                
-
-        <!-- SUB-CHAPTER 2.3 (1.3): Dribbling & 1v1 Ball Progression (Opta European Telemetry) -->
-        <div class="chapter-card issue-reveal" id="chapter-1-3">
-          <div class="chapter-header" onclick="toggleChapter('chapter-1-3')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">2.3 &middot; Dribbling & 1v1 Ball Progression</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.3')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Messi dominates 1v1 dribbling: nearly 2× total take-ons, leading every tracked season</div>
-            <div class="card-key-question">Who beats more defenders 1v1 and progresses the ball?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +1,438 Dribbles (4.58 vs 2.22/90)</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-1-3-container"></div>
-            
+        <div class="tm-lens-pane" id="tm-pane-dribble">
+          
         <!-- EXTRA ANALYSIS 5: DRIBBLE TRAJECTORIES & VECTOR ARENA -->
         <div class="chapter-card issue-reveal" id="chapter-dribble-arena">
           <div class="chapter-header" onclick="toggleChapter('chapter-dribble-arena')">
@@ -3812,169 +3760,10 @@
           </div>
         </div>
     
-          </div>
         </div>
-                
 
-        <!-- SUB-CHAPTER 2.4 (1.4): Combined Attacking Output (G+A Aggregator of 1.1 & 1.2) -->
-        <div class="chapter-card issue-reveal" id="chapter-1-4">
-          <div class="chapter-header" onclick="toggleChapter('chapter-1-4')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">2.4 &middot; Combined Attacking Output</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.4')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Messi leads combined Goals + Assists across total output, per-90 rate & shared seasons</div>
-            <div class="card-key-question">Who delivers more combined Goals + Assists overall?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +118 Total G+A (1.30 vs 1.06/90)</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-1-4-container"></div>
-            
-          </div>
-        </div>
-                
-        </div>
-      </div>
-        
-
-      <!-- PILLAR 2.0 ACCORDION -->
-      <div class="pillar-accordion defence issue-reveal" id="pillar-2-0">
-        <div class="pillar-header" onclick="togglePillar('pillar-2-0')" style="padding: 18px 20px;">
-          <div class="pillar-header-top">
-            <div class="pillar-label-group">
-              <div class="pillar-badge"><span class="pb-num">CHAPTER 3 · BEYOND THE HIGHLIGHT REEL</span></div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '2.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
-              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi: ground pressing & tackles vs Ronaldo: aerial duels & box clearances</h3>
-          <div class="chapter-story-lead">Neither is a pure passenger without the ball: Messi presses and tackles more on the ground, while Ronaldo commands aerial duels and defensive box clearances.</div>
-          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Pressures / 90</span><span class="chs-val chs-messi">+2.10 Messi</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Tackles / 90</span><span class="chs-val chs-messi">+0.27 Messi</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Aerial Duels / 90</span><span class="chs-val chs-ronaldo">+1.18 Ronaldo</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Clearances / 90</span><span class="chs-val chs-ronaldo">+0.64 Ronaldo</span></div></div>
-          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
-        </div>
-        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
-
-
-
-        <!-- SUB-CHAPTER 3.1 (2.1): Active Ground Defending & Pressing Disruptions -->
-        <div class="chapter-card issue-reveal" id="chapter-2-1">
-          <div class="chapter-header" onclick="toggleChapter('chapter-2-1')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">3.1 &middot; Active Ground Defending & Pressing Disruptions</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '2.1')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Messi leads ground defending: more pressures, tackles, interceptions & blocks per 90</div>
-            <div class="card-key-question">Who presses and disrupts opponents more on the ground?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +2.10 Pressures/90 & +0.27 Tackles/90</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-2-1-container"></div>
-            
-          </div>
-        </div>
-                
-
-        <!-- SUB-CHAPTER 3.2 (2.2): Physical Contests & Aerial Box Defending -->
-        <div class="chapter-card issue-reveal" id="chapter-2-2">
-          <div class="chapter-header" onclick="toggleChapter('chapter-2-2')" style="padding: 13px 16px;">
-            <div class="chapter-header-top">
-              <div class="chapter-label-group">
-                <span class="chapter-num">3.2 &middot; Physical Contests & Aerial Box Defending</span>
-              </div>
-              <div class="header-right-controls">
-                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '2.2')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
-                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-              </div>
-            </div>
-            <div class="chapter-title" style="margin-top: 5px;">Ronaldo dominates the air: far more aerial duels & box clearances every season</div>
-            <div class="card-key-question">Who wins more aerial battles and physical contests?</div>
-            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-ronaldo">Ronaldo +616 Aerials & +0.64 Clearances/90</span></div>
-          </div>
-          <div class="chapter-body">
-            <div class="questions-stack" id="category-2-2-container"></div>
-            
-          </div>
-        </div>
-                
-        </div>
-      </div>
-        
-
-      <!-- PILLAR 3.0 ACCORDION -->
-      <div class="pillar-accordion overall issue-reveal" id="pillar-3-0" data-merged-chapter="chapter-3-1">
-        <div class="pillar-header" onclick="togglePillar('pillar-3-0')" style="padding: 18px 20px;">
-          <div class="pillar-header-top">
-            <div class="pillar-label-group">
-              <div class="pillar-badge"><span class="pb-num">CHAPTER 4 · WHEN EVERYTHING IS ON THE LINE</span></div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '3.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
-              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi delivers higher overall on-pitch impact across win lift & match ratings</h3>
-          <div class="chapter-story-lead">Every winning goal, knockout assist, World Cup decider, and on/off team lift: their Knockout GWGs sit at a 44–44 dead heat — split cleanly between UCL and World Cup.</div>
-          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Knockout GWGs</span><span class="chs-val chs-tied">44–44 Dead Heat</span></div><div class="chapter-hero-stat"><span class="chs-lbl">World Cup KO Goals</span><span class="chs-val chs-messi">7 vs 1</span></div><div class="chapter-hero-stat"><span class="chs-lbl">UCL Top-6 GWGs</span><span class="chs-val chs-ronaldo">21 vs 31</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Team On/Off PPG</span><span class="chs-val chs-messi">+0.18 vs +0.02</span></div></div>
-          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
-        </div>
-        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
-
-
-        <div class="chapter-card issue-reveal" id="chapter-extra-2" style="margin-top: 10px;">
-          <div class="chapter-header" onclick="toggleChapter('chapter-extra-2')">
-            <div class="ch-header-main">
-              <div class="chapter-title-row">
-                <span class="chapter-num">Interactive Deep Dive</span>
-                <span class="chapter-title">FIFA World Cup Arena: The Definitive Tournament Deconstruction</span>
-              </div>
-              <div class="card-key-question">Who delivered more goals, assists, and knockout moments at the World Cup?</div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('extra', 'extra-2')" title="View Scope of Analysis" aria-label="Open scope of analysis">?</button>
-              <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <div class="chapter-body">
-            <div id="category-wc-container" class="questions-container" style="margin-top: 16px;"></div>
-          </div>
-        </div>
-          <div class="questions-stack" id="category-3-1-container"></div>
-        </div>
-      </div>
-        
-
-      <!-- PILLAR 4.0 ACCORDION -->
-      <div class="pillar-accordion inspiration issue-reveal" id="pillar-4-0">
-        <div class="pillar-header" onclick="togglePillar('pillar-4-0')" style="padding: 18px 20px;">
-          <div class="pillar-header-top">
-            <div class="pillar-label-group">
-              <div class="pillar-badge"><span class="pb-num">CHAPTER 5 · A SOURCE OF INSPIRATION</span></div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '4.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
-              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi: Ballons d'Or & total trophies vs Ronaldo: UCL titles & global social following</h3>
-          <div class="chapter-story-lead">Beyond the numbers lies what inspired a generation: Ballons d'Or, continental and global silverware, virtual game ratings, and the largest cultural gravity in sport.</div>
-          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Ballons d'Or</span><span class="chs-val chs-messi">8 vs 5</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Major Trophies</span><span class="chs-val chs-messi">43 vs 34</span></div><div class="chapter-hero-stat"><span class="chs-lbl">UCL Titles</span><span class="chs-val chs-ronaldo">4 vs 5</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Golden Shoes</span><span class="chs-val chs-messi">6 vs 4</span></div></div>
-          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
-        </div>
-        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
-
-
+        <div class="tm-lens-pane" id="tm-pane-virtual">
+          
         <!-- EXTRA ANALYSIS 4: THE VIRTUAL ARENA -->
         <div class="chapter-card issue-reveal" id="chapter-extra-4">
           <div class="chapter-header" onclick="toggleChapter('chapter-extra-4')">
@@ -4189,6 +3978,310 @@
           </div>
         </div>
     
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- 5 MAGAZINE CHAPTERS: DEEP EVIDENCE & CHARTS                       -->
+    <!-- ================================================================= -->
+    <section class="release-section" id="detail-insights">
+      <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('detail-insights')">
+        <div>
+          <div class="section-eyebrow">The 5 Chapters</div>
+          <h2 class="section-heading-lg">Deep Evidence &amp; Verified Charts</h2>
+        </div>
+        <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+      </div>
+
+      <div class="sec-collapse-body">
+        <div class="chapters-stack">
+
+          <!-- Overall Remark (Collapsed by default) -->
+          <details class="findings-details">
+            <summary>
+              <span>Remark</span>
+              <span style="font-size: 11px; color: #71717a; margin-left: auto;">(Click to view / hide)</span>
+            </summary>
+            <div class="findings-body">
+              <p>Across 1,915 senior goals, 774 assists, and 25 shared seasons across club and international football:</p>
+<ul>
+  <li><strong>Messi leads</strong> in all-round playmaking (+160 assists, 2.3&times; Big Chances Created), non-penalty scoring (+24 NPG), finishing efficiency (+37.95 Opta 13-season league xG surplus margin), total attacking volume (1,404 vs 1,286 G+A), ball progression (3,093 vs 1,655 dribbles), goals vs FIFA Top-20 nations (34 vs 29), and FIFA World Cup knockout delivery (7 vs 1 knockout goals; 21 vs 11 overall).</li>
+  <li><strong>Ronaldo leads</strong> in gross career volume (+43 gross goals: 979 vs 936), penalty execution (+67 converted PKs: 186 vs 119), aerial duel dominance (+616 Opta aerial duels won; +103 headers), UEFA Champions League scoring crowns (+1) &amp; titles (5 vs 4), and carried squads with lower average on-pitch teammate market value (&euro;33.2M vs &euro;37.5M).</li>
+  <li><strong>Knockout game-winners stand at an exact dead heat:</strong> 44&ndash;44 career game-winning goals in knockout matches (while Messi leads total knockout goals 152 vs 133).</li>
+</ul>
+            </div>
+          </details>
+
+
+      <!-- PILLAR 0.0 ACCORDION -->
+      <div class="pillar-accordion context issue-reveal" id="pillar-0-0" data-merged-chapter="chapter-0-0">
+        <div class="pillar-header" onclick="togglePillar('pillar-0-0')" style="padding: 18px 20px;">
+          <div class="pillar-header-top">
+            <div class="pillar-label-group">
+              <div class="pillar-badge"><span class="pb-num">CHAPTER 1 · TWO COMPLETELY DIFFERENT JOBS</span></div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '0.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
+              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Both led dominant teams; Messi: possession-based playmaking roles vs Ronaldo: direct & goalscoring roles</h3>
+          <div class="chapter-story-lead">Before comparing a single goal, look at the pitch: Messi dropped deeper into a central playmaker pocket while Ronaldo morphed into a pure penalty-box finisher.</div>
+          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Messi Role</span><span class="chs-val chs-messi">RW / False 9 / Playmaker Hub</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Ronaldo Role</span><span class="chs-val chs-ronaldo">LW → Penalty-Box Poacher</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Avg Teammate Value</span><span class="chs-val chs-tied">€37.5M vs €33.2M</span></div></div>
+          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+        </div>
+        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
+
+
+          <div class="questions-stack" id="category-0-0-container"></div>
+        </div>
+      </div>
+        
+
+      <!-- PILLAR 1.0 ACCORDION -->
+      <div class="pillar-accordion attack issue-reveal" id="pillar-1-0">
+        <div class="pillar-header" onclick="togglePillar('pillar-1-0')" style="padding: 18px 20px;">
+          <div class="pillar-header-top">
+            <div class="pillar-label-group">
+              <div class="pillar-badge"><span class="pb-num">CHAPTER 2 · THE FINISHER VS THE SYSTEM</span></div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '1.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
+              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Ronaldo: gross goals & aerials vs Messi: G+A, efficiency, playmaking & dribbling</h3>
+          <div class="chapter-story-lead">Ronaldo holds the all-time gross goal record and dominates in the air; Messi leads non-penalty goals, shot conversion, assists, dribbles, and combined Goals + Assists.</div>
+          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Gross Senior Goals</span><span class="chs-val chs-ronaldo">936 vs 979</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Non-Penalty Goals</span><span class="chs-val chs-messi">817 vs 793</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Career Assists</span><span class="chs-val chs-messi">467 vs 307</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Combined G+A</span><span class="chs-val chs-messi">1,404 vs 1,286</span></div></div>
+          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+        </div>
+        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
+
+
+
+        <!-- SUB-CHAPTER 2.1 (1.1): Goalscoring Mastery (Volume, Efficiency, Variety & Team Importance) -->
+        <div class="chapter-card issue-reveal" id="chapter-1-1">
+          <div class="chapter-header" onclick="toggleChapter('chapter-1-1')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">2.1 &middot; Goalscoring Mastery</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.1')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Ronaldo: total goals & headers vs Messi: non-penalty goals, conversion & age pace</div>
+            <div class="card-key-question">Who is the superior and more influential goalscorer?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-ronaldo">Ronaldo +43 Gross Goals</span><span class="leader-badge-sm leader-ronaldo">Ronaldo +103 Headers & +67 Pens</span><span class="leader-badge-sm leader-messi">Messi +24 NPG</span><span class="leader-badge-sm leader-messi">Messi +2.80% Conv & +38.0 xG Surplus</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-1-1-container"></div>
+          </div>
+        </div>
+                
+
+        <!-- SUB-CHAPTER 2.2 (1.2): Playmaking & Passing (Volume, Efficiency, Variety & Importance) -->
+        <div class="chapter-card issue-reveal" id="chapter-1-2">
+          <div class="chapter-header" onclick="toggleChapter('chapter-1-2')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">2.2 &middot; Playmaking & Passing</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.2')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Messi dominates playmaking: far more assists, xA, big chances & throughballs</div>
+            <div class="card-key-question">Who is the better creator and passer?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +160 Assists</span><span class="leader-badge-sm leader-messi">Messi +77.8 xA & 2.3× Big Chances</span><span class="leader-badge-sm leader-messi">Messi +25.1 Passes/Match</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-1-2-container"></div>
+          </div>
+        </div>
+                
+
+        <!-- SUB-CHAPTER 2.3 (1.3): Dribbling & 1v1 Ball Progression (Opta European Telemetry) -->
+        <div class="chapter-card issue-reveal" id="chapter-1-3">
+          <div class="chapter-header" onclick="toggleChapter('chapter-1-3')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">2.3 &middot; Dribbling & 1v1 Ball Progression</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.3')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Messi dominates 1v1 dribbling: nearly 2× total take-ons, leading every tracked season</div>
+            <div class="card-key-question">Who beats more defenders 1v1 and progresses the ball?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +1,438 Dribbles (4.58 vs 2.22/90)</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-1-3-container"></div>
+          </div>
+        </div>
+                
+
+        <!-- SUB-CHAPTER 2.4 (1.4): Combined Attacking Output (G+A Aggregator of 1.1 & 1.2) -->
+        <div class="chapter-card issue-reveal" id="chapter-1-4">
+          <div class="chapter-header" onclick="toggleChapter('chapter-1-4')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">2.4 &middot; Combined Attacking Output</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '1.4')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Messi leads combined Goals + Assists across total output, per-90 rate & shared seasons</div>
+            <div class="card-key-question">Who delivers more combined Goals + Assists overall?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +118 Total G+A (1.30 vs 1.06/90)</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-1-4-container"></div>
+          </div>
+        </div>
+                
+        </div>
+      </div>
+        
+
+      <!-- PILLAR 2.0 ACCORDION -->
+      <div class="pillar-accordion defence issue-reveal" id="pillar-2-0">
+        <div class="pillar-header" onclick="togglePillar('pillar-2-0')" style="padding: 18px 20px;">
+          <div class="pillar-header-top">
+            <div class="pillar-label-group">
+              <div class="pillar-badge"><span class="pb-num">CHAPTER 3 · BEYOND THE HIGHLIGHT REEL</span></div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '2.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
+              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi: ground pressing & tackles vs Ronaldo: aerial duels & box clearances</h3>
+          <div class="chapter-story-lead">Neither is a pure passenger without the ball: Messi presses and tackles more on the ground, while Ronaldo commands aerial duels and defensive box clearances.</div>
+          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Pressures / 90</span><span class="chs-val chs-messi">+2.10 Messi</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Tackles / 90</span><span class="chs-val chs-messi">+0.27 Messi</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Aerial Duels / 90</span><span class="chs-val chs-ronaldo">+1.18 Ronaldo</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Clearances / 90</span><span class="chs-val chs-ronaldo">+0.64 Ronaldo</span></div></div>
+          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+        </div>
+        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
+
+
+
+        <!-- SUB-CHAPTER 3.1 (2.1): Active Ground Defending & Pressing Disruptions -->
+        <div class="chapter-card issue-reveal" id="chapter-2-1">
+          <div class="chapter-header" onclick="toggleChapter('chapter-2-1')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">3.1 &middot; Active Ground Defending & Pressing Disruptions</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '2.1')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Messi leads ground defending: more pressures, tackles, interceptions & blocks per 90</div>
+            <div class="card-key-question">Who presses and disrupts opponents more on the ground?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-messi">Messi +2.10 Pressures/90 & +0.27 Tackles/90</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-2-1-container"></div>
+          </div>
+        </div>
+                
+
+        <!-- SUB-CHAPTER 3.2 (2.2): Physical Contests & Aerial Box Defending -->
+        <div class="chapter-card issue-reveal" id="chapter-2-2">
+          <div class="chapter-header" onclick="toggleChapter('chapter-2-2')" style="padding: 13px 16px;">
+            <div class="chapter-header-top">
+              <div class="chapter-label-group">
+                <span class="chapter-num">3.2 &middot; Physical Contests & Aerial Box Defending</span>
+              </div>
+              <div class="header-right-controls">
+                <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('criteria', '2.2')" title="View Who, Defined By, Metrics &amp; Reliability" aria-label="Open criteria details">?</button>
+                <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+              </div>
+            </div>
+            <div class="chapter-title" style="margin-top: 5px;">Ronaldo dominates the air: far more aerial duels & box clearances every season</div>
+            <div class="card-key-question">Who wins more aerial battles and physical contests?</div>
+            <div class="q-summary-tags-row" style="margin-top: 8px;"><span class="leader-badge-sm leader-ronaldo">Ronaldo +616 Aerials & +0.64 Clearances/90</span></div>
+          </div>
+          <div class="chapter-body">
+            <div class="questions-stack" id="category-2-2-container"></div>
+          </div>
+        </div>
+                
+        </div>
+      </div>
+        
+
+      <!-- PILLAR 3.0 ACCORDION -->
+      <div class="pillar-accordion overall issue-reveal" id="pillar-3-0" data-merged-chapter="chapter-3-1">
+        <div class="pillar-header" onclick="togglePillar('pillar-3-0')" style="padding: 18px 20px;">
+          <div class="pillar-header-top">
+            <div class="pillar-label-group">
+              <div class="pillar-badge"><span class="pb-num">CHAPTER 4 · WHEN EVERYTHING IS ON THE LINE</span></div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '3.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
+              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi delivers higher overall on-pitch impact across win lift & match ratings</h3>
+          <div class="chapter-story-lead">Every winning goal, knockout assist, World Cup decider, and on/off team lift: their Knockout GWGs sit at a 44–44 dead heat — split cleanly between UCL and World Cup.</div>
+          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Knockout GWGs</span><span class="chs-val chs-tied">44–44 Dead Heat</span></div><div class="chapter-hero-stat"><span class="chs-lbl">World Cup KO Goals</span><span class="chs-val chs-messi">7 vs 1</span></div><div class="chapter-hero-stat"><span class="chs-lbl">UCL Top-6 GWGs</span><span class="chs-val chs-ronaldo">21 vs 31</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Team On/Off PPG</span><span class="chs-val chs-messi">+0.18 vs +0.02</span></div></div>
+          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+        </div>
+        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
+
+
+        <div class="chapter-card issue-reveal" id="chapter-extra-2" style="margin-top: 10px;">
+          <div class="chapter-header" onclick="toggleChapter('chapter-extra-2')">
+            <div class="ch-header-main">
+              <div class="chapter-title-row">
+                <span class="chapter-num">Interactive Deep Dive</span>
+                <span class="chapter-title">FIFA World Cup Arena: The Definitive Tournament Deconstruction</span>
+              </div>
+              <div class="card-key-question">Who delivered more goals, assists, and knockout moments at the World Cup?</div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('extra', 'extra-2')" title="View Scope of Analysis" aria-label="Open scope of analysis">?</button>
+              <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <div class="chapter-body">
+            <div id="category-wc-container" class="questions-container" style="margin-top: 16px;"></div>
+          </div>
+        </div>
+          <div class="questions-stack" id="category-3-1-container"></div>
+        </div>
+      </div>
+        
+
+      <!-- PILLAR 4.0 ACCORDION -->
+      <div class="pillar-accordion inspiration issue-reveal" id="pillar-4-0">
+        <div class="pillar-header" onclick="togglePillar('pillar-4-0')" style="padding: 18px 20px;">
+          <div class="pillar-header-top">
+            <div class="pillar-label-group">
+              <div class="pillar-badge"><span class="pb-num">CHAPTER 5 · A SOURCE OF INSPIRATION</span></div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('pillar', '4.0')" title="View Scope &amp; Data Reliability" aria-label="Open pillar details">?</button>
+              <div class="pillar-chevron-icon"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <h3 class="pillar-title" style="margin-top: 8px; font-size: 17px;">Messi: Ballons d'Or & total trophies vs Ronaldo: UCL titles & global social following</h3>
+          <div class="chapter-story-lead">Beyond the numbers lies what inspired a generation: Ballons d'Or, continental and global silverware, virtual game ratings, and the largest cultural gravity in sport.</div>
+          <div class="chapter-hero-strip"><div class="chapter-hero-stat"><span class="chs-lbl">Ballons d'Or</span><span class="chs-val chs-messi">8 vs 5</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Major Trophies</span><span class="chs-val chs-messi">43 vs 34</span></div><div class="chapter-hero-stat"><span class="chs-lbl">UCL Titles</span><span class="chs-val chs-ronaldo">4 vs 5</span></div><div class="chapter-hero-stat"><span class="chs-lbl">Golden Shoes</span><span class="chs-val chs-messi">6 vs 4</span></div></div>
+          <div class="chapter-expand-hint">Read chapter &amp; inspect charts &#9662;</div>
+        </div>
+        <div class="pillar-body" style="padding: 14px 18px; gap: 12px;">
+
+
 
         <!-- SUB-CHAPTER 5.1 (4.1): Institutional Accolades & Scoring Crowns -->
         <div class="chapter-card issue-reveal" id="chapter-4-1">
@@ -4208,7 +4301,6 @@
           </div>
           <div class="chapter-body">
             <div class="questions-stack" id="category-4-1-container"></div>
-            
           </div>
         </div>
                 
@@ -4231,7 +4323,6 @@
           </div>
           <div class="chapter-body">
             <div class="questions-stack" id="category-4-2-container"></div>
-            
           </div>
         </div>
                 
@@ -4254,7 +4345,6 @@
           </div>
           <div class="chapter-body">
             <div class="questions-stack" id="category-4-3-container"></div>
-            
           </div>
         </div>
                 
@@ -5340,7 +5430,7 @@
           datasets: [
             {
               label: 'Lionel Messi',
-              data: [ed.messi.speed, ed.messi.finishing, ed.messi.passing, ed.messi.dribbling, ed.messi.defence, ed.messi.physical],
+              data: [ed.messi.speed, ed.messi.finishing, ed.messi.passing, ed.messi.dribbling, ed.messi.defense, ed.messi.physical],
               backgroundColor: 'rgba(56, 189, 248, 0.25)',
               borderColor: '#38bdf8',
               borderWidth: 2,
@@ -5348,7 +5438,7 @@
             },
             {
               label: 'Cristiano Ronaldo',
-              data: [ed.ronaldo.speed, ed.ronaldo.finishing, ed.ronaldo.passing, ed.ronaldo.dribbling, ed.ronaldo.defence, ed.ronaldo.physical],
+              data: [ed.ronaldo.speed, ed.ronaldo.finishing, ed.ronaldo.passing, ed.ronaldo.dribbling, ed.ronaldo.defense, ed.ronaldo.physical],
               backgroundColor: 'rgba(251, 146, 60, 0.25)',
               borderColor: '#fb923c',
               borderWidth: 2,
@@ -5380,8 +5470,8 @@
       const eds = window.GAMING_DATA.pes_editions;
       if (pesRadarChartInstance && eds && eds[pesCurrentYearIdx]) {
         const ed = eds[pesCurrentYearIdx];
-        pesRadarChartInstance.data.datasets[0].data = [ed.messi.speed, ed.messi.finishing, ed.messi.passing, ed.messi.dribbling, ed.messi.defence, ed.messi.physical];
-        pesRadarChartInstance.data.datasets[1].data = [ed.ronaldo.speed, ed.ronaldo.finishing, ed.ronaldo.passing, ed.ronaldo.dribbling, ed.ronaldo.defence, ed.ronaldo.physical];
+        pesRadarChartInstance.data.datasets[0].data = [ed.messi.speed, ed.messi.finishing, ed.messi.passing, ed.messi.dribbling, ed.messi.defense, ed.messi.physical];
+        pesRadarChartInstance.data.datasets[1].data = [ed.ronaldo.speed, ed.ronaldo.finishing, ed.ronaldo.passing, ed.ronaldo.dribbling, ed.ronaldo.defense, ed.ronaldo.physical];
         pesRadarChartInstance.update();
       } else {
         initPesRadar();
@@ -5920,6 +6010,19 @@
           drawArrow(ctx, x1, y1, x2, y2, col, !v.success, v.dist);
         });
       }
+
+      // Coverage notice when a visible player lacks StatsBomb carry vectors for that season
+      const missingVecPlayers = [];
+      if ((viewMode === 'both' || viewMode === 'messi') && !(sData.messi.vectors || []).length) missingVecPlayers.push('Messi');
+      if ((viewMode === 'both' || viewMode === 'ronaldo') && !(sData.ronaldo.vectors || []).length) missingVecPlayers.push('Ronaldo');
+      if (missingVecPlayers.length) {
+        ctx.fillStyle = 'rgba(9, 9, 13, 0.82)';
+        ctx.fillRect(pad + 10, pad + pH - 34, 430, 24);
+        ctx.fillStyle = '#fbbf24';
+        ctx.font = '600 11px Inter, sans-serif';
+        ctx.textAlign = 'left';
+        ctx.fillText(`Note: ${missingVecPlayers.join(' & ')} StatsBomb vectors uninstrumented in ${sData.year} (Opta totals shown right)`, pad + 18, pad + pH - 18);
+      }
     }
 
     function initDribbleCompass(yearOrIdx) {
@@ -5933,11 +6036,15 @@
       const mData = [mRose["0"], mRose["45"], mRose["90"], mRose["135"], mRose["180"], mRose["225"], mRose["270"], mRose["315"]];
       const rData = [rRose["0"], rRose["45"], rRose["90"], rRose["135"], rRose["180"], rRose["225"], rRose["270"], rRose["315"]];
 
-      if (dribbleCompassChartInstance) {
+      if (dribbleCompassChartInstance && dribbleCompassChartInstance.canvas === canvas) {
         dribbleCompassChartInstance.data.datasets[0].data = mData;
         dribbleCompassChartInstance.data.datasets[1].data = rData;
         dribbleCompassChartInstance.update();
         return;
+      }
+      if (dribbleCompassChartInstance) {
+        try { dribbleCompassChartInstance.destroy(); } catch (e) {}
+        dribbleCompassChartInstance = null;
       }
 
       const ctx = canvas.getContext('2d');
@@ -7371,6 +7478,77 @@ const POPULAR_NARRATIVES = {
       if (pulseDot) pulseDot.className = 'pulse-dot';
     }
 
+    function toggleChatHelpDrawer() {
+      const el = document.getElementById('chat-help-drawer');
+      if (el) el.classList.toggle('open');
+    }
+
+    function toggleLlmDrawer() {
+      const el = document.getElementById('llm-model-drawer');
+      if (el) el.classList.toggle('open');
+    }
+
+    async function activateSelectedLlmEngine() {
+      const sel = document.getElementById('llm-model-select');
+      const msg = document.getElementById('llm-connect-msg');
+      const badge = document.getElementById('llm-status-badge');
+      if (!sel || !msg || !badge) return;
+      const choice = sel.value;
+      if (choice === 'telemetry') {
+        currentEngineMode = 'telemetry';
+        badge.textContent = 'Active: Instant Telemetry (0 MB)';
+        badge.style.color = '#34d399';
+        msg.textContent = 'Using Instant Telemetry Engine — deterministic retrieval across 175 verified charts.';
+        return;
+      }
+      if (choice === 'ollama-local') {
+        msg.textContent = 'Checking local Ollama runtime on http://localhost:11434...';
+        try {
+          const res = await fetch('http://localhost:11434/api/tags', { method: 'GET' });
+          if (res.ok) {
+            currentEngineMode = 'ollama';
+            badge.textContent = 'Active: Local Ollama';
+            badge.style.color = '#c084fc';
+            msg.textContent = 'Connected to local Ollama runtime. Queries will ground against Issue 01 data.';
+            return;
+          }
+        } catch (e) {}
+        badge.textContent = 'Active: Instant Telemetry (Fallback)';
+        badge.style.color = '#fbbf24';
+        msg.textContent = 'Local Ollama not detected on port 11434 (or blocked by browser CSP). Start Ollama or use "Copy Grounded Context" to paste verified stats into any open-source LLM.';
+        return;
+      }
+      const hasGpu = typeof navigator !== 'undefined' && !!navigator.gpu;
+      if (!hasGpu) {
+        badge.textContent = 'Active: Instant Telemetry (No WebGPU)';
+        badge.style.color = '#fbbf24';
+        msg.textContent = `WebGPU is not available in this browser for ${choice}. Staying on Instant Telemetry Engine, or use "Copy Grounded Context" with your preferred open-source LLM.`;
+        return;
+      }
+      badge.textContent = `Ready: ${choice} (WebGPU detected · Sandboxed)`;
+      badge.style.color = '#fbbf24';
+      msg.textContent = `WebGPU adapter detected for ${choice}. External model CDN downloads are disabled by DataIsFun strict zero-CDN privacy policy — use "Copy Grounded Context" or local Ollama for open-weights synthesis.`;
+    }
+
+    function copyGroundedContextPrompt() {
+      const msg = document.getElementById('llm-connect-msg');
+      const ctxPrompt = [
+        'Use ONLY these verified DataIsFun Issue 01 career figures (Messi vs Ronaldo):',
+        '- Senior Goals: Messi 936 vs Ronaldo 979 (NPG: Messi 817 vs Ronaldo 793; Pens: 119 vs 186)',
+        '- Shot Conv: Messi 18.35% vs Ronaldo 15.55% | xG Surplus: +52.7 vs +14.8',
+        '- Assists: Messi 467 vs Ronaldo 307 | G+A: 1404 vs 1286',
+        '- Dribbles: Messi 3,093 vs Ronaldo 1,655 | Pressures/90: +2.10 Messi',
+        '- Knockout GWGs: 44-44 tied | World Cup KO Goals: Messi 7 vs Ronaldo 1 | UCL Top-6 GWGs: Ronaldo 31 vs Messi 21',
+        "- Trophies: Messi 43 vs Ronaldo 34 | Ballons d'Or: 8 vs 5 | UCL: 4 vs 5",
+        'Question: '
+      ].join('\n');
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(ctxPrompt).then(() => {
+          if (msg) msg.textContent = 'Copied grounded Issue 01 stats prompt to clipboard.';
+        }).catch(() => {});
+      }
+    }
+
     function getContextualFollowups(topMatch) {
       if (!topMatch) return [];
       const id = topMatch.id || '';
@@ -7964,8 +8142,35 @@ const POPULAR_NARRATIVES = {
     // === ISSUE 01 V2.2 INTERACTIVE CONTROLLERS ===
     let tmMode = 'season';
     let tmMetric = 'ga';
+    let tmTab = 'stats';
     let tmPlayTimer = null;
     let tmChartInstance = null;
+
+    function switchTimemachineTab(tabKey) {
+      tmTab = tabKey || 'stats';
+      ['stats', 'spatial', 'dribble', 'virtual'].forEach(k => {
+        const btn = document.getElementById(`tm-tab-${k}`);
+        const pane = document.getElementById(`tm-pane-${k}`);
+        if (btn) btn.classList.toggle('active', k === tmTab);
+        if (pane) pane.classList.toggle('active', k === tmTab);
+      });
+      const axisToggle = document.getElementById('tm-axis-toggle');
+      if (axisToggle) axisToggle.style.display = tmTab === 'stats' ? 'flex' : 'none';
+      const lblEl = document.getElementById('tm-current-label');
+      if (tmTab === 'stats') {
+        const slider = document.getElementById('tm-slider');
+        renderTimemachineFrame(slider ? Number(slider.value || 7) : 7);
+      } else if (tmTab === 'spatial') {
+        if (lblEl) lblEl.textContent = 'Spatial Evolution (2004–2024)';
+        initExtraArena('chapter-extra-3');
+      } else if (tmTab === 'dribble') {
+        if (lblEl) lblEl.textContent = 'Dribble Trajectories (2004–2024)';
+        initExtraArena('chapter-dribble-arena');
+      } else if (tmTab === 'virtual') {
+        if (lblEl) lblEl.textContent = 'Virtual Arena (FIFA · PES · FM)';
+        initExtraArena('chapter-extra-4');
+      }
+    }
 
     const TM_METRIC_META = {
       ga: { label: 'Goals + Assists', unit: 'G+A', mAdd: 'm_ga', rAdd: 'r_ga', mCum: 'm_cum_ga', rCum: 'r_cum_ga' },
@@ -8011,7 +8216,7 @@ const POPULAR_NARRATIVES = {
       const stepEl = document.getElementById('tm-step-badge');
       const slider = document.getElementById('tm-slider');
       if (slider) slider.max = String(frames.length - 1);
-      if (lblEl) lblEl.textContent = `${f.label} · ${meta.label}`;
+      if (lblEl && tmTab === 'stats') lblEl.textContent = `${f.label} · ${meta.label}`;
       if (stepEl) stepEl.textContent = f.label;
 
       const mAdd = Number(f[meta.mAdd] ?? (tmMetric === 'ga' ? (Number(f.m_g || 0) + Number(f.m_a || 0)) : 0));
@@ -8028,7 +8233,7 @@ const POPULAR_NARRATIVES = {
         if (mv > maxVal) maxVal = mv;
         if (rv > maxVal) maxVal = rv;
       });
-      const yMax = tmMetric === 'bdo' ? Math.max(10, Math.ceil(maxVal * 1.15)) : Math.ceil(maxVal * 1.12);
+      const xMax = tmMetric === 'bdo' ? Math.max(10, Math.ceil(maxVal * 1.15)) : Math.ceil(maxVal * 1.12);
 
       const setTxt = (id, txt) => { const el = document.getElementById(id); if (el) el.textContent = txt; };
       setTxt('tm-m-club', f.m_club);
@@ -8054,7 +8259,7 @@ const POPULAR_NARRATIVES = {
                   borderColor: ['#0284c7', '#c2410c'],
                   borderWidth: 1,
                   borderRadius: 4,
-                  barPercentage: 0.56
+                  barPercentage: 0.62
                 },
                 {
                   label: 'Added This Period',
@@ -8063,11 +8268,12 @@ const POPULAR_NARRATIVES = {
                   borderColor: ['#7dd3fc', '#fde68a'],
                   borderWidth: 1.5,
                   borderRadius: 4,
-                  barPercentage: 0.56
+                  barPercentage: 0.62
                 }
               ]
             },
             options: {
+              indexAxis: 'y',
               responsive: true,
               maintainAspectRatio: false,
               animation: { duration: 220 },
@@ -8089,16 +8295,16 @@ const POPULAR_NARRATIVES = {
               scales: {
                 x: {
                   stacked: true,
-                  grid: { display: false },
-                  ticks: { color: '#f4f4f5', font: { size: 12, weight: '700' } }
+                  beginAtZero: true,
+                  suggestedMax: xMax,
+                  max: xMax,
+                  grid: { color: 'rgba(255,255,255,0.07)' },
+                  ticks: { color: '#a1a1aa', font: { size: 11 } }
                 },
                 y: {
                   stacked: true,
-                  beginAtZero: true,
-                  suggestedMax: yMax,
-                  max: yMax,
-                  grid: { color: 'rgba(255,255,255,0.07)' },
-                  ticks: { color: '#a1a1aa', font: { size: 11 } }
+                  grid: { display: false },
+                  ticks: { color: '#f4f4f5', font: { size: 12, weight: '700' } }
                 }
               }
             }
@@ -8106,8 +8312,8 @@ const POPULAR_NARRATIVES = {
         } else {
           tmChartInstance.data.datasets[0].data = prevData;
           tmChartInstance.data.datasets[1].data = addData;
-          tmChartInstance.options.scales.y.max = yMax;
-          tmChartInstance.options.scales.y.suggestedMax = yMax;
+          tmChartInstance.options.scales.x.max = xMax;
+          tmChartInstance.options.scales.x.suggestedMax = xMax;
           tmChartInstance.options.plugins.tooltip.callbacks.footer = (items) => {
             const i = items[0] ? items[0].dataIndex : 0;
             const tot = (prevData[i] || 0) + (addData[i] || 0);
@@ -8145,19 +8351,21 @@ const POPULAR_NARRATIVES = {
 
     function updateGoatSliders() {
       const wG = Number((document.getElementById('sl-goals') || {}).value ?? 7);
+      const wE = Number((document.getElementById('sl-eff') || {}).value ?? 7);
       const wP = Number((document.getElementById('sl-play') || {}).value ?? 7);
       const wD = Number((document.getElementById('sl-drib') || {}).value ?? 6);
       const wC = Number((document.getElementById('sl-clutch') || {}).value ?? 8);
       const wT = Number((document.getElementById('sl-trophies') || {}).value ?? 7);
       const setV = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = String(v); };
       setV('sl-val-goals', wG);
+      setV('sl-val-eff', wE);
       setV('sl-val-play', wP);
       setV('sl-val-drib', wD);
       setV('sl-val-clutch', wC);
       setV('sl-val-trophies', wT);
       // Empirical category edge weights derived from Chapter summaries
-      const mScore = wG * 0.48 + wP * 0.85 + wD * 0.88 + wC * 0.54 + wT * 0.68;
-      const rScore = wG * 0.52 + wP * 0.15 + wD * 0.12 + wC * 0.46 + wT * 0.32;
+      const mScore = wG * 0.45 + wE * 0.72 + wP * 0.85 + wD * 0.88 + wC * 0.52 + wT * 0.68;
+      const rScore = wG * 0.55 + wE * 0.28 + wP * 0.15 + wD * 0.12 + wC * 0.48 + wT * 0.32;
       const tot = Math.max(0.01, mScore + rScore);
       const mPct = (mScore / tot) * 100;
       const rPct = 100 - mPct;
@@ -8168,42 +8376,46 @@ const POPULAR_NARRATIVES = {
       setV('sl-score-m', `Messi: ${mPct.toFixed(1)}%`);
       setV('sl-score-r', `Ronaldo: ${rPct.toFixed(1)}%`);
       let persona = 'THE ALL-ROUNDER';
-      const maxW = Math.max(wG, wP, wD, wC, wT);
+      const maxW = Math.max(wG, wE, wP, wD, wC, wT);
       if (maxW === 0) persona = 'NO CRITERIA SET';
       else if (wG === maxW && wG >= wP + 2) persona = 'THE PENALTY-BOX PURIST';
-      else if ((wP === maxW || wD === maxW) && wP + wD >= wG + wC) persona = 'THE CRUYFFIAN ARCHITECT';
+      else if ((wP === maxW || wD === maxW || wE === maxW) && (wP + wD + wE) >= (wG + wC + wT)) persona = 'THE CRUYFFIAN ARCHITECT';
       else if (wC === maxW) persona = 'THE BIG-NIGHT ROMANTIC';
       else if (wT === maxW) persona = 'THE SILVERWARE REALIST';
       setV('goat-persona-badge', persona);
       const vLbl = document.getElementById('sl-verdict-lbl');
-      if (vLbl) vLbl.textContent = mPct >= 52 ? 'MESSI LEADS YOUR MODEL' : (rPct >= 52 ? 'RONALDO LEADS YOUR MODEL' : 'VIRTUAL DEAD HEAT');
+      if (vLbl) vLbl.textContent = maxW === 0 ? 'SET AT LEAST ONE SLIDER' : (mPct >= 52 ? 'MESSI LEADS YOUR MODEL' : (rPct >= 52 ? 'RONALDO LEADS YOUR MODEL' : 'VIRTUAL DEAD HEAT'));
 
       const ratList = document.getElementById('sl-rationale-list');
       if (ratList) {
         const dims = [
-          { k: 'goals', name: 'Pure Goalscoring', w: wG, edge: 'Ronaldo slight edge on gross volume (979 vs 936) & headers (134 vs 31), though Messi leads non-penalty goals (817 vs 793).' },
-          { k: 'play', name: 'Playmaking & Vision', w: wP, edge: 'Messi holds a commanding lead (467 vs 307 assists, 2.3× Big Chances created).' },
-          { k: 'drib', name: '1v1 Dribbling & Carrying', w: wD, edge: 'Messi leads career completed dribbles (3,093 vs 1,655) and per-90 take-ons.' },
-          { k: 'clutch', name: 'Big-Game Clutch', w: wC, edge: 'Near dead heat (44–44 Knockout GWGs): Messi owns World Cup knockouts (7 vs 1), Ronaldo owns UCL Top-6 GWGs (31 vs 21).' },
-          { k: 'trophies', name: 'Trophies & Crowns', w: wT, edge: "Messi leads total silverware (43 vs 34) and Ballons d'Or (8 vs 5); Ronaldo edges UCL titles (5 vs 4)." }
+          { k: 'goals', name: 'Pure Goalscoring & Longevity', w: wG, edge: 'Ronaldo edges gross career volume (979 vs 936) and headers (134 vs 31), while Messi leads non-penalty goals (817 vs 793).' },
+          { k: 'eff', name: 'Shot Efficiency & xG', w: wE, edge: 'Messi converts 18.35% vs 15.55% of shots and leads xG surplus (+52.7 vs +14.8).' },
+          { k: 'play', name: 'Playmaking & Vision', w: wP, edge: 'Messi leads career assists (467 vs 307) and created 2.3× more Big Chances.' },
+          { k: 'drib', name: '1v1 Dribbling & Carrying', w: wD, edge: 'Messi completed 3,093 vs 1,655 dribbles at nearly double the per-90 rate.' },
+          { k: 'clutch', name: 'Big-Game & Knockout Clutch', w: wC, edge: 'Dead heat at 44–44 Knockout GWGs: Messi owns World Cup knockouts (7 vs 1), Ronaldo leads UCL Top-6 GWGs (31 vs 21).' },
+          { k: 'trophies', name: 'Trophies & Individual Crowns', w: wT, edge: "Messi leads total silverware (43 vs 34) and Ballons d'Or (8 vs 5); Ronaldo leads UCL titles (5 vs 4)." }
         ];
-        const sorted = [...dims].sort((a, b) => b.w - a.w);
-        const top1 = sorted[0];
-        const top2 = sorted[1];
+        const active = dims.filter(d => d.w > 0).sort((a, b) => b.w - a.w);
+        const zeroed = dims.filter(d => d.w === 0).map(d => d.name);
         const bullets = [];
-        if (maxW === 0) {
-          bullets.push('Move any slider above 0 to weight your football philosophy.');
+        if (!active.length) {
+          bullets.push('All sliders are at 0 — move any trait above 0 to compute a personalised verdict.');
         } else {
+          const top1 = active[0];
+          const top2 = active[1];
           bullets.push(`<strong>Top Priority — ${top1.name} (${top1.w}/10):</strong> ${top1.edge}`);
-          if (top2 && top2.w > 0) {
+          if (top2) {
             bullets.push(`<strong>Second Priority — ${top2.name} (${top2.w}/10):</strong> ${top2.edge}`);
           }
+          const topNames = active.slice(0, 2).map(d => d.name).join(' and ');
+          const ignoredTxt = zeroed.length ? ` (Excluded at 0: ${zeroed.join(', ')}.)` : '';
           if (mPct >= 52) {
-            bullets.push(`<strong>Bottom Line:</strong> Your weights favour all-round creation, progression, and trophy haul — raising Goalscoring while lowering Playmaking/Dribbling is what flips the model toward Ronaldo.`);
+            bullets.push(`<strong>Bottom Line:</strong> Your active weights — led by ${topNames} — tilt the model to Messi (${mPct.toFixed(1)}% vs ${rPct.toFixed(1)}%).${ignoredTxt}`);
           } else if (rPct >= 52) {
-            bullets.push(`<strong>Bottom Line:</strong> Your heavy emphasis on pure goalscoring and longevity tips the balance to Ronaldo despite Messi's playmaking edge.`);
+            bullets.push(`<strong>Bottom Line:</strong> Emphasising ${topNames} puts Ronaldo ahead (${rPct.toFixed(1)}% vs ${mPct.toFixed(1)}%).${ignoredTxt}`);
           } else {
-            bullets.push(`<strong>Bottom Line:</strong> Your weights land on a statistical dead heat (${mPct.toFixed(1)}% vs ${rPct.toFixed(1)}%) because Messi's creative/trophy edge balances Ronaldo's goal volume.`);
+            bullets.push(`<strong>Bottom Line:</strong> Your active weights (${topNames}) land on a virtual dead heat (${mPct.toFixed(1)}% vs ${rPct.toFixed(1)}%) because the highest-weighted traits split evenly.${ignoredTxt}`);
           }
         }
         ratList.innerHTML = bullets.map(b => `<li>${b}</li>`).join('');
@@ -8285,7 +8497,12 @@ const POPULAR_NARRATIVES = {
           };
           const resolvedHash = aliasMap[hash] || hash;
           if (!/^[A-Za-z0-9_-]+$/.test(resolvedHash)) return;
-          if (resolvedHash.startsWith('chapter-') || resolvedHash.startsWith('appendix-')) {
+          if (resolvedHash === 'chapter-extra-3' || resolvedHash === 'chapter-dribble-arena' || resolvedHash === 'chapter-extra-4') {
+            const tabKey = resolvedHash === 'chapter-extra-3' ? 'spatial' : (resolvedHash === 'chapter-dribble-arena' ? 'dribble' : 'virtual');
+            switchTimemachineTab(tabKey);
+            const tmSec = document.getElementById('career-timemachine');
+            if (tmSec) tmSec.scrollIntoView({ behavior: 'smooth' });
+          } else if (resolvedHash.startsWith('chapter-') || resolvedHash.startsWith('appendix-')) {
             const el = document.getElementById(resolvedHash) || document.querySelector(`[data-merged-chapter="${resolvedHash}"]`);
             if (el) {
               const parentSec = el.closest('.release-section.collapsed');
@@ -8297,7 +8514,7 @@ const POPULAR_NARRATIVES = {
               initExtraArena(resolvedHash);
               el.scrollIntoView({ behavior: 'smooth' });
             }
-          } else if (['foreword', 'quick-insights', 'defining-your-answer', 'detail-insights', 'extra-analysis', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
+          } else if (['foreword', 'quick-insights', 'defining-your-answer', 'career-timemachine', 'detail-insights', 'extra-analysis', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
             jumpToToc(resolvedHash);
           } else {
             const cardId = resolvedHash.startsWith('card-') ? resolvedHash.substring(5) : resolvedHash;
