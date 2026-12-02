@@ -3053,6 +3053,7 @@
     /* 52-SECOND ANIMATED STORY RECAP SLIDESHOW                              */
     /* ===================================================================== */
     .story-recap-shell {
+      position: relative;
       background: linear-gradient(160deg, rgba(14, 17, 26, 0.96) 0%, rgba(7, 8, 13, 0.98) 100%);
       border: 1px solid rgba(255, 255, 255, 0.12);
       border-radius: 12px;
@@ -3302,6 +3303,130 @@
     }
     .story-bf-left .story-bf-num { color: #38bdf8; text-align: right; }
     .story-bf-right .story-bf-num { color: #f97316; text-align: left; }
+    .story-bf-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 128px minmax(0, 1fr);
+      gap: 8px;
+      align-items: center;
+      padding-bottom: 4px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .story-bf-header-m { color: #38bdf8; text-align: right; }
+    .story-bf-header-mid { color: #71717a; text-align: center; }
+    .story-bf-header-r { color: #f97316; text-align: left; }
+    .story-bar-fill.messi.is-leader { box-shadow: 0 0 10px rgba(56, 189, 248, 0.55); }
+    .story-bar-fill.ronaldo.is-leader { box-shadow: 0 0 10px rgba(249, 115, 22, 0.55); }
+    .story-ball-fx {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      pointer-events: none;
+      opacity: 0;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      transform: translate(-60px, -50%);
+    }
+    .story-ball-svg {
+      display: block;
+      filter: drop-shadow(0 0 10px rgba(56, 189, 248, 0.55));
+    }
+    .story-ball-trail {
+      position: absolute;
+      right: 26px;
+      width: 96px;
+      height: 5px;
+      border-radius: 999px;
+      background: linear-gradient(90deg, rgba(56, 189, 248, 0) 0%, rgba(56, 189, 248, 0.55) 60%, rgba(255, 255, 255, 0.85) 100%);
+      pointer-events: none;
+    }
+    .story-ball-fx.shoot-fwd {
+      animation: storyBallArcFwd 0.48s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+    }
+    .story-ball-fx.shoot-fwd .story-ball-svg {
+      animation: storyBallSpinFwd 0.48s linear forwards;
+    }
+    .story-ball-fx.shoot-rev {
+      animation: storyBallArcRev 0.48s cubic-bezier(0.22, 0.85, 0.32, 1) forwards;
+    }
+    .story-ball-fx.shoot-rev .story-ball-trail {
+      right: auto;
+      left: 26px;
+      background: linear-gradient(270deg, rgba(249, 115, 22, 0) 0%, rgba(249, 115, 22, 0.55) 60%, rgba(255, 255, 255, 0.85) 100%);
+    }
+    .story-ball-fx.shoot-rev .story-ball-svg {
+      animation: storyBallSpinRev 0.48s linear forwards;
+    }
+    @keyframes storyBallArcFwd {
+      0%   { opacity: 0; left: -4%; transform: translate(0, 18px) scale(0.85); }
+      18%  { opacity: 0.95; }
+      50%  { opacity: 0.95; left: 50%; transform: translate(0, -34px) scale(1.06); }
+      85%  { opacity: 0.85; }
+      100% { opacity: 0; left: 104%; transform: translate(0, 8px) scale(0.85); }
+    }
+    @keyframes storyBallArcRev {
+      0%   { opacity: 0; left: 104%; transform: translate(0, 18px) scale(0.85); }
+      18%  { opacity: 0.95; }
+      50%  { opacity: 0.95; left: 50%; transform: translate(0, -34px) scale(1.06); }
+      85%  { opacity: 0.85; }
+      100% { opacity: 0; left: -4%; transform: translate(0, 8px) scale(0.85); }
+    }
+    @keyframes storyBallSpinFwd {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(540deg); }
+    }
+    @keyframes storyBallSpinRev {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(-540deg); }
+    }
+    .story-hook-wrap {
+      position: relative;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+    .story-hook-beam {
+      position: absolute;
+      inset: -40% -20%;
+      background: linear-gradient(115deg, rgba(56, 189, 248, 0) 35%, rgba(56, 189, 248, 0.08) 50%, rgba(249, 115, 22, 0.06) 58%, rgba(249, 115, 22, 0) 70%);
+      animation: storyBeamSweep 2.4s ease-out forwards;
+      pointer-events: none;
+    }
+    @keyframes storyBeamSweep {
+      from { transform: translateX(-45%); opacity: 0.2; }
+      to { transform: translateX(45%); opacity: 0.9; }
+    }
+    .story-pop-item {
+      opacity: 0;
+      transform: translateY(10px) scale(0.98);
+      animation: storyPopUp 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      animation-delay: var(--stagger, 0ms);
+    }
+    @keyframes storyPopUp {
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .story-radar-ring {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: storyRadarPulse 2s ease-out infinite;
+    }
+    @keyframes storyRadarPulse {
+      0% { transform: scale(1); opacity: 0.85; }
+      100% { transform: scale(2.6); opacity: 0; }
+    }
+    .story-kpi-tile.dead-heat {
+      border-color: rgba(251, 191, 36, 0.45);
+      box-shadow: 0 0 14px rgba(251, 191, 36, 0.14);
+      animation: storyDeadHeatPulse 2.2s ease-in-out infinite;
+    }
+    @keyframes storyDeadHeatPulse {
+      0%, 100% { border-color: rgba(251, 191, 36, 0.35); }
+      50% { border-color: rgba(251, 191, 36, 0.8); }
+    }
     .story-impact-kpis {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -3380,12 +3505,15 @@
       .story-two-col { grid-template-columns: 1fr; }
       .story-impact-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .story-verdict-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .story-butterfly-row { grid-template-columns: minmax(0, 1fr) 92px minmax(0, 1fr); gap: 5px; }
+      .story-bf-header,
+      .story-butterfly-row { grid-template-columns: minmax(0, 1fr) 96px minmax(0, 1fr); gap: 5px; }
       .story-bf-mid { font-size: 10.5px; }
+      .story-bf-num { font-size: 10px; min-width: 32px; }
       .story-chart-box { height: 195px; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .story-stage { animation: none; }
+      .story-stage, .story-ball-fx, .story-hook-beam, .story-pop-item, .story-radar-ring, .story-kpi-tile.dead-heat { animation: none !important; opacity: 1; transform: none; }
+      .story-ball-fx { display: none; }
       .story-bar-fill { transition: none; }
     }
 
@@ -3601,6 +3729,18 @@
 
       <div class="sec-collapse-body">
         <div class="story-recap-shell issue-reveal" id="story-recap-shell" tabindex="0" aria-label="52-second animated story slideshow">
+          <div class="story-ball-fx" id="story-ball-fx" aria-hidden="true">
+            <span class="story-ball-trail"></span>
+            <svg class="story-ball-svg" viewBox="0 0 36 36" width="30" height="30">
+              <circle cx="18" cy="18" r="15" fill="#f8fafc" stroke="#0f172a" stroke-width="2"/>
+              <polygon points="18,9 24,13.5 22,21 14,21 12,13.5" fill="#0f172a"/>
+              <line x1="18" y1="9" x2="18" y2="3" stroke="#0f172a" stroke-width="1.6"/>
+              <line x1="24" y1="13.5" x2="31" y2="11" stroke="#0f172a" stroke-width="1.6"/>
+              <line x1="22" y1="21" x2="28" y2="27" stroke="#0f172a" stroke-width="1.6"/>
+              <line x1="14" y1="21" x2="8" y2="27" stroke="#0f172a" stroke-width="1.6"/>
+              <line x1="12" y1="13.5" x2="5" y2="11" stroke="#0f172a" stroke-width="1.6"/>
+            </svg>
+          </div>
           <div class="story-progress-bar" id="story-progress-bar" role="tablist" aria-label="Story slides"></div>
           <div class="story-stage" id="story-stage"></div>
           <div class="story-controls">
@@ -9871,6 +10011,8 @@ const METRIC_GLOSSARY = [
             <text x="198" y="87" text-anchor="middle" fill="#7dd3fc" font-size="8.5" font-family="JetBrains Mono, monospace">ZONE 14</text>
             <polyline class="story-svg-path" points="${mPoly}" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
             <polyline class="story-svg-path" points="${rPoly}" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="story-radar-ring" cx="${mLast[0]}" cy="${mLast[1]}" r="6.5" fill="none" stroke="#38bdf8" stroke-width="1.6"/>
+            <circle class="story-radar-ring" cx="${rLast[0]}" cy="${rLast[1]}" r="6.5" fill="none" stroke="#f97316" stroke-width="1.6" style="animation-delay: 0.6s;"/>
             <circle cx="${mLast[0]}" cy="${mLast[1]}" r="5.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
             <circle cx="${rLast[0]}" cy="${rLast[1]}" r="5.5" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
           </svg>
@@ -9913,43 +10055,74 @@ const METRIC_GLOSSARY = [
       }
     }
 
-    function renderStorySlide(idx) {
+    function triggerStoryBallShot(direction) {
+      if (storyPrefersReduced || !direction) return;
+      const fx = document.getElementById('story-ball-fx');
+      if (!fx) return;
+      fx.classList.remove('shoot-fwd', 'shoot-rev');
+      void fx.offsetWidth;
+      fx.classList.add(direction > 0 ? 'shoot-fwd' : 'shoot-rev');
+    }
+
+    function _renderStoryButterfly(rows) {
+      const header = `
+        <div class="story-bf-header">
+          <div class="story-bf-header-m">MESSI</div>
+          <div class="story-bf-header-mid">METRIC</div>
+          <div class="story-bf-header-r">RONALDO</div>
+        </div>`;
+      const body = (rows || []).map((row, idx) => {
+        const maxV = Math.max(row.m, row.r, 0.01);
+        const mW = (row.m / maxV * 100).toFixed(1);
+        const rW = (row.r / maxV * 100).toFixed(1);
+        const mLead = row.m > row.r ? ' is-leader' : '';
+        const rLead = row.r > row.m ? ' is-leader' : '';
+        const delayMs = idx * 70;
+        return `
+          <div class="story-butterfly-row">
+            <div class="story-bf-left">
+              <span class="story-bf-num">${row.mLabel}</span>
+              <div class="story-bf-track"><div class="story-bar-fill messi${mLead}" style="transition-delay:${delayMs}ms;" data-target-w="${mW}%"></div></div>
+            </div>
+            <div class="story-bf-mid">${row.label}</div>
+            <div class="story-bf-right">
+              <div class="story-bf-track"><div class="story-bar-fill ronaldo${rLead}" style="transition-delay:${delayMs}ms;" data-target-w="${rW}%"></div></div>
+              <span class="story-bf-num">${row.rLabel}</span>
+            </div>
+          </div>`;
+      }).join('');
+      return `<div class="story-bars-stack">${header}${body}</div>`;
+    }
+
+    function renderStorySlide(idx, direction = 0) {
       const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
       if (!slides.length) return;
       storyActiveIdx = Math.max(0, Math.min(slides.length - 1, idx));
       const s = slides[storyActiveIdx];
       const stage = document.getElementById('story-stage');
       if (!stage) return;
+      if (direction !== 0) triggerStoryBallShot(direction);
       _destroyStoryCharts();
 
       let visualHtml = '';
       if (s.id === 'hook') {
-        visualHtml = `<div class="story-hook-grid">${(s.kpis || []).map(k => `
-          <div class="story-kpi-tile">
+        visualHtml = `<div class="story-hook-wrap"><div class="story-hook-beam"></div><div class="story-hook-grid">${(s.kpis || []).map((k, kIdx) => `
+          <div class="story-kpi-tile story-pop-item" style="--stagger:${kIdx * 80}ms;">
             <div class="story-kpi-num" data-count-to="${k.value}" data-count-suffix="${k.suffix || ''}">0</div>
             <div class="story-kpi-lbl">${k.label}</div>
-          </div>`).join('')}</div>`;
+          </div>`).join('')}</div></div>`;
       } else if (s.id === 'context') {
-        const barsHtml = (s.parity_bars || []).map(b => {
-          const maxV = Math.max(b.m, b.r, 1);
-          const mW = (b.m / maxV * 100).toFixed(1);
-          const rW = (b.r / maxV * 100).toFixed(1);
-          return `
-            <div class="story-bar-row">
-              <div class="story-bar-meta">
-                <span class="story-bar-lbl">${b.label}</span>
-                <span class="story-bar-vals"><span style="color:#38bdf8;">${b.m}${b.unit}</span> vs <span style="color:#f97316;">${b.r}${b.unit}</span></span>
-              </div>
-              <div class="story-bar-pair">
-                <div class="story-bar-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
-                <div class="story-bar-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
-              </div>
-            </div>`;
-        }).join('');
-        visualHtml = `<div class="story-two-col">${_renderStoryPitchSvg(s.spatial || {})}<div class="story-bars-stack">${barsHtml}</div></div>`;
+        const bfRows = (s.parity_bars || []).map(b => ({
+          label: b.label.replace(/\s*\([^)]*\)/g, ''),
+          m: b.m,
+          r: b.r,
+          mLabel: `${b.unit === '€M' ? '€' : ''}${b.m}${b.unit === '€M' ? 'M' : (b.unit || '')}`,
+          rLabel: `${b.unit === '€M' ? '€' : ''}${b.r}${b.unit === '€M' ? 'M' : (b.unit || '')}`
+        }));
+        visualHtml = `<div class="story-two-col">${_renderStoryPitchSvg(s.spatial || {})}${_renderStoryButterfly(bfRows)}</div>`;
       } else if (s.id === 'scoring') {
-        const splitsHtml = (s.splits || []).map(sp => `
-          <div class="story-split-pill ${sp.leader}">
+        const splitsHtml = (s.splits || []).map((sp, spIdx) => `
+          <div class="story-split-pill ${sp.leader} story-pop-item" style="--stagger:${spIdx * 75}ms;">
             <span style="color:#d4d4d8;font-weight:600;">${sp.label}</span>
             <span style="font-family:'JetBrains Mono',monospace;font-weight:700;">
               <span style="color:#38bdf8;">${sp.m}</span> <span style="color:#71717a;">vs</span> <span style="color:#f97316;">${sp.r}</span>
@@ -9961,52 +10134,33 @@ const METRIC_GLOSSARY = [
             <div class="story-chart-box"><canvas id="story-age-chart"></canvas></div>
           </div>`;
       } else if (s.id === 'playmaking') {
-        const barsHtml = (s.bars || []).map(b => {
-          const maxV = Math.max(b.m, b.r, 1);
-          const mW = (b.m / maxV * 100).toFixed(1);
-          const rW = (b.r / maxV * 100).toFixed(1);
-          return `
-            <div class="story-bar-row">
-              <div class="story-bar-meta">
-                <span class="story-bar-lbl">${b.label}</span>
-                <span class="story-bar-vals"><span style="color:#38bdf8;">${_fmtStoryNum(b.m, b.fmt)}</span> vs <span style="color:#f97316;">${_fmtStoryNum(b.r, b.fmt)}</span></span>
-              </div>
-              <div class="story-bar-pair">
-                <div class="story-bar-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
-                <div class="story-bar-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
-              </div>
-            </div>`;
-        }).join('');
-        visualHtml = `<div class="story-bars-stack">${barsHtml}</div>`;
+        const bfRows = (s.bars || []).map(b => ({
+          label: b.label,
+          m: b.m,
+          r: b.r,
+          mLabel: _fmtStoryNum(b.m, b.fmt),
+          rLabel: _fmtStoryNum(b.r, b.fmt)
+        }));
+        visualHtml = _renderStoryButterfly(bfRows);
       } else if (s.id === 'defence') {
-        const bfHtml = (s.butterfly || []).map(row => {
-          const maxV = Math.max(row.m, row.r, 0.01);
-          const mW = (row.m / maxV * 100).toFixed(1);
-          const rW = (row.r / maxV * 100).toFixed(1);
-          return `
-            <div class="story-butterfly-row">
-              <div class="story-bf-left">
-                <span class="story-bf-num">${row.m.toFixed(2)}</span>
-                <div class="story-bf-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
-              </div>
-              <div class="story-bf-mid">${row.label}</div>
-              <div class="story-bf-right">
-                <div class="story-bf-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
-                <span class="story-bf-num">${row.r.toFixed(2)}</span>
-              </div>
-            </div>`;
-        }).join('');
-        visualHtml = `<div class="story-bars-stack">${bfHtml}</div>`;
+        const bfRows = (s.butterfly || []).map(row => ({
+          label: row.label,
+          m: row.m,
+          r: row.r,
+          mLabel: row.m.toFixed(2),
+          rLabel: row.r.toFixed(2)
+        }));
+        visualHtml = _renderStoryButterfly(bfRows);
       } else if (s.id === 'impact') {
-        const kpisHtml = (s.kpis || []).map(k => `
-          <div class="story-kpi-tile" style="padding:10px 8px;">
+        const kpisHtml = (s.kpis || []).map((k, kIdx) => `
+          <div class="story-kpi-tile story-pop-item${k.tone === 'tied' ? ' dead-heat' : ''}" style="padding:10px 8px;--stagger:${kIdx * 70}ms;">
             <div class="story-kpi-num" style="font-size:15px;">${k.val}</div>
             <div class="story-kpi-lbl">${k.label}</div>
           </div>`).join('');
         visualHtml = `<div class="story-impact-kpis">${kpisHtml}</div><div class="story-chart-box" style="height:175px;"><canvas id="story-rating-chart"></canvas></div>`;
       } else if (s.id === 'verdict') {
-        const tilesHtml = (s.tiles || []).map(t => `
-          <div class="story-verdict-tile ${t.leader}">
+        const tilesHtml = (s.tiles || []).map((t, tIdx) => `
+          <div class="story-verdict-tile ${t.leader} story-pop-item" style="--stagger:${tIdx * 75}ms;">
             <div style="font-size:11px;color:#a1a1aa;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;">${t.label}</div>
             <div style="font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:800;">
               <span style="color:#38bdf8;">${t.m}</span> <span style="color:#71717a;font-size:12px;">vs</span> <span style="color:#f97316;">${t.r}</span>
@@ -10051,6 +10205,8 @@ const METRIC_GLOSSARY = [
       if (s.id === 'scoring' && typeof Chart !== 'undefined' && s.age_chart) {
         const ctx = document.getElementById('story-age-chart');
         if (ctx) {
+          const nPts = Math.max(1, (s.age_chart.labels || []).length);
+          const delayPerPt = 950 / nPts;
           storyAgeChart = new Chart(ctx, {
             type: 'line',
             data: {
@@ -10063,7 +10219,22 @@ const METRIC_GLOSSARY = [
             options: {
               responsive: true,
               maintainAspectRatio: false,
-              animation: storyPrefersReduced ? false : { duration: 900 },
+              animation: storyPrefersReduced ? false : {
+                x: {
+                  type: 'number',
+                  easing: 'linear',
+                  duration: delayPerPt,
+                  from: NaN,
+                  delay(ctxArg) { return ctxArg.type !== 'data' || ctxArg.xStarted ? 0 : ((ctxArg.xStarted = true), ctxArg.index * delayPerPt); }
+                },
+                y: {
+                  type: 'number',
+                  easing: 'linear',
+                  duration: delayPerPt,
+                  from: (ctxArg) => ctxArg.index === 0 ? ctxArg.chart.scales.y.getPixelForValue(0) : ctxArg.chart.getDatasetMeta(ctxArg.datasetIndex).data[ctxArg.index - 1]?.getProps(['y'], true).y,
+                  delay(ctxArg) { return ctxArg.type !== 'data' || ctxArg.yStarted ? 0 : ((ctxArg.yStarted = true), ctxArg.index * delayPerPt); }
+                }
+              },
               plugins: {
                 legend: { labels: { color: '#d4d4d8', boxWidth: 10, font: { size: 11 } } },
                 title: { display: true, text: 'Cumulative Goals by Age', color: '#e4e4e7', font: { size: 11.5, weight: '700' } }
@@ -10078,6 +10249,8 @@ const METRIC_GLOSSARY = [
       } else if (s.id === 'impact' && typeof Chart !== 'undefined' && s.rating_chart) {
         const ctx = document.getElementById('story-rating-chart');
         if (ctx) {
+          const nPts = Math.max(1, (s.rating_chart.labels || []).length);
+          const delayPerPt = 950 / nPts;
           storyRatingChart = new Chart(ctx, {
             type: 'line',
             data: {
@@ -10090,7 +10263,22 @@ const METRIC_GLOSSARY = [
             options: {
               responsive: true,
               maintainAspectRatio: false,
-              animation: storyPrefersReduced ? false : { duration: 900 },
+              animation: storyPrefersReduced ? false : {
+                x: {
+                  type: 'number',
+                  easing: 'linear',
+                  duration: delayPerPt,
+                  from: NaN,
+                  delay(ctxArg) { return ctxArg.type !== 'data' || ctxArg.xStarted ? 0 : ((ctxArg.xStarted = true), ctxArg.index * delayPerPt); }
+                },
+                y: {
+                  type: 'number',
+                  easing: 'linear',
+                  duration: delayPerPt,
+                  from: (ctxArg) => ctxArg.index === 0 ? ctxArg.chart.scales.y.getPixelForValue(8) : ctxArg.chart.getDatasetMeta(ctxArg.datasetIndex).data[ctxArg.index - 1]?.getProps(['y'], true).y,
+                  delay(ctxArg) { return ctxArg.type !== 'data' || ctxArg.yStarted ? 0 : ((ctxArg.yStarted = true), ctxArg.index * delayPerPt); }
+                }
+              },
               plugins: {
                 legend: { labels: { color: '#d4d4d8', boxWidth: 10, font: { size: 11 } } },
                 title: { display: true, text: 'Match Rating by Season (18/18 Led by Messi)', color: '#e4e4e7', font: { size: 11.5, weight: '700' } }
@@ -10118,7 +10306,7 @@ const METRIC_GLOSSARY = [
       if (storyElapsedMs >= dur) {
         if (storyActiveIdx < slides.length - 1) {
           storyElapsedMs = 0;
-          renderStorySlide(storyActiveIdx + 1);
+          renderStorySlide(storyActiveIdx + 1, 1);
         } else {
           storyElapsedMs = dur;
           storyIsPlaying = false;
@@ -10138,7 +10326,7 @@ const METRIC_GLOSSARY = [
       const lastDur = (slides[slides.length - 1] && slides[slides.length - 1].duration_ms) || 8000;
       if (storyActiveIdx >= slides.length - 1 && storyElapsedMs >= lastDur) {
         storyElapsedMs = 0;
-        renderStorySlide(0);
+        renderStorySlide(0, 1);
       }
       storyIsPlaying = true;
       storyLastTs = 0;
@@ -10168,13 +10356,14 @@ const METRIC_GLOSSARY = [
       const nextIdx = (storyActiveIdx + delta + slides.length) % slides.length;
       storyElapsedMs = 0;
       storyLastTs = 0;
-      renderStorySlide(nextIdx);
+      renderStorySlide(nextIdx, delta >= 0 ? 1 : -1);
     }
 
     function selectStorySlide(idx) {
+      const dir = idx >= storyActiveIdx ? 1 : -1;
       storyElapsedMs = 0;
       storyLastTs = 0;
-      renderStorySlide(idx);
+      renderStorySlide(idx, dir);
     }
 
     function toggleStorySpeed() {
