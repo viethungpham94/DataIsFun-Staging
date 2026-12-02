@@ -3049,6 +3049,346 @@
       .tm-chart-wrap { height: 165px; }
     }
 
+    /* ===================================================================== */
+    /* 52-SECOND ANIMATED STORY RECAP SLIDESHOW                              */
+    /* ===================================================================== */
+    .story-recap-shell {
+      background: linear-gradient(160deg, rgba(14, 17, 26, 0.96) 0%, rgba(7, 8, 13, 0.98) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 12px;
+      padding: 16px 18px 14px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      overflow: hidden;
+    }
+    .story-progress-bar {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 6px;
+      width: 100%;
+    }
+    .story-seg {
+      height: 4px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      overflow: hidden;
+      cursor: pointer;
+      padding: 0;
+      border: none;
+      transition: transform 0.15s ease, background 0.15s ease;
+    }
+    .story-seg:hover {
+      transform: scaleY(1.6);
+      background: rgba(255, 255, 255, 0.24);
+    }
+    .story-seg-fill {
+      display: block;
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #38bdf8 0%, #c084fc 55%, #f97316 100%);
+      border-radius: 999px;
+    }
+    .story-stage {
+      min-height: 360px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      animation: storySlideIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes storySlideIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .story-slide-head {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .story-slide-eyebrow {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #38bdf8;
+    }
+    .story-slide-headline {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.28;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      margin: 0;
+    }
+    .story-slide-sub {
+      font-size: 13px;
+      color: #a1a1aa;
+      line-height: 1.45;
+      margin: 0;
+    }
+    .story-visual-area {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      min-height: 230px;
+    }
+    .story-hook-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .story-kpi-tile {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 18px 14px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .story-kpi-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 28px;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.1;
+    }
+    .story-kpi-lbl {
+      font-size: 11.5px;
+      color: #a1a1aa;
+      font-weight: 600;
+    }
+    .story-two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 16px;
+      align-items: center;
+    }
+    .story-pitch-card {
+      background: #081210;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .story-pitch-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .story-pitch-legend {
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 11px;
+      color: #a1a1aa;
+      margin-top: 6px;
+      flex-wrap: wrap;
+    }
+    .story-bars-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .story-bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .story-bar-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .story-bar-lbl {
+      color: #e4e4e7;
+      font-weight: 600;
+    }
+    .story-bar-vals {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11.5px;
+      color: #d4d4d8;
+    }
+    .story-bar-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+    .story-bar-track {
+      height: 8px;
+      background: rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .story-bar-fill {
+      height: 100%;
+      width: 0%;
+      border-radius: 999px;
+      transition: width 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .story-bar-fill.messi { background: #38bdf8; }
+    .story-bar-fill.ronaldo { background: #f97316; }
+    .story-split-pills {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+    .story-split-pill {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 9px 12px;
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      border-left: 3px solid rgba(255, 255, 255, 0.25);
+      border-radius: 7px;
+      font-size: 12px;
+    }
+    .story-split-pill.messi { border-left-color: #38bdf8; }
+    .story-split-pill.ronaldo { border-left-color: #f97316; }
+    .story-chart-box {
+      position: relative;
+      height: 225px;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 10px 12px;
+    }
+    .story-butterfly-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 128px minmax(0, 1fr);
+      gap: 8px;
+      align-items: center;
+    }
+    .story-bf-left {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+    }
+    .story-bf-right {
+      display: flex;
+      align-items: center;
+      justify-content: flex-start;
+      gap: 6px;
+    }
+    .story-bf-track {
+      flex: 1;
+      height: 10px;
+      background: rgba(255, 255, 255, 0.07);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+    .story-bf-left .story-bf-track { justify-content: flex-end; }
+    .story-bf-right .story-bf-track { justify-content: flex-start; }
+    .story-bf-mid {
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: #e4e4e7;
+    }
+    .story-bf-num {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      min-width: 36px;
+    }
+    .story-bf-left .story-bf-num { color: #38bdf8; text-align: right; }
+    .story-bf-right .story-bf-num { color: #f97316; text-align: left; }
+    .story-impact-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .story-verdict-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    .story-verdict-tile {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-top: 2px solid rgba(255, 255, 255, 0.25);
+      border-radius: 8px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .story-verdict-tile.messi { border-top-color: #38bdf8; }
+    .story-verdict-tile.ronaldo { border-top-color: #f97316; }
+    .story-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      padding-top: 10px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .story-ctrl-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .story-btn {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      color: #f4f4f5;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .story-btn:hover {
+      background: #ffffff;
+      color: #000000;
+      border-color: #ffffff;
+    }
+    .story-btn.primary {
+      background: rgba(56, 189, 248, 0.14);
+      border-color: rgba(56, 189, 248, 0.4);
+      color: #38bdf8;
+    }
+    .story-btn.primary:hover {
+      background: #38bdf8;
+      color: #041019;
+    }
+    .story-counter {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 11px;
+      color: #a1a1aa;
+      padding: 0 4px;
+    }
+    @media (max-width: 640px) {
+      .story-recap-shell { padding: 12px 12px 10px 12px; }
+      .story-stage { min-height: 0; }
+      .story-slide-headline { font-size: 17px; }
+      .story-hook-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .story-two-col { grid-template-columns: 1fr; }
+      .story-impact-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .story-verdict-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .story-butterfly-row { grid-template-columns: minmax(0, 1fr) 92px minmax(0, 1fr); gap: 5px; }
+      .story-bf-mid { font-size: 10.5px; }
+      .story-chart-box { height: 195px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .story-stage { animation: none; }
+      .story-bar-fill { transition: none; }
+    }
+
 
     /* Spatial Pitch Canvas & Controls */
     .spatial-toggle-btn {
@@ -3169,6 +3509,7 @@
           </button>
           <div class="nav-toc-dropdown" id="nav-toc-dropdown" role="menu">
             <a href="#foreword" class="nav-toc-item" role="menuitem" onclick="selectNavToc('foreword', event)"><span class="nav-toc-prefix">NOTE</span><span>Author's Note</span></a>
+<a href="#story-recap" class="nav-toc-item" role="menuitem" onclick="selectNavToc('story-recap', event)"><span class="nav-toc-prefix">52S</span><span>52s Story</span></a>
 <a href="#quick-insights" class="nav-toc-item" role="menuitem" onclick="selectNavToc('quick-insights', event)"><span class="nav-toc-prefix">ASK</span><span>Ask & Mythbuster</span></a>
 <a href="#defining-your-answer" class="nav-toc-item" role="menuitem" onclick="selectNavToc('defining-your-answer', event)"><span class="nav-toc-prefix">GOAT</span><span>Personalise Your GOAT</span></a>
 <a href="#career-timemachine" class="nav-toc-item" role="menuitem" onclick="selectNavToc('career-timemachine', event)"><span class="nav-toc-prefix">TIME</span><span>Career Time-Machine</span></a>
@@ -3198,6 +3539,7 @@
 
         <!-- Quick Jump Navigation Pills -->
         <div class="issue-jump-bar" aria-label="Quick section jump">
+          <a href="#story-recap" class="jump-pill" onclick="jumpToToc('story-recap', event)">52s Story</a>
           <a href="#quick-insights" class="jump-pill" onclick="jumpToToc('quick-insights', event)">Mythbuster</a>
           <a href="#defining-your-answer" class="jump-pill" onclick="jumpToToc('defining-your-answer', event)">Your GOAT</a>
           <a href="#career-timemachine" class="jump-pill" onclick="jumpToToc('career-timemachine', event)">Time-Machine</a>
@@ -3239,6 +3581,41 @@
             </p>
           </div>
         </details>
+      </div>
+    </section>
+
+    <!-- ================================================================= -->
+    <!-- 52-SECOND ANIMATED STORY RECAP                                    -->
+    <!-- ================================================================= -->
+    <section class="release-section" id="story-recap">
+      <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('story-recap')">
+        <div>
+          <h2 class="section-heading-lg">The Story in Under a Minute</h2>
+          <p class="section-subcopy">7 animated visual beats covering all 5 chapters (52s)</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
+          <button type="button" class="insight-help-btn" onclick="openCustomHelpDrawer('story-recap')" title="View Data Reliability, Definitions, How to Use &amp; Implications" aria-label="Story recap help">?</button>
+          <svg class="sec-collapse-chevron" onclick="toggleReleaseSection('story-recap')" style="cursor:pointer;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+        </div>
+      </div>
+
+      <div class="sec-collapse-body">
+        <div class="story-recap-shell issue-reveal" id="story-recap-shell" tabindex="0" aria-label="52-second animated story slideshow">
+          <div class="story-progress-bar" id="story-progress-bar" role="tablist" aria-label="Story slides"></div>
+          <div class="story-stage" id="story-stage"></div>
+          <div class="story-controls">
+            <div class="story-ctrl-group">
+              <button type="button" class="story-btn primary" id="story-play-btn" onclick="toggleStoryPlayback()">Pause</button>
+              <button type="button" class="story-btn" onclick="stepStorySlide(-1)" aria-label="Previous slide">&larr; Prev</button>
+              <button type="button" class="story-btn" onclick="stepStorySlide(1)" aria-label="Next slide">Next &rarr;</button>
+              <button type="button" class="story-btn" id="story-speed-btn" onclick="toggleStorySpeed()">1x</button>
+              <span class="story-counter" id="story-counter">01 / 07 · 52s</span>
+            </div>
+            <div class="story-ctrl-group">
+              <button type="button" class="story-btn primary" id="story-jump-btn" onclick="jumpFromStorySlide()">Explore Full 5 Chapters &rarr;</button>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -4535,6 +4912,10 @@
     <div class="toc-rail">
       <a href="#foreword" class="toc-item active" data-target="foreword" onclick="jumpToToc('foreword', event)">
         <span class="toc-label"><span class="toc-prefix prefix-mono">NOTE</span> Author's Note</span>
+        <span class="toc-dot"></span>
+      </a>
+      <a href="#story-recap" class="toc-item" data-target="story-recap" onclick="jumpToToc('story-recap', event)">
+        <span class="toc-label"><span class="toc-prefix prefix-mono">52S</span> 52s Story</span>
         <span class="toc-dot"></span>
       </a>
       <a href="#quick-insights" class="toc-item" data-target="quick-insights" onclick="jumpToToc('quick-insights', event)">
@@ -6434,6 +6815,7 @@ const POPULAR_NARRATIVES = {
     const GOAT_STATEMENTS = [{"id": "volume", "targetId": "q2_1_1", "chapterId": "chapter-2-1", "title": "Career Goal Volume", "subtitle": "Most senior career goals", "leader": "ronaldo", "badge": "Ronaldo +43 Goals", "verdict": "Ronaldo leads gross goals 979–936 (+43), while Messi holds the higher scoring rate (0.76 vs 0.72 G/App) in 134 fewer matches."}, {"id": "npg", "targetId": "q2_1_3", "chapterId": "chapter-2-1", "title": "Non-Penalty Scoring", "subtitle": "Non-penalty scoring volume", "leader": "messi", "badge": "Messi +24 NPG", "verdict": "Messi leads non-penalty goals 817–793 (+24) in 134 fewer matches."}, {"id": "efficiency", "targetId": "q2_1_2", "chapterId": "chapter-2-1", "title": "Finishing Quality & xG Surplus", "subtitle": "Finishing efficiency & xG surplus", "leader": "messi", "badge": "Messi +2.80% Conv Rate", "verdict": "Across 6,586 Opta European shots, Messi converted 18.35% vs 15.55% and beat xG by +52.74 vs +14.79."}, {"id": "explosions", "targetId": "q2_1_2", "chapterId": "chapter-2-1", "title": "Hat-Tricks & Explosive Feats", "subtitle": "3+ goal match outbursts", "leader": "ronaldo", "badge": "Ronaldo +5 Hat-Tricks", "verdict": "Ronaldo leads 3+ goal matches 67–62 (+5); Messi leads non-penalty hat-tricks 45–34."}, {"id": "diversity", "targetId": "q2_1_3", "chapterId": "chapter-2-1", "title": "Scoring Arsenal & Diversity", "subtitle": "Headers, weak foot & free kicks", "leader": "tied", "badge": "Ronaldo +103 Headers", "verdict": "Ronaldo leads headers (+103) and weak-foot goals (+47); Messi leads direct free kicks (+10) and strong-foot strikes (+176)."}, {"id": "playmaking", "targetId": "q2_2_1", "chapterId": "chapter-2-2", "title": "Playmaking & Assists", "subtitle": "Assists, xA & throughballs", "leader": "messi", "badge": "Messi +160 Assists", "verdict": "Messi leads career assists 467–307 (+160), creating +240 Big Chances and +77.78 xA."}, {"id": "passing_general_play", "targetId": "q2_2_3", "chapterId": "chapter-2-2", "title": "Passing & General Play Contribution", "subtitle": "Passing volume, accuracy & progression", "leader": "messi", "badge": "Messi +25.1 Passes/Match", "verdict": "Messi averages 52.5 passes/match vs 27.4, leads completion across every range, and completes 5x more progressive passes."}, {"id": "progression", "targetId": "q2_3_1", "chapterId": "chapter-2-3", "title": "Progression & Take-Ons", "subtitle": "1v1 take-ons & ball carrying", "leader": "messi", "badge": "Messi +1,438 Dribbles", "verdict": "Messi completed 3,093 European dribbles (4.58/90) vs 1,655 (2.22/90), with +68.5m/90 progressive carry distance."}, {"id": "combined", "targetId": "q2_4_1", "chapterId": "chapter-2-4", "title": "Total Direct Output (Goals + Assists)", "subtitle": "Combined Goals + Assists", "leader": "messi", "badge": "Messi +118 G+A", "verdict": "Messi leads career G+A 1,404–1,286 (+118) at 1.30 vs 1.06 per 90 minutes."}, {"id": "clutch", "targetId": "q4_1", "chapterId": "chapter-2-1", "title": "Knockout Match Decisiveness", "subtitle": "Knockout game-winning goals", "leader": "tied", "badge": "Tied 44-44 KO GWG", "verdict": "Both tie 44–44 in knockout GWGs; Messi leads total knockout goals (+19) and Ronaldo leads total GWGs (+63)."}, {"id": "worldcup", "targetId": "wc_1", "chapterId": "chapter-extra-2", "title": "FIFA World Cup Conquest", "subtitle": "World Cup goals, assists & title", "leader": "messi", "badge": "Messi +10 WC Goals", "verdict": "Messi leads World Cup goals 21–11 (7–1 knockout) and assists 12–2, lifting the 2022 trophy."}, {"id": "opponents", "targetId": "q4_1", "chapterId": "chapter-2-1", "title": "FIFA Top-20 Opponent Calibre", "subtitle": "Scoring vs FIFA Top-20 nations", "leader": "messi", "badge": "Messi +5 Top-20 Goals", "verdict": "Messi scored 34 goals vs 29 against FIFA Top-20 nations, at nearly equal per-90 rates (0.43 vs 0.45)."}, {"id": "ucl", "targetId": "q4_1", "chapterId": "chapter-2-1", "title": "Champions League Knockout & Top-6 Pedigree", "subtitle": "UCL knockout & Top-6 impact", "leader": "ronaldo", "badge": "Ronaldo +10 UCL Top-6 GWGs", "verdict": "Ronaldo leads UCL Top-6 GWGs 31–21, UCL titles 5–4, and UCL Golden Boots 7–6."}, {"id": "adaptability", "targetId": "q5_1_2", "chapterId": "chapter-5-1", "title": "Multi-League Mastery", "subtitle": "Titles & Golden Boots across leagues", "leader": "ronaldo", "badge": "Ronaldo +3 Top-Scorer Leagues", "verdict": "Ronaldo won league titles and Golden Boots across England, Spain, Italy, and Saudi Arabia (+3 distinct leagues)."}, {"id": "support", "targetId": "q1_3", "chapterId": "chapter-1-0", "title": "Doing More With Less Supporting Cast", "subtitle": "Lower-valued club supporting cast", "leader": "ronaldo", "badge": "Ronaldo -€4.3M Cast Value", "verdict": "Ronaldo's on-pitch teammates averaged €33.2M (€39.6M Best XI) vs Messi's €37.5M (€45.2M Best XI) across shared seasons."}, {"id": "defending_ground", "targetId": "q3_1", "chapterId": "chapter-3-1", "title": "Ground Defending & Pressing Work Rate", "subtitle": "Pressing, tackles & interceptions", "leader": "messi", "badge": "Messi +2.10 Pressures/90", "verdict": "Messi leads Opta pressures/90 (+2.10), tackles/90 (+0.27), interceptions/90 (+0.05), and pass blocks/90 (+0.08)."}, {"id": "defending_air", "targetId": "q3_2", "chapterId": "chapter-3-2", "title": "Aerial Duels & Box Defending", "subtitle": "Aerial duels & box clearances", "leader": "ronaldo", "badge": "Ronaldo +1.18 Aerials/90", "verdict": "Ronaldo dominates aerial duels (737–121; +1.18/90) and box clearances (+0.64/90)."}, {"id": "team_boost", "targetId": "q4_3", "chapterId": "chapter-4-0", "title": "Net Team Win Rate & PPG Lift", "subtitle": "On/off win rate & PPG lift", "leader": "messi", "badge": "Messi +0.16 PPG Lift", "verdict": "Messi's clubs show a +0.16 larger PPG drop when absent (+0.18 vs +0.02) and +5.4% larger win-rate lift."}, {"id": "match_ratings", "targetId": "q4_4", "chapterId": "chapter-4-0", "title": "Holistic Match Ratings & MOTM Dominance", "subtitle": "Match ratings & MOTM awards", "leader": "messi", "badge": "Messi +165 MOTMs", "verdict": "Messi led average match rating in all 18 tracked seasons and won 333–168 MOTM awards (+165)."}, {"id": "virtual_arena", "targetId": "chapter-extra-4", "chapterId": "chapter-extra-4", "isExtra": true, "title": "Average FIFA Rating Across Editions", "subtitle": "Average FIFA / EA FC rating (18 editions)", "leader": "messi", "badge": "Messi +0.23 FIFA OVR", "verdict": "Across 18 FIFA / EA FC editions, Messi averaged 91.67 OVR vs Ronaldo's 91.44 (+0.23)."}, {"id": "accolades", "targetId": "q5_1_1", "chapterId": "chapter-5-1", "title": "Voting Accolades & Tournament MVPs", "subtitle": "Ballons d'Or & tournament MVPs", "leader": "messi", "badge": "Messi +3 Ballons d'Or", "verdict": "Messi leads Ballons d'Or 8–5, podiums 14–12, FIFA Best +3, Laureus +2, and WC Golden Balls +2."}, {"id": "scoring_crowns", "targetId": "q5_1_2", "chapterId": "chapter-5-1", "title": "European Golden Shoes & League Scoring Timeline", "subtitle": "Golden Shoes & league scoring crowns", "leader": "tied", "badge": "Messi +2 Golden Shoes", "verdict": "Messi won +2 more European Golden Shoes (6–4); Ronaldo topped scoring in +3 more distinct leagues."}, {"id": "silverware", "targetId": "q5_2_1", "chapterId": "chapter-5-2", "title": "Complete Senior Silverware, UCL & Trebles", "subtitle": "Total trophies, UCL & trebles", "leader": "messi", "badge": "Messi +9 Trophies", "verdict": "Messi leads senior trophies 43–34 (incl. 2–0 trebles); Ronaldo leads UCL titles 5–4."}, {"id": "social_reach", "targetId": "q5_3_1", "chapterId": "chapter-5-3", "title": "Global Digital Reach & Cultural Moments", "subtitle": "Social following & record post", "leader": "tied", "badge": "Ronaldo +373.4M Followers", "verdict": "Ronaldo leads cross-platform followers 998.9M–625.5M; Messi holds the most-liked Instagram post record (75.7M vs 42.8M)."}, {"id": "attendance_draw", "targetId": "q5_3_2", "chapterId": "chapter-5-3", "title": "Live Match Attendance & Road Surge", "subtitle": "Live stadium crowds & road lift", "leader": "tied", "badge": "Messi +1,297 Avg Crowd", "verdict": "Messi averaged 54,040 vs 52,743 overall crowds (+22,139 MLS road gain); Ronaldo drew higher away averages (39,008 vs 37,738) and +149.1% SPL lift."}];
     const MYTH_LIBRARY = [{"id": "penalties", "short_label": "Penalty Padding", "claim": "Ronaldo is only ahead on goals because of penalties", "keywords": ["penaldo", "penalty", "penalties", "spot kick", "npg", "non-penalty", "only ahead"], "verdict": "CONFIRMED", "verdict_tone": "confirmed", "summary": "Removing penalties inverts the career goal lead: Messi leads 817 to 793 in non-penalty goals (+24) in 134 fewer appearances, while Ronaldo leads converted penalties 186 to 119 (+67).", "target_qid": "q2_1_3", "ref_label": "1.1.3", "reliability_level": "High"}, {"id": "minnows", "short_label": "Minnow Stat-Padding", "claim": "Ronaldo only pads his international record against weak teams", "keywords": ["minnow", "san marino", "stat pad", "stat-pad", "fifa rank", "weak team", "international"], "verdict": "PARTLY TRUE", "verdict_tone": "partly", "summary": "Against FIFA Top-20 nations, Messi leads 34 to 29 goals at nearly equal per-90 rates (0.43 vs 0.45). Across Top-50 sides they are nearly level (69 vs 71), while Ronaldo leads against Rank 101+ sides (32 vs 17).", "target_qid": "q4_1", "ref_label": "1.1.4", "reliability_level": "High"}, {"id": "knockout-clutch", "short_label": "Knockout Clutch", "claim": "Ronaldo is clutch in knockouts while Messi disappears", "keywords": ["clutch", "ghost", "vanish", "disappear", "knockout", "game-winning", "gwg", "finals"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "Across all-competition knockouts, Messi leads 152 to 133 total knockout goals (+19), and knockout Game-Winning Goals stand at an exact 44–44 dead heat.", "target_qid": "q4_1", "ref_label": "1.1.4", "reliability_level": "High"}, {"id": "system-player", "short_label": "System Player", "claim": "Messi was a Barcelona system player; Ronaldo proved it in more leagues", "keywords": ["system player", "barcelona", "only did it in spain", "spain", "premier league", "serie a", "adapt"], "verdict": "PARTLY TRUE", "verdict_tone": "partly", "summary": "Ronaldo won league titles and Golden Boots across 4 distinct leagues (England, Spain, Italy, Saudi Arabia). However, Messi also led Ligue 1 assists, won trophies at PSG and Inter Miami, and leads career trophies 43 to 34.", "target_qid": "q5_1_2", "ref_label": "4.1.2", "reliability_level": "High"}, {"id": "world-cup-ko", "short_label": "World Cup Knockouts", "claim": "Neither player delivered in World Cup knockout stages", "keywords": ["world cup", "wc", "world cup knockout", "qatar", "2022"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "Across 2006–2026 World Cup Finals, Messi leads 21 to 11 goals (7 to 1 in knockouts at 245.1 vs 740.0 mins/goal) and 12 to 2 assists, winning the 2022 title and two Golden Balls.", "target_qid": "wc_1", "ref_label": "WC.1", "reliability_level": "High"}, {"id": "better-teammates", "short_label": "Better Teammates", "claim": "Messi always played with much stronger teammates than Ronaldo", "keywords": ["teammate", "carried", "better team", "worse team", "squad value", "xavi", "iniesta", "modric"], "verdict": "PARTLY TRUE", "verdict_tone": "partly", "summary": "Across shared European seasons (2012/13–2022/23), Messi's on-pitch teammates averaged €37.5M vs €33.2M for Ronaldo (+€4.3M; Best XI €45.2M vs €39.6M). Both played in elite squads facing nearly identical opponent values.", "target_qid": "q1_3", "ref_label": "0.0.3", "reliability_level": "Medium"}, {"id": "tap-ins-headers", "short_label": "Tap-Ins & Headers", "claim": "Ronaldo only scores tap-ins, penalties, and headers", "keywords": ["tap-in", "tap in", "header", "aerial", "weak foot", "penaldo", "box poacher"], "verdict": "PARTLY TRUE", "verdict_tone": "partly", "summary": "Ronaldo does lead headers (+103) and penalties (+67), and shifted into a box focal point. Yet he also leads weak-foot goals (+47) and scored 55 direct free kicks.", "target_qid": "q2_1_3", "ref_label": "1.1.3", "reliability_level": "High"}, {"id": "messi-finishing", "short_label": "Clinical Finisher", "claim": "Messi's goal tally is luck or easier chances, not better finishing", "keywords": ["xg", "luck", "easier chances", "clinical", "conversion", "finishing"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "Across 6,586 Opta European league shots, Messi converted 18.35% vs 15.55% and beat Expected Goals by +52.74 vs +14.79 over 13 tracked seasons.", "target_qid": "q2_1_2", "ref_label": "1.1.2", "reliability_level": "Medium"}, {"id": "messi-walks", "short_label": "Defensive Work Rate", "claim": "Messi walks around and contributes nothing without the ball", "keywords": ["walk", "defend", "pressing", "work rate", "lazy", "tackle", "interception"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "In tracked European league seasons, Messi leads Ronaldo per 90 in pressures (+2.10), tackles (+0.27), interceptions (+0.05), and pass blocks (+0.08), while Ronaldo leads aerial duels (+1.18/90) and clearances.", "target_qid": "q3_1", "ref_label": "2.1.1", "reliability_level": "Medium"}, {"id": "ucl-king", "short_label": "Champions League King", "claim": "Ronaldo is the undisputed king of the UEFA Champions League", "keywords": ["ucl", "champions league", "mr champions league", "top-6", "europe"], "verdict": "CONFIRMED", "verdict_tone": "confirmed", "summary": "Ronaldo leads Champions League titles (5 vs 4), UCL top-scorer crowns (7 vs 6), and UCL Top-6 Game-Winning Goals (31 vs 21).", "target_qid": "q5_2_1", "ref_label": "4.2.1", "reliability_level": "High"}, {"id": "playmaker-gap", "short_label": "Playmaking Gap", "claim": "Ronaldo creates nearly as many chances as Messi once you adjust for matches", "keywords": ["playmaker", "assist", "chance", "xa", "throughball", "creative"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "Messi leads career assists 467 to 307 (+160), created 2.3× more Big Chances (419 vs 179), and leads xA by +77.78.", "target_qid": "q2_2_1", "ref_label": "1.2.1", "reliability_level": "High"}, {"id": "team-dependence", "short_label": "On/Off Team Lift", "claim": "Messi's teams perform just as well without him", "keywords": ["without him", "on/off", "ppg", "win rate", "team lift", "dependence"], "verdict": "BUSTED", "verdict_tone": "busted", "summary": "Across all club and international fixtures, Messi's teams drop +0.18 PPG when he is absent compared with +0.02 PPG for Ronaldo (+0.16 larger lift), and Messi led average match ratings in all 18 tracked seasons.", "target_qid": "q4_3", "ref_label": "3.1.1", "reliability_level": "High"}];
     const OPENING_HOOK_DATA = {"goals": {"label": "Pure Goalscoring", "messi": {"validates": "Good eye: strip out penalties and Messi actually leads 817 to 793 (+24), converting 18.35% of shots vs 15.55%.", "twist": "The plot twist: Ronaldo still holds the all-time gross goal record (979 vs 936, +43), leads headers (134 vs 31), and scored 144 weak-foot goals vs 97.", "jump_id": "pillar-2-0", "jump_label": "Jump to Chapter II: The Finisher vs The System ↓"}, "ronaldo": {"validates": "Fair shout: Ronaldo leads gross career goals 979 to 936 (+43) and dominates headers (134 vs 31) and weak-foot finishing (144 vs 97).", "twist": "The plot twist: remove penalties and Messi leads 817 to 793 (+24) — and Messi stayed ahead at all 22 out of 22 matched biological ages.", "jump_id": "pillar-2-0", "jump_label": "Jump to Chapter II: The Finisher vs The System ↓"}, "close": {"validates": "Smart fence-sit: Ronaldo leads gross volume (979 vs 936) and aerial/weak-foot variety, while Messi leads non-penalty goals (817 vs 793) and conversion (18.35% vs 15.55%).", "twist": "The plot twist: your answer on goals alone flips completely depending on whether you compare by total career volume or matched biological age.", "jump_id": "pillar-2-0", "jump_label": "Jump to Chapter II: The Finisher vs The System ↓"}}, "playmaking": {"label": "Playmaking & Magic", "messi": {"validates": "Hard to argue: Messi leads career assists 467 to 307 (+160), Big Chances (2.3×), throughballs (6.2×), and successful dribbles (3,093 vs 1,655).", "twist": "The plot twist: Ronaldo's lower passing volume wasn't a flaw — our pitch heatmaps show he deliberately morphed from a winger into a penalty-box finisher, while Messi dropped deeper into Zone 14.", "jump_id": "pillar-1-0", "jump_label": "Jump to Chapter I: Two Completely Different Jobs ↓"}, "ronaldo": {"validates": "Ronaldo is often underrated as a creator: he still logged 307 senior assists, 179 Big Chances created, and played a direct, vertical transition game.", "twist": "The plot twist: on pure creation, the gap is the widest in the entire debate — Messi leads assists by +160, Expected Assists by +77.78, and completed 6.2× more throughballs.", "jump_id": "pillar-2-0", "jump_label": "Jump to Chapter II: The Finisher vs The System ↓"}, "close": {"validates": "Both operated at elite attacking efficiency, combining for 1,404 (Messi) and 1,286 (Ronaldo) career Goals + Assists.", "twist": "The plot twist: while scoring is genuinely split, playmaking and 1v1 ball progression are not close — Messi leads assists (+160) and dribbles (+1,438).", "jump_id": "pillar-2-0", "jump_label": "Jump to Chapter II: The Finisher vs The System ↓"}}, "clutch": {"label": "Big-Game Clutch", "messi": {"validates": "At the FIFA World Cup, Messi's knockout record is emphatic: 7 knockout goals to Ronaldo's 1, plus 152 vs 133 career knockout goals overall.", "twist": "The plot twist: across ALL club and international knockouts, their career Knockout Game-Winning Goals are locked in an exact 44–44 dead heat — and Ronaldo leads UCL Top-6 GWGs (31 vs 21).", "jump_id": "pillar-4-0", "jump_label": "Jump to Chapter IV: When Everything Is On the Line ↓"}, "ronaldo": {"validates": "Ronaldo's big-night reputation holds up: he leads total career Game-Winning Goals (350 vs 287), UCL titles (5 vs 4), and UCL Top-6 knockout winners (31 vs 21).", "twist": "The plot twist: career Knockout Game-Winning Goals are an exact 44–44 tie, Messi leads total knockout goals (152 vs 133), and the World Cup knockout ledger is 7–1 Messi.", "jump_id": "pillar-4-0", "jump_label": "Jump to Chapter IV: When Everything Is On the Line ↓"}, "close": {"validates": "The data literally agrees with you: career Knockout Game-Winning Goals are tied 44–44.", "twist": "The plot twist: it splits cleanly by stage — Ronaldo owns UEFA Champions League knockout nights, while Messi owns the FIFA World Cup knockout stage (7–1).", "jump_id": "pillar-4-0", "jump_label": "Jump to Chapter IV: When Everything Is On the Line ↓"}}, "trophies": {"label": "Trophies & Awards", "messi": {"validates": "Messi holds the heavier trophy cabinet: 8 Ballons d'Or to 5, 43 major team trophies to 34, plus the World Cup and 2 World Cup Golden Balls.", "twist": "The plot twist: Ronaldo still edges the UEFA Champions League crown (5 vs 4) and won domestic league titles in three of Europe's top four leagues (England, Spain, Italy).", "jump_id": "pillar-5-0", "jump_label": "Jump to Chapter V: Crowns, Silverware & Cultural Gravity ↓"}, "ronaldo": {"validates": "Ronaldo's UEFA Champions League haul (5 titles, 7 top-scorer crowns) plus league titles across England, Spain, and Italy is unmatched in European club football.", "twist": "The plot twist: on total silverware and individual crowns, Messi leads 43–34 in major team trophies and 8–5 in Ballons d'Or.", "jump_id": "pillar-5-0", "jump_label": "Jump to Chapter V: Crowns, Silverware & Cultural Gravity ↓"}, "close": {"validates": "Both redefined what winning looks like — combining for 13 Ballons d'Or and 77 major senior trophies.", "twist": "The plot twist: Messi leads total trophies (43–34) and Ballons d'Or (8–5), while Ronaldo leads UCL titles (5–4) and cross-league portability.", "jump_id": "pillar-5-0", "jump_label": "Jump to Chapter V: Crowns, Silverware & Cultural Gravity ↓"}}, "longevity": {"label": "Longevity & Era", "messi": {"validates": "Messi maintained a higher career rate across two decades (0.76 goals/app vs 0.72; 1.30 G+A/90 vs 1.06) and stayed ahead at every matched age.", "twist": "The plot twist: Ronaldo's durability is absurd — he has logged 1,363 senior appearances (+134 more than Messi) and is still scoring past age 40.", "jump_id": "career-timemachine", "jump_label": "Drag the Career Time-Machine (Season vs Age) ↓"}, "ronaldo": {"validates": "Ronaldo's longevity is historic: 1,363 appearances (+134 more matches) and 979 gross goals stretching past age 40.", "twist": "The plot twist: toggle our Career Time-Machine below between 'By Season' and 'By Age' — Messi was actually ahead of Ronaldo at every single matched biological age.", "jump_id": "career-timemachine", "jump_label": "Drag the Career Time-Machine (Season vs Age) ↓"}, "close": {"validates": "Comparing by calendar season vs biological age is the single fairest test in sports — neither lens tells the whole story alone.", "twist": "Try toggling 'By Season' vs 'By Age' in the Career Time-Machine right below to see how the lead shifts across two decades.", "jump_id": "career-timemachine", "jump_label": "Drag the Career Time-Machine (Season vs Age) ↓"}}};
+    const STORY_RECAP_DATA = {"total_duration_s": 52, "slides": [{"id": "hook", "duration_ms": 5000, "eyebrow": "THE 52-SECOND BRIEF", "headline": "Two decades. One debate. What does the data actually say?", "sub": "Every chart below is computed live from verified match, shot, and honours logs.", "jump_target": "detail-insights", "jump_label": "Explore Full 5 Chapters", "kpis": [{"label": "Verified Senior Goals", "value": 1915, "suffix": ""}, {"label": "Career Assists", "value": 774, "suffix": ""}, {"label": "Senior Appearances", "value": 2592, "suffix": ""}, {"label": "Audited Seasons", "value": 25, "suffix": ""}]}, {"id": "context", "duration_ms": 8000, "eyebrow": "CHAPTER 1 · DIFFERENT ROLES & SYSTEMS", "headline": "Similar elite squads, yet completely different jobs on the pitch.", "sub": "Messi drifted inward into Zone 14 to orchestrate; Ronaldo shifted into the penalty box to finish.", "jump_target": "pillar-1-0", "jump_label": "Inspect Chapter 1", "spatial": {"messi": {"points": [{"season": "2004/05", "x": 65.2, "y": 64.8}, {"season": "2005/06", "x": 65.1, "y": 66.6}, {"season": "2006/07", "x": 65.5, "y": 65.2}, {"season": "2007/08", "x": 65.9, "y": 71.0}, {"season": "2008/09", "x": 69.4, "y": 65.0}, {"season": "2009/10", "x": 66.0, "y": 61.9}, {"season": "2010/11", "x": 66.6, "y": 57.6}, {"season": "2011/12", "x": 68.0, "y": 60.4}, {"season": "2012/13", "x": 66.7, "y": 57.2}, {"season": "2013/14", "x": 69.0, "y": 59.9}, {"season": "2014/15", "x": 67.3, "y": 65.0}, {"season": "2015/16", "x": 66.6, "y": 65.0}, {"season": "2016/17", "x": 66.8, "y": 60.1}, {"season": "2017/18", "x": 66.4, "y": 58.9}, {"season": "2018/19", "x": 66.7, "y": 60.8}, {"season": "2019/20", "x": 65.9, "y": 63.0}, {"season": "2020/21", "x": 66.9, "y": 57.2}, {"season": "2021/22", "x": 62.5, "y": 60.0}, {"season": "2022/23", "x": 63.9, "y": 58.2}, {"season": "2023/24", "x": 84.4, "y": 49.8}], "zone_14_pct": 22.1, "box_touch_pct": 11.5, "first_season": "2004/05", "last_season": "2023/24"}, "ronaldo": {"points": [{"season": "2003/04", "x": 63.9, "y": 86.3}, {"season": "2008/09", "x": 66.9, "y": 38.9}, {"season": "2009/10", "x": 67.8, "y": 38.5}, {"season": "2010/11", "x": 63.1, "y": 50.5}, {"season": "2011/12", "x": 62.4, "y": 30.1}, {"season": "2012/13", "x": 64.3, "y": 29.3}, {"season": "2013/14", "x": 63.1, "y": 38.3}, {"season": "2014/15", "x": 85.1, "y": 46.8}, {"season": "2015/16", "x": 69.5, "y": 39.1}, {"season": "2016/17", "x": 86.4, "y": 47.4}, {"season": "2017/18", "x": 87.4, "y": 48.4}, {"season": "2018/19", "x": 84.8, "y": 45.7}, {"season": "2019/20", "x": 68.6, "y": 45.1}, {"season": "2020/21", "x": 86.3, "y": 46.9}, {"season": "2021/22", "x": 88.3, "y": 49.8}, {"season": "2022/23", "x": 87.9, "y": 48.6}, {"season": "2023/24", "x": 87.4, "y": 48.9}], "zone_14_pct": 16.3, "box_touch_pct": 38.4, "first_season": "2003/04", "last_season": "2023/24"}}, "parity_bars": [{"label": "Avg Teammate Value (€M)", "m": 37.5, "r": 33.2, "unit": "€M"}, {"label": "Team Possession (%)", "m": 61.3, "r": 55.4, "unit": "%"}, {"label": "Team Goals / Match", "m": 2.39, "r": 2.26, "unit": ""}]}, {"id": "scoring", "duration_ms": 8000, "eyebrow": "CHAPTER 2A · GOALSCORING", "headline": "Ronaldo leads gross volume and variety; Messi led at every shared age and converts more efficiently.", "sub": "Gross goals: Ronaldo 979 vs Messi 936; Non-penalty: Messi 817 vs Ronaldo 793.", "jump_target": "chapter-2-1", "jump_label": "Inspect Section 2.1", "splits": [{"label": "Gross Goals", "m": 936, "r": 979, "leader": "ronaldo"}, {"label": "Non-Penalty Goals", "m": 817, "r": 793, "leader": "messi"}, {"label": "Headers + Weak Foot", "m": 128, "r": 278, "leader": "ronaldo"}, {"label": "Shot Conversion", "m": "18.35%", "r": "15.55%", "leader": "messi"}], "age_chart": {"labels": ["Age 18", "Age 19", "Age 20", "Age 21", "Age 22", "Age 23", "Age 24", "Age 25", "Age 26", "Age 27", "Age 28", "Age 29", "Age 30", "Age 31", "Age 32", "Age 33", "Age 34", "Age 35", "Age 36", "Age 37", "Age 38", "Age 39", "Age 40", "Age 41"], "messi": [10, 29, 49, 90, 137, 191, 275, 340, 386, 453, 500, 557, 610, 665, 695, 741, 765, 800, 833, 861, 911, 936, null, null], "ronaldo": [6, 23, 34, 60, 100, 130, 157, 210, 267, 334, 396, 457, 516, 569, 623, 674, 719, 759, 800, 817, 864, 917, 955, 979]}}, {"id": "playmaking", "duration_ms": 8000, "eyebrow": "CHAPTER 2B · PLAYMAKING & COMPLETE ATTACK", "headline": "Ronaldo is a more complete goalscorer, but Messi is a more complete attacker.", "sub": "Across passing, chance creation, 1v1 take-ons, and combined G+A, the creative gap widens sharply.", "jump_target": "chapter-2-2", "jump_label": "Inspect Sections 2.2 to 2.4", "bars": [{"label": "Career Assists", "m": 467, "r": 307, "fmt": "int"}, {"label": "Expected Assists (xA)", "m": 129.9, "r": 52.1, "fmt": "dec1"}, {"label": "Big Chances Created", "m": 419, "r": 179, "fmt": "int"}, {"label": "Throughballs", "m": 505, "r": 81, "fmt": "int"}, {"label": "European Dribbles", "m": 3093, "r": 1655, "fmt": "int"}, {"label": "Combined G+A", "m": 1404, "r": 1286, "fmt": "int"}]}, {"id": "defence", "duration_ms": 7000, "eyebrow": "CHAPTER 3 · OUT OF POSSESSION", "headline": "Messi leads ground pressing and tackles; Ronaldo dominates the air and box clearances.", "sub": "European per-90 defensive actions split cleanly by tactical role.", "jump_target": "pillar-3-0", "jump_label": "Inspect Chapter 3", "butterfly": [{"label": "Pressures / 90", "m": 10.04, "r": 7.94, "leader": "messi"}, {"label": "Tackles / 90", "m": 0.65, "r": 0.38, "leader": "messi"}, {"label": "Interceptions / 90", "m": 0.35, "r": 0.3, "leader": "messi"}, {"label": "Aerial Duels / 90", "m": 0.2, "r": 1.38, "leader": "ronaldo"}, {"label": "Clearances / 90", "m": 0.01, "r": 0.65, "leader": "ronaldo"}]}, {"id": "impact", "duration_ms": 8000, "eyebrow": "CHAPTER 4 · BIG GAMES & TEAM LIFT", "headline": "Dead heat in knockout winners, while Messi led match ratings in all 18 tracked seasons.", "sub": "Ronaldo edges Champions League Top-6 GWGs; Messi leads World Cup knockouts, team PPG lift, and MOTMs.", "jump_target": "pillar-4-0", "jump_label": "Inspect Chapter 4", "kpis": [{"label": "Knockout GWGs", "val": "44 - 44", "tone": "tied"}, {"label": "World Cup KO Goals", "val": "7 vs 1", "tone": "messi"}, {"label": "UCL Top-6 GWGs", "val": "21 vs 31", "tone": "ronaldo"}, {"label": "On/Off PPG Lift", "val": "+0.18 vs +0.02", "tone": "messi"}], "rating_chart": {"labels": ["2009/10", "2010/11", "2011/12", "2012/13", "2013/14", "2014/15", "2015/16", "2016/17", "2017/18", "2018/19", "2019/20", "2020/21", "2021/22", "2022/23", "2023/24", "2024/25", "2025/26", "2026/27"], "messi": [8.59, 8.79, 8.88, 8.55, 8.42, 8.86, 8.43, 8.42, 8.54, 8.55, 8.65, 8.53, 7.76, 8.21, 8.05, 8.11, 8.54, 7.78], "ronaldo": [8.52, 8.22, 8.3, 8.1, 8.41, 8.32, 8.03, 7.75, 8.0, 7.63, 7.71, 7.63, 7.16, 7.12, 7.74, 7.6, 7.11, 7.2]}}, {"id": "verdict", "duration_ms": 8000, "eyebrow": "CHAPTER 5 · LEGACY & YOUR VERDICT", "headline": "Messi holds more Ballons d'Or and trophies; Ronaldo leads UCL titles and global social reach.", "sub": "Most match and impact metrics favour Messi, yet your own GOAT weights still decide the final call.", "jump_target": "defining-your-answer", "jump_label": "Personalise Your GOAT", "tiles": [{"label": "Ballons d'Or", "m": "8", "r": "5", "leader": "messi"}, {"label": "Major Trophies", "m": "43", "r": "34", "leader": "messi"}, {"label": "UCL Titles", "m": "4", "r": "5", "leader": "ronaldo"}, {"label": "Golden Shoes", "m": "6", "r": "4", "leader": "messi"}, {"label": "Social Followers", "m": "626M", "r": "999M", "leader": "ronaldo"}, {"label": "Peak IG Post Likes", "m": "75.7M", "r": "42.8M", "leader": "messi"}]}]};
     const CAREER_TIMEMACHINE_DATA = {"by_season": [{"label": "2004-05", "short": "04-05", "m_club": "FC Barcelona", "r_club": "Manchester United", "m_role": "Attacking Mid", "r_role": "Right Wing", "m_g": 1, "r_g": 16, "m_a": 0, "r_a": 15, "m_ga": 1, "r_ga": 31, "m_cum_g": 1, "r_cum_g": 29, "m_cum_a": 0, "r_cum_a": 32, "m_cum_ga": 1, "r_cum_ga": 61, "m_t": 1, "r_t": 0, "m_cum_t": 1, "r_cum_t": 1, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Messi makes his senior Barcelona debut; Ronaldo is Man Utd's teenage winger."}, {"label": "2005-06", "short": "05-06", "m_club": "FC Barcelona", "r_club": "Manchester United", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 9, "r_g": 13, "m_a": 9, "r_a": 10, "m_ga": 18, "r_ga": 23, "m_cum_g": 10, "r_cum_g": 42, "m_cum_a": 9, "r_cum_a": 42, "m_cum_ga": 19, "r_cum_ga": 84, "m_t": 3, "r_t": 1, "m_cum_t": 4, "r_cum_t": 2, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Shared season 2005-06: compare single-season output and cumulative career race."}, {"label": "2006-07", "short": "06-07", "m_club": "FC Barcelona", "r_club": "Manchester United", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 21, "r_g": 28, "m_a": 5, "r_a": 24, "m_ga": 26, "r_ga": 52, "m_cum_g": 31, "r_cum_g": 70, "m_cum_a": 14, "r_cum_a": 66, "m_cum_ga": 45, "r_cum_ga": 136, "m_t": 0, "r_t": 2, "m_cum_t": 4, "r_cum_t": 4, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Shared season 2006-07: compare single-season output and cumulative career race."}, {"label": "2007-08", "short": "07-08", "m_club": "FC Barcelona", "r_club": "Manchester United", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 18, "r_g": 46, "m_a": 19, "r_a": 10, "m_ga": 37, "r_ga": 56, "m_cum_g": 49, "r_cum_g": 116, "m_cum_a": 33, "r_cum_a": 76, "m_cum_ga": 82, "r_cum_ga": 192, "m_t": 0, "r_t": 3, "m_cum_t": 4, "r_cum_t": 7, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 0, "r_cum_bdo": 1, "note": "Ronaldo wins his first Ballon d'Or & UCL with Man Utd (42 goals)."}, {"label": "2008-09", "short": "08-09", "m_club": "FC Barcelona", "r_club": "Manchester United", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 41, "r_g": 26, "m_a": 21, "r_a": 12, "m_ga": 62, "r_ga": 38, "m_cum_g": 90, "r_cum_g": 142, "m_cum_a": 54, "r_cum_a": 88, "m_cum_ga": 144, "r_cum_ga": 230, "m_t": 6, "r_t": 2, "m_cum_t": 10, "r_cum_t": 9, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 1, "r_cum_bdo": 1, "note": "Guardiola's Barça treble: Messi wins his first Ballon d'Or; Ronaldo signs for Real Madrid."}, {"label": "2009-10", "short": "09-10", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 47, "r_g": 34, "m_a": 13, "r_a": 14, "m_ga": 60, "r_ga": 48, "m_cum_g": 137, "r_cum_g": 176, "m_cum_a": 67, "r_cum_a": 102, "m_cum_ga": 204, "r_cum_ga": 278, "m_t": 2, "r_t": 0, "m_cum_t": 12, "r_cum_t": 9, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 2, "r_cum_bdo": 1, "note": "Shared season 2009-10: compare single-season output and cumulative career race."}, {"label": "2010-11", "short": "10-11", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 54, "r_g": 55, "m_a": 33, "r_a": 20, "m_ga": 87, "r_ga": 75, "m_cum_g": 191, "r_cum_g": 231, "m_cum_a": 100, "r_cum_a": 122, "m_cum_ga": 291, "r_cum_ga": 353, "m_t": 5, "r_t": 1, "m_cum_t": 17, "r_cum_t": 10, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 3, "r_cum_bdo": 1, "note": "Shared season 2010-11: compare single-season output and cumulative career race."}, {"label": "2011-12", "short": "11-12", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 84, "r_g": 68, "m_a": 36, "r_a": 18, "m_ga": 120, "r_ga": 86, "m_cum_g": 275, "r_cum_g": 299, "m_cum_a": 136, "r_cum_a": 140, "m_cum_ga": 411, "r_cum_ga": 439, "m_t": 1, "r_t": 2, "m_cum_t": 18, "r_cum_t": 12, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 4, "r_cum_bdo": 1, "note": "Peak La Liga arms race: Messi explodes in his historic 2011–12 campaign vs Mourinho's Madrid."}, {"label": "2012-13", "short": "12-13", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 65, "r_g": 58, "m_a": 20, "r_a": 16, "m_ga": 85, "r_ga": 74, "m_cum_g": 340, "r_cum_g": 357, "m_cum_a": 156, "r_cum_a": 156, "m_cum_ga": 496, "r_cum_ga": 513, "m_t": 2, "r_t": 0, "m_cum_t": 20, "r_cum_t": 12, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 4, "r_cum_bdo": 2, "note": "Shared season 2012-13: compare single-season output and cumulative career race."}, {"label": "2013-14", "short": "13-14", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 48, "r_g": 61, "m_a": 17, "r_a": 20, "m_ga": 65, "r_ga": 81, "m_cum_g": 388, "r_cum_g": 418, "m_cum_a": 173, "r_cum_a": 176, "m_cum_ga": 561, "r_cum_ga": 594, "m_t": 0, "r_t": 4, "m_cum_t": 20, "r_cum_t": 16, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 4, "r_cum_bdo": 3, "note": "Shared season 2013-14: compare single-season output and cumulative career race."}, {"label": "2014-15", "short": "14-15", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 65, "r_g": 67, "m_a": 35, "r_a": 23, "m_ga": 100, "r_ga": 90, "m_cum_g": 453, "r_cum_g": 485, "m_cum_a": 208, "r_cum_a": 199, "m_cum_ga": 661, "r_cum_ga": 684, "m_t": 5, "r_t": 0, "m_cum_t": 25, "r_cum_t": 16, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 5, "r_cum_bdo": 3, "note": "MSN treble at Barcelona while Ronaldo hits his Real Madrid scoring peak."}, {"label": "2015-16", "short": "15-16", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 47, "r_g": 57, "m_a": 28, "r_a": 17, "m_ga": 75, "r_ga": 74, "m_cum_g": 500, "r_cum_g": 542, "m_cum_a": 236, "r_cum_a": 216, "m_cum_ga": 736, "r_cum_ga": 758, "m_t": 3, "r_t": 4, "m_cum_t": 28, "r_cum_t": 20, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 5, "r_cum_bdo": 4, "note": "Shared season 2015-16: compare single-season output and cumulative career race."}, {"label": "2016-17", "short": "16-17", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 57, "r_g": 55, "m_a": 22, "r_a": 14, "m_ga": 79, "r_ga": 69, "m_cum_g": 557, "r_cum_g": 597, "m_cum_a": 258, "r_cum_a": 230, "m_cum_ga": 815, "r_cum_ga": 827, "m_t": 1, "r_t": 5, "m_cum_t": 29, "r_cum_t": 25, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 5, "r_cum_bdo": 5, "note": "Shared season 2016-17: compare single-season output and cumulative career race."}, {"label": "2017-18", "short": "17-18", "m_club": "FC Barcelona", "r_club": "Real Madrid", "m_role": "False 9 / SS", "r_role": "Centre-Forward", "m_g": 54, "r_g": 58, "m_a": 23, "r_a": 11, "m_ga": 77, "r_ga": 69, "m_cum_g": 611, "r_cum_g": 655, "m_cum_a": 281, "r_cum_a": 241, "m_cum_ga": 892, "r_cum_ga": 896, "m_t": 3, "r_t": 2, "m_cum_t": 32, "r_cum_t": 27, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 5, "r_cum_bdo": 5, "note": "Ronaldo completes Real Madrid's UCL 3-peat before departing for Juventus."}, {"label": "2018-19", "short": "18-19", "m_club": "FC Barcelona", "r_club": "Juventus FC", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 54, "r_g": 31, "m_a": 23, "r_a": 14, "m_ga": 77, "r_ga": 45, "m_cum_g": 665, "r_cum_g": 686, "m_cum_a": 304, "r_cum_a": 255, "m_cum_ga": 969, "r_cum_ga": 941, "m_t": 1, "r_t": 2, "m_cum_t": 33, "r_cum_t": 29, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 6, "r_cum_bdo": 5, "note": "Shared season 2018-19: compare single-season output and cumulative career race."}, {"label": "2019-20", "short": "19-20", "m_club": "FC Barcelona", "r_club": "Juventus FC", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 34, "r_g": 46, "m_a": 27, "r_a": 9, "m_ga": 61, "r_ga": 55, "m_cum_g": 699, "r_cum_g": 732, "m_cum_a": 331, "r_cum_a": 264, "m_cum_ga": 1030, "r_cum_ga": 996, "m_t": 0, "r_t": 2, "m_cum_t": 33, "r_cum_t": 31, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 6, "r_cum_bdo": 5, "note": "Shared season 2019-20: compare single-season output and cumulative career race."}, {"label": "2020-21", "short": "20-21", "m_club": "FC Barcelona", "r_club": "Juventus FC", "m_role": "Centre-Forward", "r_role": "Centre-Forward", "m_g": 45, "r_g": 48, "m_a": 20, "r_a": 7, "m_ga": 65, "r_ga": 55, "m_cum_g": 744, "r_cum_g": 780, "m_cum_a": 351, "r_cum_a": 271, "m_cum_ga": 1095, "r_cum_ga": 1051, "m_t": 2, "r_t": 1, "m_cum_t": 35, "r_cum_t": 32, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 7, "r_cum_bdo": 5, "note": "Messi wins Copa América 2021 with Argentina; Ronaldo tops Serie A scoring."}, {"label": "2021-22", "short": "21-22", "m_club": "Paris Saint-Germain", "r_club": "Manchester United", "m_role": "Centre-Forward", "r_role": "Centre-Forward", "m_g": 22, "r_g": 32, "m_a": 17, "r_a": 5, "m_ga": 39, "r_ga": 37, "m_cum_g": 766, "r_cum_g": 812, "m_cum_a": 368, "r_cum_a": 276, "m_cum_ga": 1134, "r_cum_ga": 1088, "m_t": 4, "r_t": 0, "m_cum_t": 39, "r_cum_t": 32, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 7, "r_cum_bdo": 5, "note": "Shared season 2021-22: compare single-season output and cumulative career race."}, {"label": "2022-23", "short": "22-23", "m_club": "Paris Saint-Germain", "r_club": "Al-Nassr FC", "m_role": "False 9 / SS", "r_role": "Centre-Forward", "m_g": 34, "r_g": 23, "m_a": 26, "r_a": 5, "m_ga": 60, "r_ga": 28, "m_cum_g": 800, "r_cum_g": 835, "m_cum_a": 394, "r_cum_a": 281, "m_cum_ga": 1194, "r_cum_ga": 1116, "m_t": 2, "r_t": 1, "m_cum_t": 41, "r_cum_t": 33, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Messi lifts the 2022 FIFA World Cup in Qatar; Ronaldo moves to Al-Nassr."}, {"label": "2023-24", "short": "23-24", "m_club": "Inter Miami CF", "r_club": "Al-Nassr FC", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 22, "r_g": 54, "m_a": 17, "r_a": 16, "m_ga": 39, "r_ga": 70, "m_cum_g": 822, "r_cum_g": 889, "m_cum_a": 411, "r_cum_a": 297, "m_cum_ga": 1233, "r_cum_ga": 1186, "m_t": 2, "r_t": 0, "m_cum_t": 43, "r_cum_t": 33, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Shared season 2023-24: compare single-season output and cumulative career race."}, {"label": "2024-25", "short": "24-25", "m_club": "Inter Miami CF", "r_club": "Al-Nassr FC", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 29, "r_g": 43, "m_a": 15, "r_a": 5, "m_ga": 44, "r_ga": 48, "m_cum_g": 851, "r_cum_g": 932, "m_cum_a": 426, "r_cum_a": 302, "m_cum_ga": 1277, "r_cum_ga": 1234, "m_t": 0, "r_t": 0, "m_cum_t": 43, "r_cum_t": 33, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Late-career chapter: Messi at Inter Miami, Ronaldo chasing 1,000 career goals."}, {"label": "2025-26", "short": "25-26", "m_club": "Inter Miami CF", "r_club": "Al-Nassr FC", "m_role": "False 9 / SS", "r_role": "Centre-Forward", "m_g": 53, "r_g": 38, "m_a": 30, "r_a": 5, "m_ga": 83, "r_ga": 43, "m_cum_g": 904, "r_cum_g": 970, "m_cum_a": 456, "r_cum_a": 307, "m_cum_ga": 1360, "r_cum_ga": 1277, "m_t": 0, "r_t": 0, "m_cum_t": 43, "r_cum_t": 33, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Shared season 2025-26: compare single-season output and cumulative career race."}], "by_age": [{"label": "Age 18", "short": "18", "m_club": "FC Barcelona (2004-05)", "r_club": "Sporting CP (2002-03)", "m_role": "Attacking Mid", "r_role": "Left Wing", "m_g": 9, "r_g": 1, "m_a": 10, "r_a": 6, "m_ga": 19, "r_ga": 7, "m_cum_g": 10, "r_cum_g": 6, "m_cum_a": 10, "r_cum_a": 11, "m_cum_ga": 20, "r_cum_ga": 17, "m_t": 1, "r_t": 0, "m_cum_t": 1, "r_cum_t": 0, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Age 18: Both breaking into senior football — Messi (2005–06 Barça) vs Ronaldo (2003–04 Man Utd)."}, {"label": "Age 19", "short": "19", "m_club": "FC Barcelona (2005-06)", "r_club": "Manchester United (2003-04)", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 19, "r_g": 17, "m_a": 4, "r_a": 17, "m_ga": 23, "r_ga": 34, "m_cum_g": 29, "r_cum_g": 23, "m_cum_a": 14, "r_cum_a": 28, "m_cum_ga": 43, "r_cum_ga": 51, "m_t": 3, "r_t": 1, "m_cum_t": 4, "r_cum_t": 1, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Matched at Age 19: Messi (2005-06) vs Ronaldo (2003-04) at the exact same physical stage."}, {"label": "Age 20", "short": "20", "m_club": "FC Barcelona (2006-07)", "r_club": "Manchester United (2004-05)", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 20, "r_g": 11, "m_a": 21, "r_a": 13, "m_ga": 41, "r_ga": 24, "m_cum_g": 49, "r_cum_g": 34, "m_cum_a": 35, "r_cum_a": 41, "m_cum_ga": 84, "r_cum_ga": 75, "m_t": 0, "r_t": 0, "m_cum_t": 4, "r_cum_t": 1, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Matched at Age 20: Messi (2006-07) vs Ronaldo (2004-05) at the exact same physical stage."}, {"label": "Age 21", "short": "21", "m_club": "FC Barcelona (2007-08)", "r_club": "Manchester United (2005-06)", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 41, "r_g": 26, "m_a": 21, "r_a": 16, "m_ga": 62, "r_ga": 42, "m_cum_g": 90, "r_cum_g": 60, "m_cum_a": 56, "r_cum_a": 57, "m_cum_ga": 146, "r_cum_ga": 117, "m_t": 0, "r_t": 1, "m_cum_t": 4, "r_cum_t": 2, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 0, "r_cum_bdo": 0, "note": "Matched at Age 21: Messi (2007-08) vs Ronaldo (2005-06) at the exact same physical stage."}, {"label": "Age 22", "short": "22", "m_club": "FC Barcelona (2008-09)", "r_club": "Manchester United (2006-07)", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 47, "r_g": 40, "m_a": 13, "r_a": 14, "m_ga": 60, "r_ga": 54, "m_cum_g": 137, "r_cum_g": 100, "m_cum_a": 69, "r_cum_a": 71, "m_cum_ga": 206, "r_cum_ga": 171, "m_t": 6, "r_t": 2, "m_cum_t": 10, "r_cum_t": 4, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 1, "r_cum_bdo": 0, "note": "Age 22: Messi's first Ballon d'Or season vs Ronaldo's breakout Premier League title."}, {"label": "Age 23", "short": "23", "m_club": "FC Barcelona (2009-10)", "r_club": "Manchester United (2007-08)", "m_role": "Right Wing", "r_role": "Right Wing", "m_g": 54, "r_g": 30, "m_a": 34, "r_a": 16, "m_ga": 88, "r_ga": 46, "m_cum_g": 191, "r_cum_g": 130, "m_cum_a": 103, "r_cum_a": 87, "m_cum_ga": 294, "r_cum_ga": 217, "m_t": 2, "r_t": 3, "m_cum_t": 12, "r_cum_t": 7, "m_bdo": 1, "r_bdo": 1, "m_cum_bdo": 2, "r_cum_bdo": 1, "note": "Matched at Age 23: Messi (2009-10) vs Ronaldo (2007-08) at the exact same physical stage."}, {"label": "Age 24", "short": "24", "m_club": "FC Barcelona (2010-11)", "r_club": "Manchester United (2008-09)", "m_role": "Centre-Forward", "r_role": "Right Wing", "m_g": 84, "r_g": 27, "m_a": 37, "r_a": 7, "m_ga": 121, "r_ga": 34, "m_cum_g": 275, "r_cum_g": 157, "m_cum_a": 140, "r_cum_a": 94, "m_cum_ga": 415, "r_cum_ga": 251, "m_t": 5, "r_t": 2, "m_cum_t": 17, "r_cum_t": 9, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 3, "r_cum_bdo": 1, "note": "Matched at Age 24: Messi (2010-11) vs Ronaldo (2008-09) at the exact same physical stage."}, {"label": "Age 25", "short": "25", "m_club": "FC Barcelona (2011-12)", "r_club": "Real Madrid (2009-10)", "m_role": "Centre-Forward", "r_role": "Centre-Forward", "m_g": 65, "r_g": 53, "m_a": 24, "r_a": 23, "m_ga": 89, "r_ga": 76, "m_cum_g": 340, "r_cum_g": 210, "m_cum_a": 164, "r_cum_a": 117, "m_cum_ga": 504, "r_cum_ga": 327, "m_t": 1, "r_t": 0, "m_cum_t": 18, "r_cum_t": 9, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 4, "r_cum_bdo": 1, "note": "Age 25: Messi's all-time peak calendar explosion vs Ronaldo's first full Real Madrid campaign."}, {"label": "Age 26", "short": "26", "m_club": "FC Barcelona (2012-13)", "r_club": "Real Madrid (2010-11)", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 46, "r_g": 57, "m_a": 16, "r_a": 20, "m_ga": 62, "r_ga": 77, "m_cum_g": 386, "r_cum_g": 267, "m_cum_a": 180, "r_cum_a": 137, "m_cum_ga": 566, "r_cum_ga": 404, "m_t": 2, "r_t": 1, "m_cum_t": 20, "r_cum_t": 10, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 4, "r_cum_bdo": 1, "note": "Matched at Age 26: Messi (2012-13) vs Ronaldo (2010-11) at the exact same physical stage."}, {"label": "Age 27", "short": "27", "m_club": "FC Barcelona (2013-14)", "r_club": "Real Madrid (2011-12)", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 67, "r_g": 67, "m_a": 30, "r_a": 16, "m_ga": 97, "r_ga": 83, "m_cum_g": 453, "r_cum_g": 334, "m_cum_a": 210, "r_cum_a": 153, "m_cum_ga": 663, "r_cum_ga": 487, "m_t": 0, "r_t": 2, "m_cum_t": 20, "r_cum_t": 12, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 4, "r_cum_bdo": 1, "note": "Matched at Age 27: Messi (2013-14) vs Ronaldo (2011-12) at the exact same physical stage."}, {"label": "Age 28", "short": "28", "m_club": "FC Barcelona (2014-15)", "r_club": "Real Madrid (2012-13)", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 47, "r_g": 62, "m_a": 34, "r_a": 21, "m_ga": 81, "r_ga": 83, "m_cum_g": 500, "r_cum_g": 396, "m_cum_a": 244, "r_cum_a": 174, "m_cum_ga": 744, "r_cum_ga": 570, "m_t": 5, "r_t": 0, "m_cum_t": 25, "r_cum_t": 12, "m_bdo": 1, "r_bdo": 1, "m_cum_bdo": 5, "r_cum_bdo": 2, "note": "Matched at Age 28: Messi (2014-15) vs Ronaldo (2012-13) at the exact same physical stage."}, {"label": "Age 29", "short": "29", "m_club": "FC Barcelona (2015-16)", "r_club": "Real Madrid (2013-14)", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 57, "r_g": 61, "m_a": 22, "r_a": 21, "m_ga": 79, "r_ga": 82, "m_cum_g": 557, "r_cum_g": 457, "m_cum_a": 266, "r_cum_a": 195, "m_cum_ga": 823, "r_cum_ga": 652, "m_t": 3, "r_t": 4, "m_cum_t": 28, "r_cum_t": 16, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 5, "r_cum_bdo": 3, "note": "Age 29: Both in full physical & tactical mastery — False 9 playmaker vs Real Madrid scoring machine."}, {"label": "Age 30", "short": "30", "m_club": "FC Barcelona (2016-17)", "r_club": "Real Madrid (2014-15)", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 53, "r_g": 59, "m_a": 19, "r_a": 19, "m_ga": 72, "r_ga": 78, "m_cum_g": 610, "r_cum_g": 516, "m_cum_a": 285, "r_cum_a": 214, "m_cum_ga": 895, "r_cum_ga": 730, "m_t": 1, "r_t": 0, "m_cum_t": 29, "r_cum_t": 16, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 5, "r_cum_bdo": 3, "note": "Matched at Age 30: Messi (2016-17) vs Ronaldo (2014-15) at the exact same physical stage."}, {"label": "Age 31", "short": "31", "m_club": "FC Barcelona (2017-18)", "r_club": "Real Madrid (2015-16)", "m_role": "False 9 / SS", "r_role": "Left Wing", "m_g": 55, "r_g": 53, "m_a": 24, "r_a": 15, "m_ga": 79, "r_ga": 68, "m_cum_g": 665, "r_cum_g": 569, "m_cum_a": 309, "r_cum_a": 229, "m_cum_ga": 974, "r_cum_ga": 798, "m_t": 3, "r_t": 4, "m_cum_t": 32, "r_cum_t": 20, "m_bdo": 0, "r_bdo": 1, "m_cum_bdo": 5, "r_cum_bdo": 4, "note": "Matched at Age 31: Messi (2017-18) vs Ronaldo (2015-16) at the exact same physical stage."}, {"label": "Age 32", "short": "32", "m_club": "FC Barcelona (2018-19)", "r_club": "Real Madrid (2016-17)", "m_role": "Right Wing", "r_role": "Left Wing", "m_g": 30, "r_g": 54, "m_a": 19, "r_a": 12, "m_ga": 49, "r_ga": 66, "m_cum_g": 695, "r_cum_g": 623, "m_cum_a": 328, "r_cum_a": 241, "m_cum_ga": 1023, "r_cum_ga": 864, "m_t": 1, "r_t": 5, "m_cum_t": 33, "r_cum_t": 25, "m_bdo": 1, "r_bdo": 1, "m_cum_bdo": 6, "r_cum_bdo": 5, "note": "Matched at Age 32: Messi (2018-19) vs Ronaldo (2016-17) at the exact same physical stage."}, {"label": "Age 33", "short": "33", "m_club": "FC Barcelona (2019-20)", "r_club": "Real Madrid (2017-18)", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 46, "r_g": 51, "m_a": 23, "r_a": 13, "m_ga": 69, "r_ga": 64, "m_cum_g": 741, "r_cum_g": 674, "m_cum_a": 351, "r_cum_a": 254, "m_cum_ga": 1092, "r_cum_ga": 928, "m_t": 0, "r_t": 2, "m_cum_t": 33, "r_cum_t": 27, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 6, "r_cum_bdo": 5, "note": "Age 33: Ronaldo caps his Real Madrid UCL 3-peat; Messi leads Barça's attack as deep playmaker."}, {"label": "Age 34", "short": "34", "m_club": "FC Barcelona (2020-21)", "r_club": "Juventus FC (2018-19)", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 24, "r_g": 45, "m_a": 21, "r_a": 8, "m_ga": 45, "r_ga": 53, "m_cum_g": 765, "r_cum_g": 719, "m_cum_a": 372, "r_cum_a": 262, "m_cum_ga": 1137, "r_cum_ga": 981, "m_t": 2, "r_t": 2, "m_cum_t": 35, "r_cum_t": 29, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 7, "r_cum_bdo": 5, "note": "Matched at Age 34: Messi (2020-21) vs Ronaldo (2018-19) at the exact same physical stage."}, {"label": "Age 35", "short": "35", "m_club": "Paris Saint-Germain (2021-22)", "r_club": "Juventus FC (2019-20)", "m_role": "Centre-Forward", "r_role": "Left Wing", "m_g": 35, "r_g": 40, "m_a": 28, "r_a": 9, "m_ga": 63, "r_ga": 49, "m_cum_g": 800, "r_cum_g": 759, "m_cum_a": 400, "r_cum_a": 271, "m_cum_ga": 1200, "r_cum_ga": 1030, "m_t": 4, "r_t": 2, "m_cum_t": 39, "r_cum_t": 31, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 7, "r_cum_bdo": 5, "note": "Age 35: Messi reaches 800 career goals & wins the World Cup; Ronaldo scores 37 at Juventus."}, {"label": "Age 36", "short": "36", "m_club": "Paris Saint-Germain (2022-23)", "r_club": "Juventus FC (2020-21)", "m_role": "False 9 / SS", "r_role": "Centre-Forward", "m_g": 33, "r_g": 41, "m_a": 15, "r_a": 6, "m_ga": 48, "r_ga": 47, "m_cum_g": 833, "r_cum_g": 800, "m_cum_a": 415, "r_cum_a": 277, "m_cum_ga": 1248, "r_cum_ga": 1077, "m_t": 2, "r_t": 1, "m_cum_t": 41, "r_cum_t": 32, "m_bdo": 1, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Matched at Age 36: Messi (2022-23) vs Ronaldo (2020-21) at the exact same physical stage."}, {"label": "Age 37", "short": "37", "m_club": "Inter Miami CF (2023-24)", "r_club": "Manchester United (2021-22)", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 28, "r_g": 17, "m_a": 12, "r_a": 5, "m_ga": 40, "r_ga": 22, "m_cum_g": 861, "r_cum_g": 817, "m_cum_a": 427, "r_cum_a": 282, "m_cum_ga": 1288, "r_cum_ga": 1099, "m_t": 2, "r_t": 0, "m_cum_t": 43, "r_cum_t": 32, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Matched at Age 37: Messi (2023-24) vs Ronaldo (2021-22) at the exact same physical stage."}, {"label": "Age 38", "short": "38", "m_club": "Inter Miami CF (2024-25)", "r_club": "Al-Nassr FC (2022-23)", "m_role": "Right Wing", "r_role": "Centre-Forward", "m_g": 50, "r_g": 47, "m_a": 30, "r_a": 15, "m_ga": 80, "r_ga": 62, "m_cum_g": 911, "r_cum_g": 864, "m_cum_a": 457, "r_cum_a": 297, "m_cum_ga": 1368, "r_cum_ga": 1161, "m_t": 0, "r_t": 1, "m_cum_t": 43, "r_cum_t": 33, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Age 38: Late-career durability — MLS / Inter Miami vs Saudi Pro League / Al-Nassr."}, {"label": "Age 39", "short": "39", "m_club": "Inter Miami CF (2025-26)", "r_club": "Al-Nassr FC (2023-24)", "m_role": "False 9 / SS", "r_role": "Centre-Forward", "m_g": 25, "r_g": 53, "m_a": 11, "r_a": 5, "m_ga": 36, "r_ga": 58, "m_cum_g": 936, "r_cum_g": 917, "m_cum_a": 468, "r_cum_a": 302, "m_cum_ga": 1404, "r_cum_ga": 1219, "m_t": 0, "r_t": 0, "m_cum_t": 43, "r_cum_t": 33, "m_bdo": 0, "r_bdo": 0, "m_cum_bdo": 8, "r_cum_bdo": 5, "note": "Matched at Age 39: Messi (2025-26) vs Ronaldo (2023-24) at the exact same physical stage."}]};
     const PUB_MYTH_CARDS = [{"id": "system-player", "tag": "System Player", "claim": "Messi was a Barcelona system player; Ronaldo proved it in more leagues", "verdict": "PARTLY TRUE", "expected": "nuanced", "summary": "Ronaldo won league titles and Golden Boots across 4 distinct leagues (England, Spain, Italy, Saudi Arabia). However, Messi also led Ligue 1 assists, won trophies at PSG and Inter Miami, and leads career trophies 43 to 34.", "target_qid": "q5_1_2", "ref_label": "4.1.2"}, {"id": "messi-walks", "tag": "Defensive Work Rate", "claim": "Messi walks around and contributes nothing without the ball", "verdict": "BUSTED", "expected": "myth", "summary": "In tracked European league seasons, Messi leads Ronaldo per 90 in pressures (+2.10), tackles (+0.27), interceptions (+0.05), and pass blocks (+0.08), while Ronaldo leads aerial duels (+1.18/90) and clearances.", "target_qid": "q3_1", "ref_label": "2.1.1"}, {"id": "knockout-clutch", "tag": "Knockout Clutch", "claim": "Ronaldo is clutch in knockouts while Messi disappears", "verdict": "BUSTED", "expected": "myth", "summary": "Across all-competition knockouts, Messi leads 152 to 133 total knockout goals (+19), and knockout Game-Winning Goals stand at an exact 44–44 dead heat.", "target_qid": "q4_1", "ref_label": "1.1.4"}, {"id": "minnows", "tag": "Minnow Stat-Padding", "claim": "Ronaldo only pads his international record against weak teams", "verdict": "PARTLY TRUE", "expected": "nuanced", "summary": "Against FIFA Top-20 nations, Messi leads 34 to 29 goals at nearly equal per-90 rates (0.43 vs 0.45). Across Top-50 sides they are nearly level (69 vs 71), while Ronaldo leads against Rank 101+ sides (32 vs 17).", "target_qid": "q4_1", "ref_label": "1.1.4"}];
     const FRAMEWORK_META = {"pillars": {"1.0": {"num": "1.0", "title": "Context Setting", "summary": "Maps where both players operated on the pitch, their roles, and team playing styles before comparing stats.", "key_question": "How did their roles, team styles, and supporting casts differ?", "who_is": "Operated in which pitch zones, tactical roles, team systems, and squad valuations?", "define_by": "On-ball pitch zones, starting tactical positions across 25 seasons, team possession vs counter-attacking directness, and contemporary teammate/opponent market values.", "metrics": "Seasonal on-ball centroid (x, y), appearances by starting role, team possession & pass-range share (%), team GF/GA per match, and squad/Best XI market value (€M, excl. self).", "reliability": {"level": "High", "score": 2.35, "coverage": "Full 25-season roles & team goals; partial European windows for spatial heatmaps (2014–2024), possession (2008–2023), and valuations (2012–2023).", "why": "Starting roles and team scoring span all 25 seasons, while pitch coordinates, pass-distance ranges, and market values cover shared European prime years."}, "categories": [{"num": "1.0", "title": "Context Setting: Operating Zones, Tactical Roles & Team Style", "key_question": "How different were their starting roles, team styles, and teammates?", "who_is": "Operated in different tactical zones, positional roles, and team playing styles?", "define_by": "Baseline pitch operating zones (on-ball centroid trajectory), starting positional roles (Right Wing, Centre-Forward, Left Wing, False 9/Second Striker, Attacking Midfield), and team tactical style (team vs opponent passes, goals scored vs conceded, and possession vs counter-attacking directness).", "metrics": "Seasonal on-ball (centroid_x, centroid_y), matches by position (RW, CF, LW, SS, AM/CM), team vs opponent passes/match, team pass share (%), team goals for vs against/match, vertical carry directness (%), progressive pass ratio (%), and fast-break counter-attack shot share (%).", "reliability": {"level": "High", "score": 2.35, "coverage": "Full 25-season Transfermarkt roles & team goals; partial European windows for possession (2008–2023), pitch centroids (2014–2024), and squad values (2012–2023).", "why": "Core tactical roles and team goal logs span all 25 seasons, while spatial centroids, FBref pass ranges, and squad valuations cover shared European prime years."}}]}, "2.0": {"num": "2.0", "title": "Attack", "summary": "Measures everything they create on the ball: goals, finishing quality, assists, and dribbling.", "key_question": "Who creates and finishes more attacking value on the ball?", "who_is": "Produces greater scoring, playmaking, 1v1 ball progression, and combined G+A?", "define_by": "Career & age-aligned scoring, finishing efficiency above xG, goal variety & clutch winners, assist volume & chance quality (xA, Big Chances), 1v1 take-ons, and combined G+A.", "metrics": "Gross/official/non-penalty goals, shot conversion %, xG surplus, GWGs & knockout goals, assists, xA, Big Chances, progressive passes, successful dribbles/90, and combined G+A.", "reliability": {"level": "High", "score": 2.61, "coverage": "Full 25-season goal, assist & G+A logs + 15–20 season Opta conversion/dribbling/chance creation; partial xG (2014/15+) & FBref progressive passing.", "why": "Core scoring, playmaking, dribbling, and G+A pillars rest on full-career or 15+ season Opta data; only xG and progressive-pass splits use narrower modern windows."}, "categories": [{"num": "2.1", "title": "Goalscoring Mastery (Volume, Efficiency & Variety)", "key_question": "Who is the superior and more efficient goalscorer?", "who_is": "Is the superior and more efficient goalscorer?", "define_by": "Career scoring volume, age-aligned pace, finishing efficiency above Expected Goals (xG), multi-goal match feats, and goal variety across body parts and set pieces.", "metrics": "Gross/official goals, age-curve totals, shot conversion %, G/90, xG outperformance, hat-tricks/manitas, and free-kick & penalty conversion.", "reliability": {"level": "High", "score": 2.63, "coverage": "Full 25-season senior career goal & match logs (1,915 goals) + Opta conversion (20 seasons) & Understat/FBref xG (2014/15+).", "why": "Goal totals, NPG, penalties, headers, GWGs, and knockouts have 100% career coverage; only shot-level xG and attempt-rate windows are partial (post-2014/15)."}}, {"num": "2.2", "title": "Playmaking & Passing (Volume, Efficiency & Variety)", "key_question": "Who is the better creator and passer?", "who_is": "Is the superior playmaker and passer?", "define_by": "Career assist volume and multi-assist feats, chance creation quality (xA, Big Chances, Throughballs, Key Passes), and passing range.", "metrics": "Total & official assists, assists/90, Expected Assists (xA), Big Chances created, throughballs, key passes, and passing volume & accuracy by range.", "reliability": {"level": "Medium", "score": 2.23, "coverage": "Full 25-season assist logs (774 assists) + Opta Big Chances/throughballs (15+ seasons); FBref/StatsBomb progressive passing covers recent/asymmetric windows.", "why": "Career assist volume and Opta chance-creation totals are ≥66% covered, whereas granular progressive passing and build-up share rely on 2017–2025 FBref and asymmetric StatsBomb samples."}}, {"num": "2.3", "title": "Dribbling & 1v1 Ball Progression (Opta European Telemetry)", "key_question": "Who beats more defenders 1v1 and progresses the ball?", "who_is": "Is the superior dribbler and more frequent 1v1 ball carrier?", "define_by": "Total and per-90 successful dribbles across European League and UEFA Champions League competition (2009/10–2023/24, Opta telemetry), benchmarked against Big-5 attackers/midfielders.", "metrics": "Opta career successful dribbles, dribbles/90, and seasonal dribble volume & per-90 trajectories.", "reliability": {"level": "High", "score": 3.0, "coverage": "Opta European league & UCL dribbling telemetry across 15 consecutive seasons (2009/10–2023/24).", "why": "Exceeds the 15-season threshold with uniform Opta take-on definitions for both players."}}, {"num": "2.4", "title": "Combined Attacking Output (G+A Aggregator of 2.1 & 2.2)", "key_question": "Who delivers more combined Goals + Assists overall?", "who_is": "Produces greater total direct goal involvement (Goals + Assists) and team offensive share?", "define_by": "Aggregating scoring (2.1) and playmaking (2.2) into combined Goals + Assists across career totals, competition tiers, seasons, biological ages, and on-pitch team goal share.", "metrics": "Career G+A, G+A per match & per 90, seasonal & age-matched G+A curves, competition splits, on-pitch team goal involvement %, and Top-4 G+A.", "reliability": {"level": "High", "score": 2.58, "coverage": "Full 25-season combined Goals + Assists & team goal share + 2012/13–2024/25 Top-4/Bottom-4 opponent splits.", "why": "Aggregates complete career goal and assist logs across all competitions, seasons, and matched ages."}}]}, "3.0": {"num": "3.0", "title": "Defence", "summary": "Tracks out-of-possession work rate, pressing, tackles, aerial duels, and defensive clearances.", "key_question": "Who contributes more defensive work out of possession?", "who_is": "Contributes more ground pressing disruptions, aerial duels, and defensive clearances?", "define_by": "Out-of-possession ground pressing, tackling, interceptions, and pass blocks paired with aerial duel dominance and defensive penalty-box clearances.", "metrics": "Pressures/90, tackles/90, interceptions/90, blocked passes/90, aerial duels won (total & /90), defensive clearances/90, and fouls drawn/90.", "reliability": {"level": "High", "score": 2.42, "coverage": "Opta European aerials & clearances (16 seasons) + tackles/interceptions (14 seasons) + FBref pressures (5 seasons, 2017/18–2021/22).", "why": "Aerial duels and clearances meet the 15+ season High bar, while ground pressing is constrained to recent FBref tracking."}, "categories": [{"num": "3.1", "title": "Active Ground Defending & Pressing Disruptions", "key_question": "Who presses and disrupts opponents more on the ground?", "who_is": "Provides greater ground disruption and out-of-possession defensive work rate?", "define_by": "Disrupting opponent possession build-up through active ground pressing, tackling, interceptions, and pass blocks across career totals and seasons.", "metrics": "Tackles/90m, interceptions/90m, pressures/90m, passes blocked/90m (Opta 2009–2023), and tackles won/90m (Transfermarkt 2018–2026).", "reliability": {"level": "Medium", "score": 1.83, "coverage": "Opta European tackles/interceptions/blocks (14 seasons, 2009/10–2022/23) + FBref pressures (2017/18–2021/22).", "why": "Tackles and interceptions span 14 European seasons, while pressing actions only exist in a 5-season FBref window (early careers uninstrumented)."}}, {"num": "3.2", "title": "Physical Contests & Aerial Box Defending", "key_question": "Who wins more aerial battles and physical contests?", "who_is": "Contributes more aerial dominance, box clearances, and physical duel resistance?", "define_by": "Winning aerial duels across seasons, clearing dangerous balls inside the defensive penalty area, and drawing fouls in physical ground contests.", "metrics": "Aerial duels won (total & per 90m by season), defensive clearances/90m by season, and fouls drawn/90m by season.", "reliability": {"level": "High", "score": 3.0, "coverage": "Opta European aerial duels won & box clearances (16 seasons, 2009/10–2024/25) + Transfermarkt fouls drawn.", "why": "Covers 16 European seasons (≥66% threshold) with consistent Opta aerial and box-clearance tracking."}}]}, "4.0": {"num": "4.0", "title": "Overall Impact", "summary": "Measures decisive goals and assists, net team win lift when playing versus absent, and overall match ratings.", "key_question": "Who delivers more in big games, lifts team results more, and earns higher match ratings?", "who_is": "Delivers more decisive goals and assists, net team win/PPG lift when playing, and higher composite match ratings?", "define_by": "Game-winning goals, knockout scoring and assists, team points-per-game and win-rate differential with the player on vs off the pitch across 25 seasons, plus multi-event match ratings and Man-of-the-Match awards.", "metrics": "GWGs, knockout goals & assists, Top-4 league contributions, on vs off-pitch PPG & win-rate lift, 18-season average match ratings, and MOTM award totals & %.", "reliability": {"level": "High", "score": 2.65, "coverage": "Full 25-season on/off team PPG & win-rate logs + 18 seasons of match ratings & MOTM awards.", "why": "Both team win-lift and holistic match-rating criteria exceed 15+ seasons / ≥66% coverage."}, "categories": [{"num": "4.0", "title": "Big-Game Impact, Win Lift & Holistic Match Dominance", "key_question": "Who delivers more in big games, lifts team results, and earns higher match ratings?", "who_is": "Delivers more decisive knockout impact, team win-rate lift, and holistic match dominance?", "define_by": "Decisive goals and assists in knockout ties and vs Top-4 opponents, the team's PPG and win-rate record with the player on vs off the pitch, and algorithmic composite match ratings.", "metrics": "GWGs, knockout goals & assists, team on/off PPG & win-rate differential, Opta average match rating across 18 seasons, and Man-of-the-Match award %.", "reliability": {"level": "High", "score": 2.65, "coverage": "Full 25-season team on/off PPG & win-rate logs + 18 consecutive seasons of SofaScore/WhoScored/FotMob match ratings & MOTMs.", "why": "Combines 100% career team fixture logs with 18 seasons of independent multi-source match ratings."}}]}, "5.0": {"num": "5.0", "title": "Accolades & Reach", "summary": "Compares major individual awards, collective silverware, global following, and live stadium draw.", "key_question": "Who built the bigger legacy in trophies, awards, and global reach?", "who_is": "Earned more individual awards, senior team silverware, career records, and global audience draw?", "define_by": "Global voting awards & Golden Boots across leagues, complete senior club & international trophy cabinets, documented career records, social reach, and stadium attendance lift.", "metrics": "Ballons d'Or, FIFA Best, Golden Shoes & league scoring crowns, senior trophies & UCL/World Cup titles, career records across 8 arenas, social followers, and matchday attendance.", "reliability": {"level": "High", "score": 2.39, "coverage": "100% official Ballon d'Or, Golden Shoe & trophy archives + Wikipedia records, 11-season attendance logs & social media snapshots.", "why": "Awards and silverware are 100% official (High); attendance and Wikipedia records are Medium; social snapshots are Low."}, "categories": [{"num": "5.1", "title": "Institutional Accolades & Scoring Crowns", "key_question": "Who won more individual awards and scoring titles across leagues?", "who_is": "Commands higher recognition in individual voting awards, scoring crowns, and universal honours?", "define_by": "Official global individual voting awards (Ballon d'Or, FIFA World Player), European Golden Shoes, league top-scorer crowns across distinct countries, FIFA World Cup Golden Balls, and Laureus multi-sport awards.", "metrics": "Ballon d'Or wins & podiums, FIFA World Player wins, Laureus & tournament MVPs, European Golden Shoes, and club-coded league top-scorer timeline.", "reliability": {"level": "High", "score": 2.67, "coverage": "Complete official Ballon d'Or, FIFA Best & Golden Shoe archives + Wikipedia Career Achievements records ledger (401 records).", "why": "Individual awards and league Golden Boots are 100% official; Wikipedia career records are source-linked but vary in editorial granularity."}}, {"num": "5.2", "title": "Championship Pedigree & Collective Trophy Haul", "key_question": "Who built the deeper trophy cabinet for club and country?", "who_is": "Has accumulated the more decorated senior silverware collection across club and country?", "define_by": "Official team championships broken down by trophy category (domestic leagues, cups, supercups, UCL, CWC/Super Cups, and senior international trophies), European trebles, and cumulative trajectory.", "metrics": "Side-by-side trophy type distribution pies, senior international titles, UEFA Champions League titles, European trebles, and cumulative trophies (2003–2024).", "reliability": {"level": "High", "score": 3.0, "coverage": "Complete official senior club & international trophy cabinet (100% career coverage).", "why": "100% verified official competition honours across all clubs and national teams."}}, {"num": "5.3", "title": "Cultural Reach, Live Attendance & Global Inspiration", "key_question": "Who commands a bigger global audience online and in stadiums?", "who_is": "Commands greater global cultural reach, live stadium draw, and matchday economic impact?", "define_by": "Verified cross-platform digital reach and peak social cultural moments, paired with matchday stadium turnstile attendance across European & late-career leagues (before vs after league baseline arrival crowds).", "metrics": "Cross-platform social followers, most-liked post record, career & seasonal match attendance (Home/Away), MLS vs SPL before-and-after road attendance, and peak stadium crowd.", "reliability": {"level": "Low", "score": 1.5, "coverage": "Point-in-time social media snapshots + Transfermarkt matchday attendance logs (2012/13–2022/23, 892 fixtures + MLS/SPL).", "why": "Social follower counts are volatile off-pitch snapshots, and stadium attendance covers 11 European seasons plus MLS/SPL arrival windows with capacity caps."}}]}}, "criteria": {"1.0": {"num": "1.0", "title": "Context Setting: Operating Zones, Tactical Roles & Team Style", "key_question": "How different were their starting roles, team styles, and teammates?", "who_is": "Operated in different tactical zones, positional roles, and team playing styles?", "define_by": "Baseline pitch operating zones (on-ball centroid trajectory), starting positional roles (Right Wing, Centre-Forward, Left Wing, False 9/Second Striker, Attacking Midfield), and team tactical style (team vs opponent passes, goals scored vs conceded, and possession vs counter-attacking directness).", "metrics": "Seasonal on-ball (centroid_x, centroid_y), matches by position (RW, CF, LW, SS, AM/CM), team vs opponent passes/match, team pass share (%), team goals for vs against/match, vertical carry directness (%), progressive pass ratio (%), and fast-break counter-attack shot share (%).", "reliability": {"level": "High", "score": 2.35, "coverage": "Full 25-season Transfermarkt roles & team goals; partial European windows for possession (2008–2023), pitch centroids (2014–2024), and squad values (2012–2023).", "why": "Core tactical roles and team goal logs span all 25 seasons, while spatial centroids, FBref pass ranges, and squad valuations cover shared European prime years."}}, "2.1": {"num": "2.1", "title": "Goalscoring Mastery (Volume, Efficiency & Variety)", "key_question": "Who is the superior and more efficient goalscorer?", "who_is": "Is the superior and more efficient goalscorer?", "define_by": "Career scoring volume, age-aligned pace, finishing efficiency above Expected Goals (xG), multi-goal match feats, and goal variety across body parts and set pieces.", "metrics": "Gross/official goals, age-curve totals, shot conversion %, G/90, xG outperformance, hat-tricks/manitas, and free-kick & penalty conversion.", "reliability": {"level": "High", "score": 2.63, "coverage": "Full 25-season senior career goal & match logs (1,915 goals) + Opta conversion (20 seasons) & Understat/FBref xG (2014/15+).", "why": "Goal totals, NPG, penalties, headers, GWGs, and knockouts have 100% career coverage; only shot-level xG and attempt-rate windows are partial (post-2014/15)."}}, "2.2": {"num": "2.2", "title": "Playmaking & Passing (Volume, Efficiency & Variety)", "key_question": "Who is the better creator and passer?", "who_is": "Is the superior playmaker and passer?", "define_by": "Career assist volume and multi-assist feats, chance creation quality (xA, Big Chances, Throughballs, Key Passes), and passing range.", "metrics": "Total & official assists, assists/90, Expected Assists (xA), Big Chances created, throughballs, key passes, and passing volume & accuracy by range.", "reliability": {"level": "Medium", "score": 2.23, "coverage": "Full 25-season assist logs (774 assists) + Opta Big Chances/throughballs (15+ seasons); FBref/StatsBomb progressive passing covers recent/asymmetric windows.", "why": "Career assist volume and Opta chance-creation totals are ≥66% covered, whereas granular progressive passing and build-up share rely on 2017–2025 FBref and asymmetric StatsBomb samples."}}, "2.3": {"num": "2.3", "title": "Dribbling & 1v1 Ball Progression (Opta European Telemetry)", "key_question": "Who beats more defenders 1v1 and progresses the ball?", "who_is": "Is the superior dribbler and more frequent 1v1 ball carrier?", "define_by": "Total and per-90 successful dribbles across European League and UEFA Champions League competition (2009/10–2023/24, Opta telemetry), benchmarked against Big-5 attackers/midfielders.", "metrics": "Opta career successful dribbles, dribbles/90, and seasonal dribble volume & per-90 trajectories.", "reliability": {"level": "High", "score": 3.0, "coverage": "Opta European league & UCL dribbling telemetry across 15 consecutive seasons (2009/10–2023/24).", "why": "Exceeds the 15-season threshold with uniform Opta take-on definitions for both players."}}, "2.4": {"num": "2.4", "title": "Combined Attacking Output (G+A Aggregator of 2.1 & 2.2)", "key_question": "Who delivers more combined Goals + Assists overall?", "who_is": "Produces greater total direct goal involvement (Goals + Assists) and team offensive share?", "define_by": "Aggregating scoring (2.1) and playmaking (2.2) into combined Goals + Assists across career totals, competition tiers, seasons, biological ages, and on-pitch team goal share.", "metrics": "Career G+A, G+A per match & per 90, seasonal & age-matched G+A curves, competition splits, on-pitch team goal involvement %, and Top-4 G+A.", "reliability": {"level": "High", "score": 2.58, "coverage": "Full 25-season combined Goals + Assists & team goal share + 2012/13–2024/25 Top-4/Bottom-4 opponent splits.", "why": "Aggregates complete career goal and assist logs across all competitions, seasons, and matched ages."}}, "3.1": {"num": "3.1", "title": "Active Ground Defending & Pressing Disruptions", "key_question": "Who presses and disrupts opponents more on the ground?", "who_is": "Provides greater ground disruption and out-of-possession defensive work rate?", "define_by": "Disrupting opponent possession build-up through active ground pressing, tackling, interceptions, and pass blocks across career totals and seasons.", "metrics": "Tackles/90m, interceptions/90m, pressures/90m, passes blocked/90m (Opta 2009–2023), and tackles won/90m (Transfermarkt 2018–2026).", "reliability": {"level": "Medium", "score": 1.83, "coverage": "Opta European tackles/interceptions/blocks (14 seasons, 2009/10–2022/23) + FBref pressures (2017/18–2021/22).", "why": "Tackles and interceptions span 14 European seasons, while pressing actions only exist in a 5-season FBref window (early careers uninstrumented)."}}, "3.2": {"num": "3.2", "title": "Physical Contests & Aerial Box Defending", "key_question": "Who wins more aerial battles and physical contests?", "who_is": "Contributes more aerial dominance, box clearances, and physical duel resistance?", "define_by": "Winning aerial duels across seasons, clearing dangerous balls inside the defensive penalty area, and drawing fouls in physical ground contests.", "metrics": "Aerial duels won (total & per 90m by season), defensive clearances/90m by season, and fouls drawn/90m by season.", "reliability": {"level": "High", "score": 3.0, "coverage": "Opta European aerial duels won & box clearances (16 seasons, 2009/10–2024/25) + Transfermarkt fouls drawn.", "why": "Covers 16 European seasons (≥66% threshold) with consistent Opta aerial and box-clearance tracking."}}, "4.0": {"num": "4.0", "title": "Big-Game Impact, Win Lift & Holistic Match Dominance", "key_question": "Who delivers more in big games, lifts team results, and earns higher match ratings?", "who_is": "Delivers more decisive knockout impact, team win-rate lift, and holistic match dominance?", "define_by": "Decisive goals and assists in knockout ties and vs Top-4 opponents, the team's PPG and win-rate record with the player on vs off the pitch, and algorithmic composite match ratings.", "metrics": "GWGs, knockout goals & assists, team on/off PPG & win-rate differential, Opta average match rating across 18 seasons, and Man-of-the-Match award %.", "reliability": {"level": "High", "score": 2.65, "coverage": "Full 25-season team on/off PPG & win-rate logs + 18 consecutive seasons of SofaScore/WhoScored/FotMob match ratings & MOTMs.", "why": "Combines 100% career team fixture logs with 18 seasons of independent multi-source match ratings."}}, "5.1": {"num": "5.1", "title": "Institutional Accolades & Scoring Crowns", "key_question": "Who won more individual awards and scoring titles across leagues?", "who_is": "Commands higher recognition in individual voting awards, scoring crowns, and universal honours?", "define_by": "Official global individual voting awards (Ballon d'Or, FIFA World Player), European Golden Shoes, league top-scorer crowns across distinct countries, FIFA World Cup Golden Balls, and Laureus multi-sport awards.", "metrics": "Ballon d'Or wins & podiums, FIFA World Player wins, Laureus & tournament MVPs, European Golden Shoes, and club-coded league top-scorer timeline.", "reliability": {"level": "High", "score": 2.67, "coverage": "Complete official Ballon d'Or, FIFA Best & Golden Shoe archives + Wikipedia Career Achievements records ledger (401 records).", "why": "Individual awards and league Golden Boots are 100% official; Wikipedia career records are source-linked but vary in editorial granularity."}}, "5.2": {"num": "5.2", "title": "Championship Pedigree & Collective Trophy Haul", "key_question": "Who built the deeper trophy cabinet for club and country?", "who_is": "Has accumulated the more decorated senior silverware collection across club and country?", "define_by": "Official team championships broken down by trophy category (domestic leagues, cups, supercups, UCL, CWC/Super Cups, and senior international trophies), European trebles, and cumulative trajectory.", "metrics": "Side-by-side trophy type distribution pies, senior international titles, UEFA Champions League titles, European trebles, and cumulative trophies (2003–2024).", "reliability": {"level": "High", "score": 3.0, "coverage": "Complete official senior club & international trophy cabinet (100% career coverage).", "why": "100% verified official competition honours across all clubs and national teams."}}, "5.3": {"num": "5.3", "title": "Cultural Reach, Live Attendance & Global Inspiration", "key_question": "Who commands a bigger global audience online and in stadiums?", "who_is": "Commands greater global cultural reach, live stadium draw, and matchday economic impact?", "define_by": "Verified cross-platform digital reach and peak social cultural moments, paired with matchday stadium turnstile attendance across European & late-career leagues (before vs after league baseline arrival crowds).", "metrics": "Cross-platform social followers, most-liked post record, career & seasonal match attendance (Home/Away), MLS vs SPL before-and-after road attendance, and peak stadium crowd.", "reliability": {"level": "Low", "score": 1.5, "coverage": "Point-in-time social media snapshots + Transfermarkt matchday attendance logs (2012/13–2022/23, 892 fixtures + MLS/SPL).", "why": "Social follower counts are volatile off-pitch snapshots, and stadium attendance covers 11 European seasons plus MLS/SPL arrival windows with capacity caps."}}}, "extras": {"extra-2": {"ref": "Extra Analysis 2", "title": "FIFA World Cup Arena: The Definitive Tournament Deconstruction", "who_is": "Delivered more goals, assists, and decisive impact across FIFA World Cup Finals (2006–2026)?", "define_by": "Multi-edition FIFA World Cup Finals breakdown covering total & knockout goals (21 vs 11), assists & playmaking (12 vs 2), on-ball pressing/dribbles, Golden Balls (2 vs 0), and national-team supporting cast.", "metrics": "World Cup Finals goals, knockout goals & mins/goal, assists & xA, edition-by-edition G+A, team goal share %, FIFA World Rankings & squad values (WC.1–WC.6)."}, "extra-3": {"ref": "Extra Analysis 3", "title": "Spatial Evolution: 21-Season Positional Migration Heatmap (2004–2024)", "who_is": "Operated in which pitch zones and how did their territorial heatmaps evolve year by year?", "define_by": "21-season longitudinal spatial tracking across StatsBomb Open Data, Understat, and FotMob coordinate feeds, mapping touchline-to-central migration, Zone 14 share, box touches, and seasonal centroids.", "metrics": "Dual-layer 2D pitch density heatmaps, Zone 14 touch %, penalty-box touch %, and seasonal on-ball centroids (X, Y)."}, "extra-4": {"ref": "Extra Analysis 4", "title": "The Virtual Arena: 20 Years of FIFA, PES & Football Manager Ratings", "who_is": "How did video-game scouts and attribute models rate both players across two decades?", "define_by": "Archival scouting database breakdown across 18 editions of EA Sports FIFA/FC (FIFA 07–EA FC 24), 16 editions of Konami PES/eFootball (PES 5–eFootball 2022), and 4 editions of Football Manager.", "metrics": "6-axis core OVR radars, 29 FIFA sub-attributes, 16 PES sub-ratings, and 36 Football Manager Technical/Mental/Physical attributes."}, "extra-5": {"ref": "Extra Analysis 5", "title": "Dribble Trajectories, Vector Directions & Take-On Efficiency (2004–2024)", "who_is": "Carried the ball further, faster, and past more defenders in 1v1 situations?", "define_by": "21-season longitudinal vector flow analysis combining Opta seasonal take-on rates with StatsBomb Open Data directional carry vectors and 8-axis polar compass bias.", "metrics": "Completed dribbles/90, take-on win %, progressive carry distance/90 (m), average burst length, and 8-axis directional carry compass."}, "extra-6": {"ref": "Extra Analysis 6", "title": "All-Time Trophies, Personal Honours & Career Records Ledger", "who_is": "Every verified team trophy, personal honour, and documented career record side by side.", "define_by": "Complete searchable ledger merging official team trophies (79), major personal honours (98: Ballon d'Or, Golden Shoe, FIFA Best, tournament MVPs), and Wikipedia Career Achievements records (401) across 8 arenas.", "metrics": "578 source-linked entries filterable by player, entry type (Team Trophies / Personal Honours / Career Records), arena, and keyword search."}}};
@@ -8134,6 +8516,7 @@ const POPULAR_NARRATIVES = {
     function initSectionObserver() {
       const targetIds = [
         'foreword',
+        'story-recap',
         'quick-insights',
         'defining-your-answer',
         'career-timemachine',
@@ -8486,6 +8869,7 @@ const POPULAR_NARRATIVES = {
       }
       renderGoatStatements();
       renderTimemachineFrame(7);
+      initStoryRecap();
       updateGoatSliders();
       initChatSpecs();
       initSectionObserver();
@@ -8551,7 +8935,7 @@ const POPULAR_NARRATIVES = {
               initExtraArena(resolvedHash);
               el.scrollIntoView({ behavior: 'smooth' });
             }
-          } else if (['foreword', 'quick-insights', 'defining-your-answer', 'career-timemachine', 'detail-insights', 'extra-analysis', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
+          } else if (['foreword', 'story-recap', 'quick-insights', 'defining-your-answer', 'career-timemachine', 'detail-insights', 'extra-analysis', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
             jumpToToc(resolvedHash);
           } else {
             const cardId = resolvedHash.startsWith('card-') ? resolvedHash.substring(5) : resolvedHash;
@@ -9092,6 +9476,29 @@ const METRIC_GLOSSARY = [
             '<li>Separates myths that are flatly busted (e.g. Messi walking / zero pressing) from genuine empirical splits (e.g. World Cup KO vs UCL Top-6 GWGs).</li>'
           ]
         });
+      } else if (key === 'story-recap') {
+        renderUnifiedHelpDrawer({
+          ref: '52-Second Story Recap',
+          title: 'The Story in Under a Minute (7 Visual Beats)',
+          reliability: {
+            level: 'High',
+            coverage: '100% derived from the same verified career logs, Opta/Understat/StatsBomb telemetry, and official honours archives that power Chapters 1 to 5.',
+            why: 'Every KPI, spatial centroid path, age curve, butterfly bar, and match rating series is computed dynamically from audited Issue 01 datasets.'
+          },
+          definitions: [
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">7 Beats in 52 Seconds:</strong> Covers Context (Ch 1), Goalscoring (Ch 2A), Playmaking &amp; Complete Attack (Ch 2B), Defence (Ch 3), Big Games &amp; Impact (Ch 4), and Honours &amp; Reach (Ch 5).</li>',
+            '<li style="margin-bottom: 6px;"><strong style="color: #38bdf8;">Visuals:</strong> Includes a 2D pitch centroid migration path, cumulative goals by biological age, paired attacking bars, diverging defensive butterfly bars, and 18-season match ratings.</li>',
+            '<li><strong style="color: #38bdf8;">Sources &amp; Treatment:</strong> Built from <a href="https://www.transfermarkt.com/" target="_blank" rel="noopener noreferrer">Transfermarkt</a>, <a href="https://www.messivsronaldo.app/" target="_blank" rel="noopener noreferrer">MessiVsRonaldo.app / Opta</a>, <a href="https://understat.com/" target="_blank" rel="noopener noreferrer">Understat</a>, and <a href="https://github.com/statsbomb/open-data" target="_blank" rel="noopener noreferrer">StatsBomb Open Data</a> (<a href="detail.html#analysis-source-matrix">Full Source Matrix</a>).</li>'
+          ],
+          howToRead: [
+            '<li style="margin-bottom: 6px;"><strong>Autoplay &amp; Scrubbing:</strong> Plays automatically when scrolled into view and pauses when scrolled away. Click any top progress segment, or use Prev / Next / Space / swipe to navigate.</li>',
+            '<li style="margin-bottom: 6px;"><strong>Speed &amp; Deep Links:</strong> Toggle <code>1x / 1.5x</code> playback speed or click the right-hand jump button on any slide to open that chapter in full.</li>'
+          ],
+          implications: [
+            '<li style="margin-bottom: 6px;">Gives time-pressed readers the complete data-driven arc of the rivalry in under 60 seconds without flattening nuance.</li>',
+            '<li>Shows clearly why Ronaldo leads gross goal volume and aerial/box finishing, while Messi leads efficiency, playmaking, ball progression, match ratings, and overall honours.</li>'
+          ]
+        });
       }
     }
 
@@ -9392,6 +9799,457 @@ const METRIC_GLOSSARY = [
           </tr>
         `;
       }).join('');
+    }
+
+    // =========================================================================
+    // 52-SECOND ANIMATED STORY RECAP ENGINE
+    // =========================================================================
+    let storyActiveIdx = 0;
+    let storyIsPlaying = false;
+    let storyUserPaused = false;
+    let storyInView = false;
+    let storySpeed = 1;
+    let storyElapsedMs = 0;
+    let storyLastTs = 0;
+    let storyRafId = null;
+    let storyAgeChart = null;
+    let storyRatingChart = null;
+    const storyPrefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function _fmtStoryNum(v, fmt) {
+      if (typeof v !== 'number') return String(v);
+      if (fmt === 'dec1') return v.toFixed(1);
+      if (fmt === 'dec2') return v.toFixed(2);
+      return Math.round(v).toLocaleString();
+    }
+
+    function animateStoryCounters(container) {
+      if (!container) return;
+      const els = container.querySelectorAll('[data-count-to]');
+      els.forEach(el => {
+        const target = parseFloat(el.getAttribute('data-count-to') || '0');
+        const suffix = el.getAttribute('data-count-suffix') || '';
+        if (storyPrefersReduced) {
+          el.textContent = Math.round(target).toLocaleString() + suffix;
+          return;
+        }
+        const startTs = performance.now();
+        const dur = 750;
+        const step = (now) => {
+          const t = Math.min(1, (now - startTs) / dur);
+          const eased = 1 - Math.pow(1 - t, 3);
+          el.textContent = Math.round(target * eased).toLocaleString() + suffix;
+          if (t < 1) requestAnimationFrame(step);
+        };
+        requestAnimationFrame(step);
+      });
+    }
+
+    function _renderStoryPitchSvg(spatial) {
+      const mapPt = (pt) => {
+        const px = 20 + ((Math.max(45, Math.min(100, pt.x)) - 45) / 55) * 320;
+        const py = 18 + (Math.max(0, Math.min(100, pt.y)) / 100) * 184;
+        return [px.toFixed(1), py.toFixed(1)];
+      };
+      const mPts = (spatial.messi && spatial.messi.points) || [];
+      const rPts = (spatial.ronaldo && spatial.ronaldo.points) || [];
+      const mCoords = mPts.map(mapPt);
+      const rCoords = rPts.map(mapPt);
+      const mPoly = mCoords.map(c => c.join(',')).join(' ');
+      const rPoly = rCoords.map(c => c.join(',')).join(' ');
+      const mLast = mCoords[mCoords.length - 1] || ['230', '110'];
+      const rLast = rCoords[rCoords.length - 1] || ['280', '110'];
+      return `
+        <div class="story-pitch-card">
+          <svg class="story-pitch-svg" viewBox="0 0 360 220" role="img" aria-label="Half-pitch seasonal centroid migration">
+            <rect x="20" y="18" width="320" height="184" fill="#0b1f18" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+            <line x1="20" y1="18" x2="20" y2="202" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+            <circle cx="20" cy="110" r="34" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1.2"/>
+            <rect x="248" y="48" width="92" height="124" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.3"/>
+            <rect x="308" y="80" width="32" height="60" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+            <rect x="148" y="74" width="100" height="72" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.28)" stroke-dasharray="3 3" stroke-width="1"/>
+            <text x="198" y="87" text-anchor="middle" fill="#7dd3fc" font-size="8.5" font-family="JetBrains Mono, monospace">ZONE 14</text>
+            <polyline class="story-svg-path" points="${mPoly}" fill="none" stroke="#38bdf8" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <polyline class="story-svg-path" points="${rPoly}" fill="none" stroke="#f97316" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="${mLast[0]}" cy="${mLast[1]}" r="5.5" fill="#38bdf8" stroke="#ffffff" stroke-width="1.5"/>
+            <circle cx="${rLast[0]}" cy="${rLast[1]}" r="5.5" fill="#f97316" stroke="#ffffff" stroke-width="1.5"/>
+          </svg>
+          <div class="story-pitch-legend">
+            <span><strong style="color:#38bdf8;">Messi</strong> Zone 14: ${spatial.messi ? spatial.messi.zone_14_pct : 0}%</span>
+            <span><strong style="color:#f97316;">Ronaldo</strong> Box Touch: ${spatial.ronaldo ? spatial.ronaldo.box_touch_pct : 0}%</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function _destroyStoryCharts() {
+      if (storyAgeChart) { storyAgeChart.destroy(); storyAgeChart = null; }
+      if (storyRatingChart) { storyRatingChart.destroy(); storyRatingChart = null; }
+    }
+
+    function _updateStoryProgressDom() {
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      const fills = document.querySelectorAll('#story-progress-bar .story-seg-fill');
+      fills.forEach((fill, idx) => {
+        if (idx < storyActiveIdx) {
+          fill.style.width = '100%';
+        } else if (idx === storyActiveIdx) {
+          const dur = (slides[idx] && slides[idx].duration_ms) || 7000;
+          const pct = Math.min(100, Math.max(0, (storyElapsedMs / dur) * 100));
+          fill.style.width = pct.toFixed(2) + '%';
+        } else {
+          fill.style.width = '0%';
+        }
+      });
+      const counter = document.getElementById('story-counter');
+      if (counter) {
+        const totalS = STORY_RECAP_DATA.total_duration_s || 52;
+        counter.textContent = `${String(storyActiveIdx + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')} · ${totalS}s`;
+      }
+      const playBtn = document.getElementById('story-play-btn');
+      if (playBtn) {
+        const atEnd = storyActiveIdx >= slides.length - 1 && storyElapsedMs >= ((slides[slides.length - 1] && slides[slides.length - 1].duration_ms) || 8000);
+        playBtn.textContent = storyIsPlaying ? 'Pause' : (atEnd ? 'Replay' : 'Play');
+      }
+    }
+
+    function renderStorySlide(idx) {
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      if (!slides.length) return;
+      storyActiveIdx = Math.max(0, Math.min(slides.length - 1, idx));
+      const s = slides[storyActiveIdx];
+      const stage = document.getElementById('story-stage');
+      if (!stage) return;
+      _destroyStoryCharts();
+
+      let visualHtml = '';
+      if (s.id === 'hook') {
+        visualHtml = `<div class="story-hook-grid">${(s.kpis || []).map(k => `
+          <div class="story-kpi-tile">
+            <div class="story-kpi-num" data-count-to="${k.value}" data-count-suffix="${k.suffix || ''}">0</div>
+            <div class="story-kpi-lbl">${k.label}</div>
+          </div>`).join('')}</div>`;
+      } else if (s.id === 'context') {
+        const barsHtml = (s.parity_bars || []).map(b => {
+          const maxV = Math.max(b.m, b.r, 1);
+          const mW = (b.m / maxV * 100).toFixed(1);
+          const rW = (b.r / maxV * 100).toFixed(1);
+          return `
+            <div class="story-bar-row">
+              <div class="story-bar-meta">
+                <span class="story-bar-lbl">${b.label}</span>
+                <span class="story-bar-vals"><span style="color:#38bdf8;">${b.m}${b.unit}</span> vs <span style="color:#f97316;">${b.r}${b.unit}</span></span>
+              </div>
+              <div class="story-bar-pair">
+                <div class="story-bar-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
+                <div class="story-bar-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
+              </div>
+            </div>`;
+        }).join('');
+        visualHtml = `<div class="story-two-col">${_renderStoryPitchSvg(s.spatial || {})}<div class="story-bars-stack">${barsHtml}</div></div>`;
+      } else if (s.id === 'scoring') {
+        const splitsHtml = (s.splits || []).map(sp => `
+          <div class="story-split-pill ${sp.leader}">
+            <span style="color:#d4d4d8;font-weight:600;">${sp.label}</span>
+            <span style="font-family:'JetBrains Mono',monospace;font-weight:700;">
+              <span style="color:#38bdf8;">${sp.m}</span> <span style="color:#71717a;">vs</span> <span style="color:#f97316;">${sp.r}</span>
+            </span>
+          </div>`).join('');
+        visualHtml = `
+          <div class="story-two-col">
+            <div class="story-split-pills">${splitsHtml}</div>
+            <div class="story-chart-box"><canvas id="story-age-chart"></canvas></div>
+          </div>`;
+      } else if (s.id === 'playmaking') {
+        const barsHtml = (s.bars || []).map(b => {
+          const maxV = Math.max(b.m, b.r, 1);
+          const mW = (b.m / maxV * 100).toFixed(1);
+          const rW = (b.r / maxV * 100).toFixed(1);
+          return `
+            <div class="story-bar-row">
+              <div class="story-bar-meta">
+                <span class="story-bar-lbl">${b.label}</span>
+                <span class="story-bar-vals"><span style="color:#38bdf8;">${_fmtStoryNum(b.m, b.fmt)}</span> vs <span style="color:#f97316;">${_fmtStoryNum(b.r, b.fmt)}</span></span>
+              </div>
+              <div class="story-bar-pair">
+                <div class="story-bar-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
+                <div class="story-bar-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
+              </div>
+            </div>`;
+        }).join('');
+        visualHtml = `<div class="story-bars-stack">${barsHtml}</div>`;
+      } else if (s.id === 'defence') {
+        const bfHtml = (s.butterfly || []).map(row => {
+          const maxV = Math.max(row.m, row.r, 0.01);
+          const mW = (row.m / maxV * 100).toFixed(1);
+          const rW = (row.r / maxV * 100).toFixed(1);
+          return `
+            <div class="story-butterfly-row">
+              <div class="story-bf-left">
+                <span class="story-bf-num">${row.m.toFixed(2)}</span>
+                <div class="story-bf-track"><div class="story-bar-fill messi" data-target-w="${mW}%"></div></div>
+              </div>
+              <div class="story-bf-mid">${row.label}</div>
+              <div class="story-bf-right">
+                <div class="story-bf-track"><div class="story-bar-fill ronaldo" data-target-w="${rW}%"></div></div>
+                <span class="story-bf-num">${row.r.toFixed(2)}</span>
+              </div>
+            </div>`;
+        }).join('');
+        visualHtml = `<div class="story-bars-stack">${bfHtml}</div>`;
+      } else if (s.id === 'impact') {
+        const kpisHtml = (s.kpis || []).map(k => `
+          <div class="story-kpi-tile" style="padding:10px 8px;">
+            <div class="story-kpi-num" style="font-size:15px;">${k.val}</div>
+            <div class="story-kpi-lbl">${k.label}</div>
+          </div>`).join('');
+        visualHtml = `<div class="story-impact-kpis">${kpisHtml}</div><div class="story-chart-box" style="height:175px;"><canvas id="story-rating-chart"></canvas></div>`;
+      } else if (s.id === 'verdict') {
+        const tilesHtml = (s.tiles || []).map(t => `
+          <div class="story-verdict-tile ${t.leader}">
+            <div style="font-size:11px;color:#a1a1aa;font-weight:700;text-transform:uppercase;letter-spacing:0.04em;">${t.label}</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:800;">
+              <span style="color:#38bdf8;">${t.m}</span> <span style="color:#71717a;font-size:12px;">vs</span> <span style="color:#f97316;">${t.r}</span>
+            </div>
+          </div>`).join('');
+        visualHtml = `<div class="story-verdict-grid">${tilesHtml}</div>`;
+      }
+
+      stage.style.animation = 'none';
+      void stage.offsetWidth;
+      stage.style.animation = '';
+      stage.innerHTML = `
+        <div class="story-slide-head">
+          <div class="story-slide-eyebrow">${s.eyebrow}</div>
+          <h3 class="story-slide-headline">${s.headline}</h3>
+          <p class="story-slide-sub">${s.sub}</p>
+        </div>
+        <div class="story-visual-area">${visualHtml}</div>
+      `;
+
+      const jumpBtn = document.getElementById('story-jump-btn');
+      if (jumpBtn) jumpBtn.innerHTML = `${s.jump_label || 'Explore'} &rarr;`;
+
+      animateStoryCounters(stage);
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          stage.querySelectorAll('[data-target-w]').forEach(el => {
+            el.style.width = el.getAttribute('data-target-w') || '0%';
+          });
+          stage.querySelectorAll('.story-svg-path').forEach(poly => {
+            if (storyPrefersReduced || !poly.getTotalLength) return;
+            const len = poly.getTotalLength();
+            poly.style.strokeDasharray = len;
+            poly.style.strokeDashoffset = len;
+            poly.getBoundingClientRect();
+            poly.style.transition = 'stroke-dashoffset 1.1s cubic-bezier(0.22, 1, 0.36, 1)';
+            poly.style.strokeDashoffset = '0';
+          });
+        });
+      });
+
+      if (s.id === 'scoring' && typeof Chart !== 'undefined' && s.age_chart) {
+        const ctx = document.getElementById('story-age-chart');
+        if (ctx) {
+          storyAgeChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+              labels: s.age_chart.labels || [],
+              datasets: [
+                { label: 'Messi', data: s.age_chart.messi || [], borderColor: '#38bdf8', backgroundColor: 'rgba(56,189,248,0.1)', borderWidth: 2.2, pointRadius: 0, tension: 0.25 },
+                { label: 'Ronaldo', data: s.age_chart.ronaldo || [], borderColor: '#f97316', backgroundColor: 'rgba(249,115,22,0.1)', borderWidth: 2.2, pointRadius: 0, tension: 0.25 }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              animation: storyPrefersReduced ? false : { duration: 900 },
+              plugins: {
+                legend: { labels: { color: '#d4d4d8', boxWidth: 10, font: { size: 11 } } },
+                title: { display: true, text: 'Cumulative Goals by Age', color: '#e4e4e7', font: { size: 11.5, weight: '700' } }
+              },
+              scales: {
+                x: { ticks: { color: '#71717a', maxTicksLimit: 6, font: { size: 10 } }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                y: { ticks: { color: '#71717a', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,0.06)' } }
+              }
+            }
+          });
+        }
+      } else if (s.id === 'impact' && typeof Chart !== 'undefined' && s.rating_chart) {
+        const ctx = document.getElementById('story-rating-chart');
+        if (ctx) {
+          storyRatingChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+              labels: s.rating_chart.labels || [],
+              datasets: [
+                { label: 'Messi', data: s.rating_chart.messi || [], borderColor: '#38bdf8', borderWidth: 2.2, pointRadius: 2, tension: 0.2 },
+                { label: 'Ronaldo', data: s.rating_chart.ronaldo || [], borderColor: '#f97316', borderWidth: 2.2, pointRadius: 2, tension: 0.2 }
+              ]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              animation: storyPrefersReduced ? false : { duration: 900 },
+              plugins: {
+                legend: { labels: { color: '#d4d4d8', boxWidth: 10, font: { size: 11 } } },
+                title: { display: true, text: 'Match Rating by Season (18/18 Led by Messi)', color: '#e4e4e7', font: { size: 11.5, weight: '700' } }
+              },
+              scales: {
+                x: { ticks: { color: '#71717a', maxTicksLimit: 6, font: { size: 10 } }, grid: { color: 'rgba(255,255,255,0.04)' } },
+                y: { ticks: { color: '#71717a', font: { size: 10 } }, grid: { color: 'rgba(255,255,255,0.06)' } }
+              }
+            }
+          });
+        }
+      }
+      _updateStoryProgressDom();
+    }
+
+    function _storyTick(ts) {
+      if (!storyIsPlaying) return;
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      if (!slides.length) return;
+      if (!storyLastTs) storyLastTs = ts;
+      const dt = (ts - storyLastTs) * storySpeed;
+      storyLastTs = ts;
+      storyElapsedMs += dt;
+      const dur = (slides[storyActiveIdx] && slides[storyActiveIdx].duration_ms) || 7000;
+      if (storyElapsedMs >= dur) {
+        if (storyActiveIdx < slides.length - 1) {
+          storyElapsedMs = 0;
+          renderStorySlide(storyActiveIdx + 1);
+        } else {
+          storyElapsedMs = dur;
+          storyIsPlaying = false;
+          _updateStoryProgressDom();
+          return;
+        }
+      } else {
+        _updateStoryProgressDom();
+      }
+      storyRafId = requestAnimationFrame(_storyTick);
+    }
+
+    function _startStoryLoop() {
+      if (storyIsPlaying) return;
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      if (!slides.length) return;
+      const lastDur = (slides[slides.length - 1] && slides[slides.length - 1].duration_ms) || 8000;
+      if (storyActiveIdx >= slides.length - 1 && storyElapsedMs >= lastDur) {
+        storyElapsedMs = 0;
+        renderStorySlide(0);
+      }
+      storyIsPlaying = true;
+      storyLastTs = 0;
+      _updateStoryProgressDom();
+      storyRafId = requestAnimationFrame(_storyTick);
+    }
+
+    function _pauseStoryLoop() {
+      storyIsPlaying = false;
+      if (storyRafId) { cancelAnimationFrame(storyRafId); storyRafId = null; }
+      _updateStoryProgressDom();
+    }
+
+    function toggleStoryPlayback() {
+      if (storyIsPlaying) {
+        storyUserPaused = true;
+        _pauseStoryLoop();
+      } else {
+        storyUserPaused = false;
+        _startStoryLoop();
+      }
+    }
+
+    function stepStorySlide(delta) {
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      if (!slides.length) return;
+      const nextIdx = (storyActiveIdx + delta + slides.length) % slides.length;
+      storyElapsedMs = 0;
+      storyLastTs = 0;
+      renderStorySlide(nextIdx);
+    }
+
+    function selectStorySlide(idx) {
+      storyElapsedMs = 0;
+      storyLastTs = 0;
+      renderStorySlide(idx);
+    }
+
+    function toggleStorySpeed() {
+      storySpeed = storySpeed === 1 ? 1.5 : 1;
+      const btn = document.getElementById('story-speed-btn');
+      if (btn) btn.textContent = storySpeed === 1 ? '1x' : '1.5x';
+    }
+
+    function jumpFromStorySlide() {
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      const s = slides[storyActiveIdx];
+      if (!s || !s.jump_target) return;
+      storyUserPaused = true;
+      _pauseStoryLoop();
+      if (s.jump_target.startsWith('chapter-') || s.jump_target.startsWith('pillar-')) {
+        const el = document.getElementById(s.jump_target);
+        if (el) {
+          const sec = document.getElementById('detail-insights');
+          if (sec) sec.classList.remove('collapsed');
+          const p = el.closest('.pillar-accordion') || (el.classList.contains('pillar-accordion') ? el : null);
+          if (p && !p.classList.contains('open')) p.classList.add('open');
+          if (el.classList.contains('chapter-card') && !el.classList.contains('open')) el.classList.add('open');
+          syncAccordionAria();
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          return;
+        }
+      }
+      jumpToToc(s.jump_target);
+    }
+
+    function initStoryRecap() {
+      const bar = document.getElementById('story-progress-bar');
+      const shell = document.getElementById('story-recap-shell');
+      const sec = document.getElementById('story-recap');
+      const slides = (STORY_RECAP_DATA && STORY_RECAP_DATA.slides) || [];
+      if (!bar || !shell || !slides.length) return;
+
+      bar.innerHTML = slides.map((s, idx) => `
+        <button type="button" class="story-seg" onclick="selectStorySlide(${idx})" aria-label="Slide ${idx + 1}: ${s.eyebrow}">
+          <span class="story-seg-fill"></span>
+        </button>`).join('');
+
+      renderStorySlide(0);
+
+      shell.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowRight') { e.preventDefault(); stepStorySlide(1); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); stepStorySlide(-1); }
+        else if (e.key === ' ') { e.preventDefault(); toggleStoryPlayback(); }
+      });
+
+      let sx = 0;
+      shell.addEventListener('touchstart', (e) => {
+        if (e.touches && e.touches.length) sx = e.touches[0].clientX;
+      }, { passive: true });
+      shell.addEventListener('touchend', (e) => {
+        if (!e.changedTouches || !e.changedTouches.length) return;
+        const dx = e.changedTouches[0].clientX - sx;
+        if (Math.abs(dx) > 45) stepStorySlide(dx < 0 ? 1 : -1);
+      }, { passive: true });
+
+      if ('IntersectionObserver' in window && sec) {
+        const obs = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            storyInView = entry.isIntersecting && !sec.classList.contains('collapsed');
+            if (storyInView && !storyUserPaused && !storyPrefersReduced) {
+              _startStoryLoop();
+            } else if (!storyInView && storyIsPlaying) {
+              _pauseStoryLoop();
+            }
+          });
+        }, { threshold: 0.35 });
+        obs.observe(shell);
+      } else if (!storyPrefersReduced) {
+        _startStoryLoop();
+      }
     }
   </script>
 
