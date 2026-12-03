@@ -169,7 +169,8 @@
     ctx.save();
     ctx.globalAlpha = p;
     var compact = w < 640;
-    var baseY = (yPos || 24) + (1 - p) * 10;
+    var resolvedY = (compact && (!yPos || yPos <= 26)) ? 15 : (yPos || 24);
+    var baseY = resolvedY + (1 - p) * 8;
     ctx.font = '800 ' + (compact ? 10.5 : 14) + 'px "JetBrains Mono", monospace';
     ctx.textAlign = 'center';
     ctx.textBaseline = 'middle';
@@ -392,7 +393,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 22 : 96, padR = compact ? 22 : 96, padT = compact ? 58 : 48, padB = summaryBottomPad(4, w);
+      var padL = compact ? 22 : 96, padR = compact ? 22 : 96, padT = compact ? 74 : 48, padB = summaryBottomPad(4, w);
       var pw = w - padL - padR, ph = h - padT - padB;
 
       if (t < b1End) {
@@ -515,8 +516,8 @@
     if (pitchAlpha > 0.01 && n > 0) {
       ctx.save();
       ctx.globalAlpha = pitchAlpha;
-      var pw = Math.min(w - (compact ? 24 : 64), 540), ph = Math.min(h - (compact ? 170 : 140), 295);
-      var px = (w - pw) / 2, py = compact ? 54 : (h - ph) / 2 - 8;
+      var pw = Math.min(w - (compact ? 24 : 64), 540), ph = Math.min(h - (compact ? 185 : 140), 295);
+      var px = (w - pw) / 2, py = compact ? 66 : (h - ph) / 2 - 8;
 
       ctx.fillStyle = 'rgba(9, 9, 12, 0.88)';
       ctx.strokeStyle = C.border;
@@ -593,7 +594,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 38 : 68, padR = compact ? 54 : 68, padT = compact ? 58 : 48, padB = summaryBottomPad(3, w);
+      var padL = compact ? 38 : 68, padR = compact ? 54 : 68, padT = compact ? 74 : 48, padB = summaryBottomPad(3, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       var yTitle = t < b1End ? 'Goals / Season' : 'Cumulative Goals';
       var xTitle = t < b2End ? 'Season' : 'Biological Age';
@@ -665,8 +666,8 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var cy = compact ? h * 0.35 : h * 0.42;
-      var rad = compact ? 42 : 66;
+      var cy = compact ? h * 0.37 : h * 0.42;
+      var rad = compact ? 38 : 66;
       var mPieX = compact ? w * 0.29 : w * 0.35;
       var rPieX = compact ? w * 0.71 : w * 0.65;
 
@@ -780,7 +781,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 22 : 90, padR = compact ? 22 : 90, padT = compact ? 58 : 48, padB = summaryBottomPad(2, w);
+      var padL = compact ? 22 : 90, padR = compact ? 22 : 90, padT = compact ? 74 : 48, padB = summaryBottomPad(2, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       if (t < b1End) {
         drawAxesFirst(padL, padT, pw, ph, 'Conversion (%)', 'Player', seg(t, 0.0, 0.10), w);
@@ -849,7 +850,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 38 : 90, padR = compact ? 44 : 90, padT = compact ? 58 : 48, padB = summaryBottomPad(3, w);
+      var padL = compact ? 38 : 90, padR = compact ? 44 : 90, padT = compact ? 74 : 48, padB = summaryBottomPad(3, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       var beat = t < b1End ? 0 : (t < b2End ? 1 : 2);
       var bStart = beat === 0 ? 0 : (beat === 1 ? b1End : b2End);
@@ -925,7 +926,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 38 : 74, padR = compact ? 22 : 64, padT = compact ? 58 : 48, padB = summaryBottomPad(2, w);
+      var padL = compact ? 38 : 74, padR = compact ? 22 : 64, padT = compact ? 74 : 48, padB = summaryBottomPad(2, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       if (t < b1End) {
         drawAxesFirst(padL, padT, pw, ph, 'Season', 'Successful Dribbles', seg(t, 0.0, 0.08), w);
@@ -973,7 +974,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 22 : 110, padR = compact ? 22 : 110, padT = compact ? 58 : 48, padB = summaryBottomPad(1, w);
+      var padL = compact ? 22 : 110, padR = compact ? 22 : 110, padT = compact ? 74 : 48, padB = summaryBottomPad(1, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       drawAxesFirst(padL, padT, pw, ph, 'Career Goals + Assists', 'Player', seg(t, 0.0, 0.14), w);
 
@@ -1031,7 +1032,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 22 : 96, padR = compact ? 22 : 96, padT = compact ? 58 : 48, padB = summaryBottomPad(5, w);
+      var padL = compact ? 22 : 96, padR = compact ? 22 : 96, padT = compact ? 74 : 48, padB = summaryBottomPad(5, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       var cur = items[beat];
       drawAxesFirst(padL, padT, pw, ph, cur.lbl, 'Player', seg(t, bStart, bStart + 0.04), w);
@@ -1075,7 +1076,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 28 : 80, padR = compact ? 38 : 72, padT = compact ? 58 : 48, padB = summaryBottomPad(5, w);
+      var padL = compact ? 28 : 80, padR = compact ? 38 : 72, padT = compact ? 74 : 48, padB = summaryBottomPad(5, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       var bp = easeOut(seg(t, bStart + 0.03, bStart + 0.11));
 
@@ -1190,7 +1191,7 @@
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
-      var padL = compact ? 22 : 84, padR = compact ? 32 : 84, padT = compact ? 58 : 48, padB = summaryBottomPad(3, w);
+      var padL = compact ? 22 : 84, padR = compact ? 32 : 84, padT = compact ? 74 : 48, padB = summaryBottomPad(3, w);
       var pw = w - padL - padR, ph = h - padT - padB;
       if (t < b1End) {
         var g1PadL = compact ? 92 : 140, g1Pw = w - g1PadL - padR;
