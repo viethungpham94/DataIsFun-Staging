@@ -265,7 +265,10 @@
     boxes.forEach(function (bx, idx) {
       var colIdx = idx % cols;
       var rowIdx = Math.floor(idx / cols);
-      var x = startX + colIdx * (bw + gap);
+      var itemsInRow = (rowIdx === rows - 1 && n % cols !== 0) ? (n % cols) : cols;
+      var rowTotalW = itemsInRow * bw + (itemsInRow - 1) * gap;
+      var rowStartX = (w - rowTotalW) / 2;
+      var x = rowStartX + colIdx * (bw + gap);
       var y = baseY + rowIdx * (bh + gap);
       ctx.fillStyle = 'rgba(9, 9, 12, 0.92)';
       ctx.strokeStyle = bx.accent || C.border;
@@ -375,7 +378,6 @@
       ], cntP, w, h);
     }
 
-    if (t > 0.72) drawCallout('EVERY CLAIM TESTED AGAINST LOGS', seg(t, 0.72, 0.82), w, h * 0.22);
     if (t > 0.76) drawHeadline(SLIDES[0].headline, seg(t, 0.76, 0.90), w, compact ? h * 0.38 : h * 0.42);
   }
 
@@ -500,7 +502,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.17, 0.25), w, h);
-    if (t > 0.83) drawHeadline(SLIDES[1].headline, seg(t, 0.83, 0.94), w, compact ? h * 0.34 : h * 0.36);
+    if (t > 0.89) drawHeadline(SLIDES[1].headline, seg(t, 0.89, 0.96), w, compact ? h * 0.34 : h * 0.36);
   }
 
   // Slide 3: 1.0 Context Setting - Operating Zones (fast tick 0..0.52, hold final year 0.52..0.76)
@@ -520,22 +522,38 @@
       var px = (w - pw) / 2, py = compact ? 66 : (h - ph) / 2 - 8;
 
       ctx.fillStyle = 'rgba(9, 9, 12, 0.88)';
-      ctx.strokeStyle = C.border;
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.28)';
       ctx.lineWidth = 1.4;
       ctx.fillRect(px, py, pw, ph);
       ctx.strokeRect(px, py, pw, ph);
 
-      ctx.strokeRect(px + pw * 0.22, py, pw * 0.56, ph * 0.32);
-      ctx.strokeStyle = 'rgba(56, 189, 248, 0.35)';
-      ctx.fillStyle = 'rgba(56, 189, 248, 0.07)';
-      ctx.fillRect(px + pw * 0.32, py + ph * 0.32, pw * 0.36, ph * 0.26);
-      ctx.strokeRect(px + pw * 0.32, py + ph * 0.32, pw * 0.36, ph * 0.26);
+      // Goal mouth (top)
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.45)';
+      ctx.strokeRect(px + pw * 0.43, py - 6, pw * 0.14, 6);
+      // 6-yard box
+      ctx.strokeStyle = 'rgba(255, 255, 255, 0.24)';
+      ctx.strokeRect(px + pw * 0.36, py, pw * 0.28, ph * 0.11);
+      // 18-yard penalty box
+      ctx.strokeRect(px + pw * 0.22, py, pw * 0.56, ph * 0.30);
+      // Penalty spot + penalty arc
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.45)';
+      ctx.beginPath(); ctx.arc(px + pw / 2, py + ph * 0.20, 2.2, 0, Math.PI * 2); ctx.fill();
+      ctx.beginPath(); ctx.arc(px + pw / 2, py + ph * 0.20, ph * 0.16, 0.24 * Math.PI, 0.76 * Math.PI); ctx.stroke();
+      // Halfway line center circle (top arc at bottom edge)
+      ctx.beginPath(); ctx.arc(px + pw / 2, py + ph, ph * 0.18, Math.PI, 0); ctx.stroke();
+      ctx.beginPath(); ctx.arc(px + pw / 2, py + ph, 2.2, 0, Math.PI * 2); ctx.fill();
+
+      // Zone 14 pocket
+      ctx.strokeStyle = 'rgba(56, 189, 248, 0.38)';
+      ctx.fillStyle = 'rgba(56, 189, 248, 0.08)';
+      ctx.fillRect(px + pw * 0.32, py + ph * 0.30, pw * 0.36, ph * 0.24);
+      ctx.strokeRect(px + pw * 0.32, py + ph * 0.30, pw * 0.36, ph * 0.24);
 
       ctx.font = '700 9.5px "JetBrains Mono", monospace';
       ctx.fillStyle = C.muted; ctx.textAlign = 'left'; ctx.fillText('LEFT WING', px + 10, py + ph - 12);
       ctx.textAlign = 'right'; ctx.fillText('RIGHT WING', px + pw - 10, py + ph - 12);
-      ctx.textAlign = 'center'; ctx.fillStyle = C.messi; ctx.fillText('ZONE 14', px + pw / 2, py + ph * 0.45);
-      ctx.fillStyle = C.white; ctx.fillText('PENALTY BOX', px + pw / 2, py + 18);
+      ctx.textAlign = 'center'; ctx.fillStyle = C.messi; ctx.fillText('ZONE 14', px + pw / 2, py + ph * 0.43);
+      ctx.fillStyle = C.white; ctx.fillText('PENALTY BOX', px + pw / 2, py + 15);
 
       ctx.font = '800 ' + (compact ? 20 : 30) + 'px "JetBrains Mono", monospace';
       ctx.fillStyle = t >= tickEnd ? C.white : 'rgba(255,255,255,0.28)';
@@ -570,7 +588,7 @@
       ctx.restore();
 
       if (t >= tickEnd) {
-        drawCallout('PLAYMAKER POCKET VS BOX STRIKER', seg(t, tickEnd, tickEnd + 0.12), w, 22);
+        drawCallout('MESSI STAYED DEEPER & RIGHT; RONALDO MOVED CENTRAL & HIGHER', seg(t, tickEnd, tickEnd + 0.12), w, 22);
       }
     }
 
@@ -578,7 +596,7 @@
       { label: 'PRIMARY OPERATING ZONE', parts: [mp('Zone 14'), sp(' / '), rp('Penalty Box CF')], accent: C.white },
     ], seg(t, 0.74, 0.84), w, h);
 
-    if (t > 0.82) drawHeadline(SLIDES[2].headline, seg(t, 0.82, 0.94), w, h * 0.42);
+    if (t > 0.85) drawHeadline(SLIDES[2].headline, seg(t, 0.85, 0.95), w, h * 0.42);
   }
 
   // Slide 4: 2.0 Attack - 2.1 Goalscoring Volume
@@ -651,18 +669,18 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.24, 0.32), w, h);
-    if (t > 0.82) drawHeadline(SLIDES[3].headline, seg(t, 0.82, 0.94), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.88) drawHeadline(SLIDES[3].headline, seg(t, 0.88, 0.96), w, compact ? h * 0.36 : h * 0.38);
   }
 
-  // Slide 5: 2.0 Attack - 2.1 How They Score (Athletic silhouettes + finished pies before highlights)
+  // Slide 5: 2.0 Attack - 2.1 How They Score (Consistent 1.8s slice pacing across both beats)
   function renderSlide5(t, w, h) {
     var compact = w < 640;
-    var b1End = 0.46;
+    var b1End = 0.35;
     var boxes = [];
-    if (t > 0.40) boxes.push({ label: 'HEADERS & WEAK FOOT', parts: [mp(M.m_headers + 'H / ' + M.m_wf + 'WF'), sp(' / '), rp(M.r_headers + 'H / ' + M.r_wf + 'WF')], accent: C.ronaldo });
-    if (t > 0.78) boxes.push({ label: 'PENALTIES & FREE KICKS', parts: [mp(M.m_pens + 'P / ' + M.m_fks + 'FK'), sp(' / '), rp(M.r_pens + 'P / ' + M.r_fks + 'FK')], accent: C.messi });
+    if (t > 0.30) boxes.push({ label: 'HEADERS & WEAK FOOT', parts: [mp(M.m_headers + 'H / ' + M.m_wf + 'WF'), sp(' / '), rp(M.r_headers + 'H / ' + M.r_wf + 'WF')], accent: C.ronaldo });
+    if (t > 0.77) boxes.push({ label: 'PENALTIES & FREE KICKS', parts: [mp(M.m_pens + 'P / ' + M.m_fks + 'FK'), sp(' / '), rp(M.r_pens + 'P / ' + M.r_fks + 'FK')], accent: C.messi });
 
-    var fade = 1 - easeOut(seg(t, 0.80, 0.88));
+    var fade = 1 - easeOut(seg(t, 0.82, 0.87));
     if (fade > 0.01) {
       ctx.save();
       ctx.globalAlpha = fade;
@@ -677,20 +695,16 @@
         var dim = 'rgba(255,255,255,0.16)';
         ctx.lineCap = 'round';
         ctx.lineJoin = 'round';
-        // Head
         ctx.fillStyle = hlHead ? col : dim;
         ctx.beginPath(); ctx.arc(cx, cy - 62, 11, 0, Math.PI * 2); ctx.fill();
-        // Shoulders & Tapered Torso
         ctx.fillStyle = dim;
         ctx.beginPath();
         ctx.moveTo(cx - 18, cy - 46); ctx.lineTo(cx + 18, cy - 46);
         ctx.lineTo(cx + 12, cy - 4); ctx.lineTo(cx - 12, cy - 4);
         ctx.closePath(); ctx.fill();
-        // Arms
         ctx.strokeStyle = dim; ctx.lineWidth = 5;
         ctx.beginPath(); ctx.moveTo(cx - 18, cy - 44); ctx.lineTo(cx - 26, cy - 12); ctx.stroke();
         ctx.beginPath(); ctx.moveTo(cx + 18, cy - 44); ctx.lineTo(cx + 26, cy - 12); ctx.stroke();
-        // Strong & Weak Legs + Boots
         ctx.strokeStyle = hlStrong ? col : dim; ctx.lineWidth = hlStrong ? 7 : 5;
         ctx.beginPath(); ctx.moveTo(cx - 7, cy - 2); ctx.lineTo(cx - 14, cy + 52); ctx.lineTo(cx - 20, cy + 54); ctx.stroke();
         ctx.strokeStyle = hlWeak ? col : dim; ctx.lineWidth = hlWeak ? 7 : 5;
@@ -730,9 +744,9 @@
       }
 
       if (t < b1End) {
-        var p1 = easeOut(seg(t, 0.0, 0.12));
+        var p1 = easeOut(seg(t, 0.0, 0.08));
         var hlReady = p1 >= 0.99;
-        var partIdx = hlReady ? Math.min(2, Math.floor(seg(t, 0.12, 0.40) * 3)) : -1;
+        var partIdx = hlReady ? Math.min(2, Math.floor(seg(t, 0.08, 0.305) * 3)) : -1;
         drawAthlete(82, C.messi, partIdx === 2, partIdx === 0, partIdx === 1);
         drawAthlete(w - 82, C.ronaldo, partIdx === 2, partIdx === 0, partIdx === 1);
         var colsB = ['#38bdf8', '#a855f7', '#f97316'];
@@ -746,11 +760,11 @@
           var rTotB = rB.reduce(function (a, b) { return a + b; }, 0) || 1;
           drawCenterPartReadout(lblsB[partIdx], (mB[partIdx] / mTotB) * 100, (rB[partIdx] / rTotB) * 100);
         }
-        if (t > 0.36) drawCallout('RONALDO SCORES WITH GREATER BODY-PART VARIETY', seg(t, 0.36, 0.44), w, 22);
+        if (t > 0.28) drawCallout('RONALDO SCORES WITH GREATER BODY-PART VARIETY', seg(t, 0.28, 0.33), w, 22);
       } else {
-        var p2 = easeOut(seg(t, b1End, b1End + 0.10));
+        var p2 = easeOut(seg(t, b1End, b1End + 0.07));
         var hl2 = p2 >= 0.99;
-        var mixIdx = hl2 ? Math.min(4, Math.floor(seg(t, b1End + 0.10, 0.74) * 5)) : -1;
+        var mixIdx = hl2 ? Math.min(4, Math.floor(seg(t, b1End + 0.07, 0.795) * 5)) : -1;
         var colsM = ['#38bdf8', '#f59e0b', '#10b981', '#a855f7', '#f97316'];
         var longMix = ['GROUND PASSES & COMBOS', 'CROSSES & AERIALS', 'SOLO RUNS & REBOUNDS', 'DIRECT FREE KICKS', 'PENALTIES'];
         drawPie(mPieX, cy, S.m_mix, colsM, mixIdx, 'MESSI', p2);
@@ -760,13 +774,13 @@
           var rTotM = S.r_mix.reduce(function (a, b) { return a + b; }, 0) || 1;
           drawCenterPartReadout(longMix[mixIdx], (S.m_mix[mixIdx] / mTotM) * 100, (S.r_mix[mixIdx] / rTotM) * 100);
         }
-        if (t > 0.72) drawCallout('MESSI LED OPEN-PLAY & FREE KICKS; RONALDO LED CROSSES & PENALTIES', seg(t, 0.72, 0.79), w, 22);
+        if (t > 0.76) drawCallout('MESSI LED OPEN-PLAY & FREE KICKS; RONALDO LED CROSSES & PENALTIES', seg(t, 0.76, 0.81), w, 22);
       }
       ctx.restore();
     }
 
-    drawSummaryBoxes(boxes, seg(t, 0.40, 0.48), w, h);
-    if (t > 0.80) drawHeadline(SLIDES[4].headline, seg(t, 0.80, 0.93), w, h * 0.38);
+    drawSummaryBoxes(boxes, seg(t, 0.30, 0.38), w, h);
+    if (t > 0.88) drawHeadline(SLIDES[4].headline, seg(t, 0.88, 0.96), w, h * 0.38);
   }
 
   // Slide 6: 2.0 Attack - 2.1 Finishing Efficiency
@@ -834,7 +848,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.38, 0.48), w, h);
-    if (t > 0.80) drawHeadline(SLIDES[5].headline, seg(t, 0.80, 0.93), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.87) drawHeadline(SLIDES[5].headline, seg(t, 0.87, 0.96), w, compact ? h * 0.36 : h * 0.38);
   }
 
   // Slide 7: 2.0 Attack - 2.2 Playmaking & Passing
@@ -911,7 +925,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.21, 0.29), w, h);
-    if (t > 0.80) drawHeadline(SLIDES[6].headline, seg(t, 0.80, 0.93), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.87) drawHeadline(SLIDES[6].headline, seg(t, 0.87, 0.96), w, compact ? h * 0.36 : h * 0.38);
   }
 
   // Slide 8: 2.0 Attack - 2.3 Dribbling & Progression
@@ -964,7 +978,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.38, 0.46), w, h);
-    if (t > 0.80) drawHeadline(SLIDES[7].headline, seg(t, 0.80, 0.93), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.87) drawHeadline(SLIDES[7].headline, seg(t, 0.87, 0.96), w, compact ? h * 0.36 : h * 0.38);
   }
 
   // Slide 9: 2.0 Attack - 2.4 Combined Output (Horizontal stacked bars: Goals then stack Assists)
@@ -1005,7 +1019,7 @@
     drawSummaryBoxes([
       { label: 'COMBINED G+A', parts: [mp(fmtInt(M.m_ga)), sp(' / '), rp(fmtInt(M.r_ga))], accent: C.messi },
     ], seg(t, 0.68, 0.78), w, h);
-    if (t > 0.78) drawHeadline(SLIDES[8].headline, seg(t, 0.78, 0.92), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.85) drawHeadline(SLIDES[8].headline, seg(t, 0.85, 0.95), w, compact ? h * 0.36 : h * 0.38);
   }
 
   // Slide 10: 3.0 Defence - 5 sequential one-graph-per-metric beats (defensive metrics only, horizontal bars)
@@ -1056,7 +1070,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.12, 0.20), w, h);
-    if (t > 0.82) drawHeadline(SLIDES[9].headline, seg(t, 0.82, 0.94), w, compact ? h * 0.28 : h * 0.35);
+    if (t > 0.88) drawHeadline(SLIDES[9].headline, seg(t, 0.88, 0.96), w, compact ? h * 0.28 : h * 0.35);
   }
 
   // Slide 11: 4.0 Overall Impact - When It Matters (all horizontal bars + line charts)
@@ -1175,7 +1189,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.13, 0.21), w, h);
-    if (t > 0.82) drawHeadline(SLIDES[10].headline, seg(t, 0.82, 0.94), w, compact ? h * 0.28 : h * 0.34);
+    if (t > 0.89) drawHeadline(SLIDES[10].headline, seg(t, 0.89, 0.96), w, compact ? h * 0.28 : h * 0.34);
   }
 
   // Slide 12: 5.0 Accolades & Reach (all horizontal bars)
@@ -1251,7 +1265,7 @@
     }
 
     drawSummaryBoxes(boxes, seg(t, 0.21, 0.29), w, h);
-    if (t > 0.80) drawHeadline(SLIDES[11].headline, seg(t, 0.80, 0.93), w, compact ? h * 0.36 : h * 0.38);
+    if (t > 0.87) drawHeadline(SLIDES[11].headline, seg(t, 0.87, 0.96), w, compact ? h * 0.36 : h * 0.38);
   }
 
   // Slide 13: Synthesis - Balance Beam + Two-Column Scale Breakdown (NO summary boxes)
