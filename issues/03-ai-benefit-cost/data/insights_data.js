@@ -2042,80 +2042,11 @@ window.ISSUE03_GRAPHS = [
         }
       },
       {
-        "headline": "Case Study (Uber vs Lyft vs Grab): platforms burned billions in below-cost pricing to capture share before raising prices",
-        "footnote": "Source: <a href=\"https://data.sec.gov/api/xbrl/companyfacts/\" target=\"_blank\" rel=\"noopener noreferrer\">US SEC EDGAR XBRL CompanyFacts (10-K Filings)</a> &middot; FY 2018–2025 &middot; Audited 10-K (Uber, Lyft) & 20-F (Grab)",
-        "chart": {
-          "type": "bar",
-          "title": "Ride-Hailing Subsidy War Case Study: Annual Net Income / Loss (USD Billions)",
-          "labels": [
-            "2018",
-            "2019",
-            "2020",
-            "2021",
-            "2022",
-            "2023",
-            "2024",
-            "2025"
-          ],
-          "x_title": "Fiscal Year",
-          "y_title": "Net Income / Loss (USD Billions)",
-          "datasets": [
-            {
-              "label": "Uber Net Income/Loss",
-              "data": [
-                0.99,
-                -8.51,
-                -6.79,
-                -0.57,
-                -9.14,
-                2.16,
-                9.85,
-                10.09
-              ],
-              "backgroundColor": "#38bdf8"
-            },
-            {
-              "label": "Lyft Net Income/Loss",
-              "data": [
-                -0.91,
-                -2.6,
-                -1.75,
-                -1.06,
-                -1.58,
-                -0.34,
-                0.02,
-                2.84
-              ],
-              "backgroundColor": "#f97316"
-            },
-            {
-              "label": "Grab Net Income/Loss",
-              "data": [
-                null,
-                -3.99,
-                -2.75,
-                -3.56,
-                -1.74,
-                -0.48,
-                -0.16,
-                0.2
-              ],
-              "backgroundColor": "#10b981"
-            }
-          ]
-        },
-        "definition": {
-          "metric": "Audited annual Net Income / Loss (USD billions) from SEC EDGAR 10-K (Uber, Lyft) and 20-F (Grab) filings.",
-          "scope": "FY 2018–2025 (SEC EDGAR).",
-          "nuance": "Demonstrates how venture-funded platforms sustained multi-billion-dollar annual losses to win market share before raising prices."
-        }
-      },
-      {
-        "headline": "Ride-hailing revenue scaled rapidly, yet profitability only arrived after market consolidation and subsidy cuts",
-        "footnote": "Source: <a href=\"https://data.sec.gov/api/xbrl/companyfacts/\" target=\"_blank\" rel=\"noopener noreferrer\">US SEC EDGAR XBRL CompanyFacts (10-K Filings)</a> &middot; FY 2018–2025 &middot; Audited 10-K / 20-F Annual Revenue",
+        "headline": "Case Study (Uber): average price per trip climbed sharply once platform subsidies ended and never returned to earlier lows",
+        "footnote": "Source: <a href=\"https://www.sec.gov/edgar/browse/?CIK=0001543151\" target=\"_blank\" rel=\"noopener noreferrer\">US SEC EDGAR Form 10-K Filings (Uber Technologies)</a> &middot; FY 2018–2025 &middot; Total Gross Bookings &divide; Total Trips",
         "chart": {
           "type": "line",
-          "title": "Ride-Hailing Revenue Scaling During & After the Price War (USD Billions)",
+          "title": "Uber Case Study: Average Price per Trip Over Time (USD, 2018–2025)",
           "labels": [
             "2018",
             "2019",
@@ -2127,59 +2058,43 @@ window.ISSUE03_GRAPHS = [
             "2025"
           ],
           "x_title": "Fiscal Year",
-          "y_title": "Annual Revenue (USD Billions)",
+          "y_title": "Average Gross Bookings per Trip (USD)",
           "datasets": [
             {
-              "label": "Uber Revenue",
+              "label": "Average Price per Trip (USD)",
               "data": [
-                10.43,
-                13.0,
-                11.14,
-                17.45,
-                31.88,
-                37.28,
-                43.98,
-                52.02
-              ],
-              "borderColor": "#38bdf8",
-              "tension": 0.25
-            },
-            {
-              "label": "Lyft Revenue",
-              "data": [
-                2.16,
-                3.62,
-                2.36,
-                3.21,
-                4.1,
-                4.4,
-                5.79,
-                6.32
-              ],
-              "borderColor": "#f97316",
-              "tension": 0.25
-            },
-            {
-              "label": "Grab Revenue",
-              "data": [
-                null,
-                -0.84,
-                0.47,
-                0.68,
-                1.43,
-                2.36,
-                2.8,
-                3.37
+                9.54,
+                9.41,
+                11.52,
+                14.2,
+                15.1,
+                14.59,
+                14.44,
+                14.26
               ],
               "borderColor": "#10b981",
+              "backgroundColor": "rgba(16, 185, 129, 0.14)",
+              "fill": true,
               "tension": 0.25
+            }
+          ],
+          "macro_events": [
+            {
+              "label": "2019",
+              "text": "IPO / Subsidy Era",
+              "color": "#f97316"
+            },
+            {
+              "label": "2022",
+              "text": "Post-Subsidy Peak",
+              "color": "#10b981"
             }
           ]
         },
         "definition": {
-          "metric": "Audited annual Revenue (USD billions) for Uber, Lyft, and Grab.",
-          "scope": "FY 2018–2025 (SEC EDGAR).",
-          "nuance": "Shows rapid top-line adoption during below-cost pricing, followed by price normalisation once rivals consolidated."
+          "metric": "Total Gross Bookings divided by Total Trips (USD per trip) from Uber Technologies Form 10-K filings.",
+          "scope": "Global Uber platform (Mobility & Delivery combined), FY 2018–2025 (SEC EDGAR 10-K).",
+          "nuance": "Tests the ride-hailing precedent for AI token pricing: subsidised below-cost pricing in 2018–2019 gave way to a +60% per-trip price surge by 2022 once investors demanded profitability."
         }
       }
     ]
@@ -2192,7 +2107,7 @@ window.ISSUE03_GRAPHS = [
     "color": "#06b6d4",
     "charts": [
       {
-        "headline": "US new business applications surged from 2020 onward, reflecting lower digital barriers for founders and start-ups",
+        "headline": "US new business applications jumped in 2020 and remained elevated following ChatGPT and subsequent AI releases",
         "footnote": "Source: <a href=\"https://fred.stlouisfed.org/\" target=\"_blank\" rel=\"noopener noreferrer\">Federal Reserve Economic Data (FRED · BLS & BEA)</a> &middot; 2005–2025 &middot; FRED BABATOTALSAUS annualised monthly mean",
         "chart": {
           "type": "line",
@@ -2250,6 +2165,33 @@ window.ISSUE03_GRAPHS = [
               ],
               "borderColor": "#06b6d4",
               "tension": 0.25
+            }
+          ],
+          "macro_events": [
+            {
+              "label": "2017",
+              "text": "Transformer",
+              "color": "#a855f7"
+            },
+            {
+              "label": "2020",
+              "text": "GPT-3",
+              "color": "#38bdf8"
+            },
+            {
+              "label": "2022",
+              "text": "ChatGPT (Nov '22)",
+              "color": "#10b981"
+            },
+            {
+              "label": "2023",
+              "text": "GPT-4",
+              "color": "#f97316"
+            },
+            {
+              "label": "2025",
+              "text": "Reasoning / Agents",
+              "color": "#eab308"
             }
           ]
         },

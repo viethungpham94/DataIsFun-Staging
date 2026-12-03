@@ -494,7 +494,7 @@
       },
       scales: {
         x: {
-          type: isTimeline ? "linear" : undefined,
+          type: (isTimeline || isH) ? "linear" : undefined,
           offset: (isTimeline || isH)
             ? false
             : cfg.type === "bar" || Boolean(cfg.context_strip || cfg.context_strips || document.getElementById(`sub-strip-${canvasId}`)),
@@ -524,6 +524,7 @@
           max: cfg.x_max !== undefined ? cfg.x_max : undefined,
         },
         y: {
+          type: isH ? "category" : undefined,
           stacked: isStacked || isButterfly,
           offset: (isTimeline || isH) ? true : undefined,
           beginAtZero: false,
