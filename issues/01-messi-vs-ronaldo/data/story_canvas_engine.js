@@ -389,8 +389,8 @@
       var pw = w - padL - padR, ph = h - padT - padB;
 
       if (t < b1End) {
-        drawAxesFirst(padL, padT, pw, ph, 'Player', 'Avg On-Pitch Teammate (€M)', seg(t, 0.0, 0.05), w);
-        var p1 = easeOut(seg(t, 0.04, 0.14));
+        drawAxesFirst(padL, padT, pw, ph, 'Player', 'Avg On-Pitch Teammate (€M)', seg(t, 0.0, 0.04), w);
+        var p1 = easeOut(seg(t, 0.03, 0.11));
         var maxV = Math.max(M.m_mate_val, M.r_mate_val, 40) * 1.15;
         var bw = compact ? 54 : 88;
         var mh = (M.m_mate_val / maxV) * ph * p1;
@@ -400,49 +400,71 @@
         ctx.textAlign = 'center'; ctx.font = '800 13px "JetBrains Mono", monospace';
         ctx.fillStyle = C.messi; ctx.fillText('€' + (M.m_mate_val * p1).toFixed(1) + 'M', padL + pw * 0.30, padT + ph - mh - 8);
         ctx.fillStyle = C.ronaldo; ctx.fillText('€' + (M.r_mate_val * p1).toFixed(1) + 'M', padL + pw * 0.70, padT + ph - rh - 8);
-        if (t > 0.14) drawCallout('BOTH PLAYED WITH SIMILAR-VALUE TEAMMATES', seg(t, 0.14, 0.19), w, 24);
+        if (t > 0.11) drawCallout('BOTH PLAYED WITH SIMILAR-VALUE TEAMMATES', seg(t, 0.11, 0.145), w, 24);
       } else if (t < b2End) {
-        drawAxesFirst(padL, padT, pw, ph, 'Team Metric', 'Goals / Match', seg(t, b1End, b1End + 0.05), w);
-        var p2 = easeOut(seg(t, b1End + 0.04, b1End + 0.14));
-        var maxG = 2.8;
-        var bw2 = compact ? 28 : 42;
+        // Beat 2: Dual-sided horizontal bars (GF from left edge, GA from right edge)
+        drawAxesFirst(padL, padT, pw, ph, 'Team GF (Left) vs Opponent GA (Right)', 'Goals / Match', seg(t, b1End, b1End + 0.04), w);
+        var p2 = easeOut(seg(t, b1End + 0.03, b1End + 0.11));
+        var maxG = 3.2;
         [
-          { gx: padL + pw * 0.30, lbl: 'Goals For', m: M.m_gf_pm, r: M.r_gf_pm },
-          { gx: padL + pw * 0.70, lbl: 'Goals Against', m: M.m_ga_pm, r: M.r_ga_pm },
-        ].forEach(function (gr) {
-          var mh = (gr.m / maxG) * ph * p2, rh = (gr.r / maxG) * ph * p2;
-          ctx.fillStyle = C.messi; ctx.fillRect(gr.gx - bw2 - 3, padT + ph - mh, bw2, mh);
-          ctx.fillStyle = C.ronaldo; ctx.fillRect(gr.gx + 3, padT + ph - rh, bw2, rh);
-          ctx.textAlign = 'center'; ctx.font = '800 11.5px "JetBrains Mono", monospace';
-          ctx.fillStyle = C.messi; ctx.fillText((gr.m * p2).toFixed(2), gr.gx - bw2 / 2 - 3, padT + ph - mh - 8);
-          ctx.fillStyle = C.ronaldo; ctx.fillText((gr.r * p2).toFixed(2), gr.gx + bw2 / 2 + 3, padT + ph - rh - 8);
-          ctx.fillStyle = C.muted; ctx.font = '700 10px "JetBrains Mono", monospace';
-          ctx.fillText(gr.lbl, gr.gx, padT + ph + 16);
-        });
-        if (t > b1End + 0.14) drawCallout('THEIR TEAMS PERFORMED LARGELY SIMILARLY', seg(t, b1End + 0.14, b1End + 0.19), w, 24);
-      } else if (t < b3End) {
-        drawAxesFirst(padL, padT, pw, ph, 'Share (%)', 'Control Metric', seg(t, b2End, b2End + 0.05), w);
-        var p3 = easeOut(seg(t, b2End + 0.04, b2End + 0.14));
-        [
-          { y: padT + ph * 0.20, lbl: 'POSSESSION SHARE', mv: M.m_poss, rv: M.r_poss },
-          { y: padT + ph * 0.60, lbl: 'TEAM PASS DOMINANCE', mv: M.m_pass_dom, rv: M.r_pass_dom },
+          { y: padT + ph * 0.24, lbl: 'MESSI TEAM', gf: M.m_gf_pm, ga: M.m_ga_pm, col: C.messi },
+          { y: padT + ph * 0.62, lbl: 'RONALDO TEAM', gf: M.r_gf_pm, ga: M.r_ga_pm, col: C.ronaldo },
         ].forEach(function (rw) {
-          ctx.font = '700 10px "JetBrains Mono", monospace';
-          ctx.fillStyle = C.muted; ctx.textAlign = 'left';
+          var gfW = (rw.gf / maxG) * (pw * 0.45) * p2;
+          var gaW = (rw.ga / maxG) * (pw * 0.45) * p2;
+          ctx.font = '700 10px "JetBrains Mono", monospace'; ctx.fillStyle = rw.col; ctx.textAlign = 'left';
           ctx.fillText(rw.lbl, padL + 4, rw.y - 8);
-          ctx.fillStyle = C.messi; ctx.fillRect(padL, rw.y, (rw.mv / 100) * pw * p3, 18);
-          ctx.fillStyle = C.ronaldo; ctx.fillRect(padL, rw.y + 22, (rw.rv / 100) * pw * p3, 18);
-          ctx.font = '800 11px "JetBrains Mono", monospace';
-          ctx.fillStyle = C.white;
-          ctx.fillText((rw.mv * p3).toFixed(1) + '%', padL + (rw.mv / 100) * pw * p3 + 8, rw.y + 13);
-          ctx.fillText((rw.rv * p3).toFixed(1) + '%', padL + (rw.rv / 100) * pw * p3 + 8, rw.y + 35);
+          ctx.fillStyle = rw.col; ctx.fillRect(padL, rw.y, gfW, 22);
+          ctx.fillStyle = 'rgba(255,255,255,0.34)'; ctx.fillRect(padL + pw - gaW, rw.y, gaW, 22);
+          ctx.font = '800 11.5px "JetBrains Mono", monospace'; ctx.fillStyle = C.white;
+          ctx.textAlign = 'left'; ctx.fillText('GF ' + (rw.gf * p2).toFixed(2), padL + gfW + 8, rw.y + 15);
+          ctx.textAlign = 'right'; ctx.fillText('GA ' + (rw.ga * p2).toFixed(2), padL + pw - gaW - 8, rw.y + 15);
         });
-        if (t > b2End + 0.14) drawCallout('MESSI SIDES COMMANDED BALL & PASSING', seg(t, b2End + 0.14, b2End + 0.20), w, 24);
+        if (t > b1End + 0.11) drawCallout('THEIR TEAMS PERFORMED LARGELY SIMILARLY', seg(t, b1End + 0.11, b1End + 0.145), w, 24);
+      } else if (t < b3End) {
+        // Beat 3: Fill to 100% first, then slide dashed divider to split Team vs Opponent share
+        drawAxesFirst(padL, padT, pw, ph, '100% Match Share Split (Team vs Opponent)', 'Share (%)', seg(t, b2End, b2End + 0.03), w);
+        var pFull = easeOut(seg(t, b2End + 0.02, b2End + 0.08));
+        var pSplit = easeInOut(seg(t, b2End + 0.08, b2End + 0.14));
+        [
+          { y: padT + ph * 0.14, lbl: 'POSSESSION SHARE', mv: M.m_poss, rv: M.r_poss },
+          { y: padT + ph * 0.56, lbl: 'TEAM PASS DOMINANCE', mv: M.m_pass_dom, rv: M.r_pass_dom },
+        ].forEach(function (grp) {
+          ctx.font = '700 10px "JetBrains Mono", monospace'; ctx.fillStyle = C.muted; ctx.textAlign = 'left';
+          ctx.fillText(grp.lbl, padL + 4, grp.y - 8);
+          [
+            { dy: 0, val: grp.mv, col: C.messi },
+            { dy: 24, val: grp.rv, col: C.ronaldo },
+          ].forEach(function (rw) {
+            var ry = grp.y + rw.dy;
+            var fullW = pw * pFull;
+            ctx.fillStyle = 'rgba(255,255,255,0.18)';
+            ctx.fillRect(padL, ry, fullW, 18);
+            var splitFrac = lerp(1.0, rw.val / 100, pSplit);
+            var splitX = padL + pw * splitFrac;
+            if (pFull >= 0.99) {
+              ctx.fillStyle = rw.col;
+              ctx.fillRect(padL, ry, pw * splitFrac, 18);
+              ctx.save();
+              ctx.setLineDash([4, 3]);
+              ctx.strokeStyle = C.white;
+              ctx.lineWidth = 1.6;
+              ctx.beginPath(); ctx.moveTo(splitX, ry - 2); ctx.lineTo(splitX, ry + 20); ctx.stroke();
+              ctx.restore();
+              ctx.font = '800 10.5px "JetBrains Mono", monospace';
+              ctx.fillStyle = '#000000'; ctx.textAlign = 'left';
+              ctx.fillText(rw.val.toFixed(1) + '%', padL + 8, ry + 13);
+              ctx.fillStyle = C.white; ctx.textAlign = 'right';
+              ctx.fillText((100 - rw.val).toFixed(1) + '%', padL + pw - 8, ry + 13);
+            }
+          });
+        });
+        if (t > b2End + 0.14) drawCallout('MESSI SIDES COMMANDED BALL & PASSING', seg(t, b2End + 0.14, b2End + 0.175), w, 24);
       } else {
         // Beat 4: Fast-Break Shot Share with GK kick arc
-        drawAxesFirst(padL, padT, pw, ph, 'Fast-Break Shot Share (%)', 'Directness', seg(t, b3End, b3End + 0.04), w);
-        var p4 = easeOut(seg(t, b3End + 0.04, b3End + 0.13));
-        var kickP = easeInOut(seg(t, b3End + 0.02, b3End + 0.13));
+        drawAxesFirst(padL, padT, pw, ph, 'Fast-Break Shot Share (%)', 'Directness', seg(t, b3End, b3End + 0.03), w);
+        var p4 = easeOut(seg(t, b3End + 0.03, b3End + 0.10));
+        var kickP = easeInOut(seg(t, b3End + 0.02, b3End + 0.10));
         var bx = lerp(padL + 16, padL + pw * 0.85, kickP);
         var by = padT + ph * 0.30 - Math.sin(kickP * Math.PI) * 55;
         ctx.strokeStyle = 'rgba(255,255,255,0.25)'; ctx.lineWidth = 1.2;
@@ -456,7 +478,7 @@
         ctx.font = '800 12px "JetBrains Mono", monospace'; ctx.fillStyle = C.white; ctx.textAlign = 'left';
         ctx.fillText((M.r_fast_break * p4).toFixed(1) + '%', padL + (M.r_fast_break / maxFB) * pw * p4 + 10, padT + ph * 0.52 + 15);
         ctx.fillText((M.m_fast_break * p4).toFixed(1) + '%', padL + (M.m_fast_break / maxFB) * pw * p4 + 10, padT + ph * 0.76 + 15);
-        if (t > b3End + 0.13) drawCallout('RONALDO TEAMS STRUCK FASTER ON THE BREAK', seg(t, b3End + 0.13, b3End + 0.19), w, 24);
+        if (t > b3End + 0.10) drawCallout('RONALDO TEAMS STRUCK FASTER ON THE BREAK', seg(t, b3End + 0.10, b3End + 0.14), w, 24);
       }
       ctx.restore();
     }
