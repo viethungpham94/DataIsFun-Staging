@@ -3748,7 +3748,15 @@
       padding: 0 4px;
     }
     @media (max-width: 640px) {
-      .story-recap-shell { padding: 12px 12px 10px 12px; }
+      .story-recap-shell { padding: 10px 8px; gap: 8px; }
+      .story-hud-bar { gap: 6px; }
+      .story-chapter-title { font-size: 10.5px; }
+      .story-canvas-wrap { height: 470px; }
+      .story-controls { flex-direction: column; align-items: stretch; gap: 8px; }
+      .story-ctrl-group { flex-wrap: wrap; justify-content: center; gap: 6px; }
+      .story-counter { font-size: 10px; }
+      .story-final-cta { bottom: 8px; padding: 6px 8px; gap: 6px; width: calc(100% - 16px); }
+      .story-final-cta .story-btn { font-size: 11px; padding: 5px 9px; }
       .story-stage { min-height: 0; }
       .story-slide-headline { font-size: 17px; }
       .story-hook-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -3888,7 +3896,7 @@
           </button>
           <div class="nav-toc-dropdown" id="nav-toc-dropdown" role="menu">
             <a href="#foreword" class="nav-toc-item" role="menuitem" onclick="selectNavToc('foreword', event)"><span class="nav-toc-prefix">NOTE</span><span>Author's Note</span></a>
-<a href="#story-recap" class="nav-toc-item" role="menuitem" onclick="selectNavToc('story-recap', event)"><span class="nav-toc-prefix">59S</span><span>59s Story</span></a>
+<a href="#story-recap" class="nav-toc-item" role="menuitem" onclick="selectNavToc('story-recap', event)"><span class="nav-toc-prefix">RECAP</span><span>Recap</span></a>
 <a href="#quick-insights" class="nav-toc-item" role="menuitem" onclick="selectNavToc('quick-insights', event)"><span class="nav-toc-prefix">ASK</span><span>Ask & Mythbuster</span></a>
 <a href="#defining-your-answer" class="nav-toc-item" role="menuitem" onclick="selectNavToc('defining-your-answer', event)"><span class="nav-toc-prefix">GOAT</span><span>Personalise Your GOAT</span></a>
 <a href="#career-timemachine" class="nav-toc-item" role="menuitem" onclick="selectNavToc('career-timemachine', event)"><span class="nav-toc-prefix">TIME</span><span>Career Time-Machine</span></a>
@@ -3898,7 +3906,6 @@
 <a href="#pillar-3-0" class="nav-toc-item" role="menuitem" onclick="selectNavToc('pillar-3-0', event)"><span class="nav-toc-prefix">CH 3</span><span>Beyond the Highlight Reel</span></a>
 <a href="#pillar-4-0" class="nav-toc-item" role="menuitem" onclick="selectNavToc('pillar-4-0', event)"><span class="nav-toc-prefix">CH 4</span><span>Everything on the Line</span></a>
 <a href="#pillar-5-0" class="nav-toc-item" role="menuitem" onclick="selectNavToc('pillar-5-0', event)"><span class="nav-toc-prefix">CH 5</span><span>A Source of Inspiration</span></a>
-<a href="#extra-analysis" class="nav-toc-item" role="menuitem" onclick="selectNavToc('extra-analysis', event)"><span class="nav-toc-prefix">LEDGER</span><span>Records Ledger</span></a>
 <a href="#appendix-section" class="nav-toc-item" role="menuitem" onclick="selectNavToc('appendix-section', event)"><span class="nav-toc-prefix">APPX</span><span>Appendix</span></a>
           </div>
         </div>
@@ -3918,7 +3925,7 @@
 
         <!-- Quick Jump Navigation Pills -->
         <div class="issue-jump-bar" aria-label="Quick section jump">
-          <a href="#story-recap" class="jump-pill" onclick="jumpToToc('story-recap', event)">Animated Story</a>
+          <a href="#story-recap" class="jump-pill" onclick="jumpToToc('story-recap', event)">Recap</a>
           <a href="#quick-insights" class="jump-pill" onclick="jumpToToc('quick-insights', event)">Mythbuster</a>
           <a href="#defining-your-answer" class="jump-pill" onclick="jumpToToc('defining-your-answer', event)">Your GOAT</a>
           <a href="#career-timemachine" class="jump-pill" onclick="jumpToToc('career-timemachine', event)">Time-Machine</a>
@@ -3969,16 +3976,16 @@
     <section class="release-section" id="story-recap">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('story-recap')">
         <div>
-          <h2 class="section-heading-lg">The Animated Story</h2>
+          <h2 class="section-heading-lg">Recap</h2>
         </div>
         <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
-          <button type="button" class="insight-help-btn" onclick="openCustomHelpDrawer('story-recap')" title="View Data Reliability, Definitions, How to Use &amp; Implications" aria-label="Story recap help">?</button>
+          <button type="button" class="insight-help-btn" onclick="openCustomHelpDrawer('story-recap')" title="View Data Reliability, Definitions, How to Use &amp; Implications" aria-label="Recap help">?</button>
           <svg class="sec-collapse-chevron" onclick="toggleReleaseSection('story-recap')" style="cursor:pointer;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
         </div>
       </div>
 
       <div class="sec-collapse-body">
-        <div class="story-recap-shell" id="story-recap-shell" tabindex="0" aria-label="Animated pitch story">
+        <div class="story-recap-shell" id="story-recap-shell" tabindex="0" aria-label="Issue 01 Recap">
           <div class="story-hud-bar">
             <span class="story-chapter-title" id="story-chapter-title">PREMISE</span>
             <div style="display:flex;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#d4d4d8;">
@@ -5157,75 +5164,6 @@
     </section>
 
     <!-- ================================================================= -->
-    <!-- SECTION D: CAREER RECORDS LEDGER (OTHER ARENAS PROMOTED ABOVE)    -->
-    <!-- ================================================================= -->
-    <section class="release-section collapsed" id="extra-analysis">
-      <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('extra-analysis')">
-        <div>
-          <div class="section-eyebrow">Full Ledger</div>
-          <h2 class="section-heading-lg">Career Records &amp; Honours Ledger</h2>
-        </div>
-        <svg class="sec-collapse-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
-      </div>
-
-      <div class="sec-collapse-body">
-      <div class="chapters-stack">
-
-        <!-- EXTRA ANALYSIS 6: ALL-TIME TROPHIES, PERSONAL HONOURS & CAREER RECORDS LEDGER -->
-        <div class="chapter-card issue-reveal" id="chapter-extra-6">
-          <div class="chapter-header" onclick="toggleChapter('chapter-extra-6')">
-            <div class="ch-header-main">
-              <div class="chapter-title-row">
-                <span class="chapter-num">Extra Analysis 6</span>
-                <span class="chapter-title">All-Time Trophies, Personal Honours &amp; Career Records Ledger</span>
-              </div>
-              <div class="card-key-question">Every team trophy, personal honour, and documented career record in one table.</div>
-            </div>
-            <div class="header-right-controls">
-              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('extra', 'extra-6')" title="View Scope of Analysis" aria-label="Open scope of analysis">?</button>
-              <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
-            </div>
-          </div>
-          <div class="chapter-body">
-            <div style="padding: 10px 0;">
-              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px;">
-                <div id="records-player-pills" style="display: flex; flex-wrap: wrap; gap: 6px;">
-                  <button type="button" class="records-filter-pill active" data-player="all" onclick="setRecordsPlayer('all')">All Players</button>
-                  <button type="button" class="records-filter-pill" data-player="messi" onclick="setRecordsPlayer('messi')" style="color: #38bdf8;">Lionel Messi</button>
-                  <button type="button" class="records-filter-pill" data-player="ronaldo" onclick="setRecordsPlayer('ronaldo')" style="color: #fb923c;">Cristiano Ronaldo</button>
-                </div>
-                <div style="display: flex; align-items: center; gap: 8px; flex: 1; max-width: 380px;">
-                  <input type="search" id="records-search-input" oninput="filterRecordsLedger()" placeholder="Search trophies, honours or records (e.g. Champions League, Ballon d'Or, World Cup)..." style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; border-radius: 6px; padding: 6px 10px; font-size: 12px;" />
-                  <span id="records-count-badge" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #a1a1aa; white-space: nowrap;">Loading...</span>
-                </div>
-              </div>
-              <div id="records-type-pills" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px;"></div>
-              <div id="records-cat-pills" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px;"></div>
-              <div class="insight-table-wrap" style="max-height: 480px; overflow-y: auto;">
-                <table class="insight-table">
-                  <thead>
-                    <tr>
-                      <th style="width: 110px;">Player</th>
-                      <th style="width: 170px;">Arena</th>
-                      <th>Documented Record</th>
-                      <th style="width: 140px;">Context / Date</th>
-                      <th style="width: 70px;">Source</th>
-                    </tr>
-                  </thead>
-                  <tbody id="records-ledger-tbody">
-                    <tr><td colspan="5" style="color: #71717a; text-align: center; padding: 18px;">Expand to load documented career records...</td></tr>
-                  </tbody>
-                </table>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-      </div>
-    </section>
-
-    <!-- ================================================================= -->
     <!-- SECTION E: APPENDIX                                               -->
     <!-- ================================================================= -->
     <section class="release-section collapsed" id="appendix-section">
@@ -5291,6 +5229,56 @@
           </div>
         </div>
 
+        <!-- APPENDIX 4: ALL-TIME TROPHIES, PERSONAL HONOURS & CAREER RECORDS LEDGER -->
+        <div class="chapter-card issue-reveal" id="chapter-extra-6">
+          <div class="chapter-header" onclick="toggleChapter('chapter-extra-6')">
+            <div class="ch-header-main">
+              <div class="chapter-title-row">
+                <span class="chapter-num">Appendix 4</span>
+                <span class="chapter-title">All-Time Trophies, Personal Honours &amp; Career Records Ledger</span>
+              </div>
+              <div class="card-key-question">Every team trophy, personal honour, and documented career record in one table.</div>
+            </div>
+            <div class="header-right-controls">
+              <button type="button" class="insight-help-btn" onclick="event.stopPropagation(); openFrameworkDrawer('extra', 'extra-6')" title="View Scope of Analysis" aria-label="Open scope of analysis">?</button>
+              <div class="chevron-icon"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg></div>
+            </div>
+          </div>
+          <div class="chapter-body">
+            <div style="padding: 10px 0;">
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 10px;">
+                <div id="records-player-pills" style="display: flex; flex-wrap: wrap; gap: 6px;">
+                  <button type="button" class="records-filter-pill active" data-player="all" onclick="setRecordsPlayer('all')">All Players</button>
+                  <button type="button" class="records-filter-pill" data-player="messi" onclick="setRecordsPlayer('messi')" style="color: #38bdf8;">Lionel Messi</button>
+                  <button type="button" class="records-filter-pill" data-player="ronaldo" onclick="setRecordsPlayer('ronaldo')" style="color: #fb923c;">Cristiano Ronaldo</button>
+                </div>
+                <div style="display: flex; align-items: center; gap: 8px; flex: 1; max-width: 380px;">
+                  <input type="search" id="records-search-input" oninput="filterRecordsLedger()" placeholder="Search trophies, honours or records (e.g. Champions League, Ballon d'Or, World Cup)..." style="width: 100%; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.16); color: #ffffff; border-radius: 6px; padding: 6px 10px; font-size: 12px;" />
+                  <span id="records-count-badge" style="font-family: 'JetBrains Mono', monospace; font-size: 11px; color: #a1a1aa; white-space: nowrap;">Loading...</span>
+                </div>
+              </div>
+              <div id="records-type-pills" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px;"></div>
+              <div id="records-cat-pills" style="display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px;"></div>
+              <div class="insight-table-wrap" style="max-height: 480px; overflow-y: auto;">
+                <table class="insight-table">
+                  <thead>
+                    <tr>
+                      <th style="width: 110px;">Player</th>
+                      <th style="width: 170px;">Arena</th>
+                      <th>Documented Record</th>
+                      <th style="width: 140px;">Context / Date</th>
+                      <th style="width: 70px;">Source</th>
+                    </tr>
+                  </thead>
+                  <tbody id="records-ledger-tbody">
+                    <tr><td colspan="5" style="color: #71717a; text-align: center; padding: 18px;">Expand to load documented career records...</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
       </div>
       </div>
     </section>
@@ -5308,7 +5296,7 @@
         <span class="toc-dot"></span>
       </a>
       <a href="#story-recap" class="toc-item" data-target="story-recap" onclick="jumpToToc('story-recap', event)">
-        <span class="toc-label"><span class="toc-prefix prefix-mono">59S</span> 59s Story</span>
+        <span class="toc-label"><span class="toc-prefix prefix-mono">RECAP</span> Recap</span>
         <span class="toc-dot"></span>
       </a>
       <a href="#quick-insights" class="toc-item" data-target="quick-insights" onclick="jumpToToc('quick-insights', event)">
@@ -5345,10 +5333,6 @@
       </a>
       <a href="#pillar-5-0" class="toc-item toc-sub" data-target="pillar-5-0" data-color="rose" onclick="jumpToToc('pillar-5-0', event)">
         <span class="toc-label"><span class="toc-prefix prefix-rose">CH 5</span> Source of Inspiration</span>
-        <span class="toc-dot"></span>
-      </a>
-      <a href="#extra-analysis" class="toc-item" data-target="extra-analysis" onclick="jumpToToc('extra-analysis', event)">
-        <span class="toc-label"><span class="toc-prefix prefix-mono">LEDGER</span> Records Ledger</span>
         <span class="toc-dot"></span>
       </a>
       <a href="#appendix-section" class="toc-item" data-target="appendix-section" onclick="jumpToToc('appendix-section', event)">
@@ -7689,7 +7673,7 @@ const POPULAR_NARRATIVES = {
         animateStaggerChildren(secEl.querySelectorAll('.goat-stmt-item, .goat-sub-window'));
       } else if (id === 'detail-insights') {
         animateStaggerChildren(secEl.querySelectorAll('.chapters-stack > .findings-details, .chapters-stack > .pillar-accordion'));
-      } else if (id === 'extra-analysis' || id === 'appendix-section') {
+      } else if (id === 'appendix-section') {
         animateStaggerChildren(secEl.querySelectorAll('.chapters-stack > .chapter-card'));
       }
     }
@@ -8920,7 +8904,6 @@ const POPULAR_NARRATIVES = {
         'pillar-3-0',
         'pillar-4-0',
         'pillar-5-0',
-        'extra-analysis',
         'appendix-section'
       ];
       const targets = targetIds.map(id => document.getElementById(id)).filter(Boolean);
@@ -9299,6 +9282,8 @@ const POPULAR_NARRATIVES = {
             'chapter-5': 'chapter-4-0',
             'chapter-6': 'chapter-5-1',
             'chapter-wc': 'chapter-extra-2',
+            'appendix-4': 'chapter-extra-6',
+            'extra-analysis': 'appendix-section',
             'q0_1': 'q1_1', 'q0_2': 'q1_2', 'q0_3': 'q1_3',
             'q1': 'q2_1_1', 'q2': 'q2_1_2', 'q3': 'q2_1_3',
             'q2_1': 'q2_2_1', 'q2_3': 'q2_2_2', 'q2_2': 'q2_2_3',
@@ -9328,7 +9313,7 @@ const POPULAR_NARRATIVES = {
               initExtraArena(resolvedHash);
               el.scrollIntoView({ behavior: 'smooth' });
             }
-          } else if (['foreword', 'story-recap', 'quick-insights', 'defining-your-answer', 'career-timemachine', 'detail-insights', 'extra-analysis', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
+          } else if (['foreword', 'story-recap', 'quick-insights', 'defining-your-answer', 'career-timemachine', 'detail-insights', 'appendix-section'].includes(resolvedHash) || resolvedHash.startsWith('pillar-')) {
             jumpToToc(resolvedHash);
           } else {
             const cardId = resolvedHash.startsWith('card-') ? resolvedHash.substring(5) : resolvedHash;
@@ -9871,8 +9856,8 @@ const METRIC_GLOSSARY = [
         });
       } else if (key === 'story-recap') {
         renderUnifiedHelpDrawer({
-          ref: '59-Second Story Recap',
-          title: 'The Story in Under a Minute (14 Visual Beats)',
+          ref: 'Recap',
+          title: 'Issue 01 Recap (13 Visual Beats)',
           reliability: {
             level: 'High',
             coverage: '100% derived from the same verified career logs, Opta/Understat/StatsBomb telemetry, and official honours archives that power Chapters 1 to 5.',
