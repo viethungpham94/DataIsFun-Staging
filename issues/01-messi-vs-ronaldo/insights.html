@@ -3064,12 +3064,15 @@
       overflow: hidden;
     }
     .story-recap-shell:fullscreen,
+    .story-recap-shell:-webkit-full-screen,
     .story-recap-shell.is-pseudo-fullscreen {
       position: fixed;
       inset: 0;
-      z-index: 9999;
+      z-index: 99999;
       width: 100vw;
       height: 100dvh;
+      max-width: none;
+      transform: none !important;
       border-radius: 0;
       border: none;
       padding: 14px 18px;
@@ -3099,6 +3102,7 @@
       border: 1px solid rgba(255, 255, 255, 0.08);
     }
     .story-recap-shell:fullscreen .story-canvas-wrap,
+    .story-recap-shell:-webkit-full-screen .story-canvas-wrap,
     .story-recap-shell.is-pseudo-fullscreen .story-canvas-wrap {
       flex: 1 1 auto;
       height: auto;
@@ -3974,7 +3978,7 @@
       </div>
 
       <div class="sec-collapse-body">
-        <div class="story-recap-shell issue-reveal" id="story-recap-shell" tabindex="0" aria-label="Animated pitch story">
+        <div class="story-recap-shell" id="story-recap-shell" tabindex="0" aria-label="Animated pitch story">
           <div class="story-hud-bar">
             <span class="story-chapter-title" id="story-chapter-title">PREMISE</span>
             <button type="button" class="story-btn" id="story-fs-btn" onclick="toggleStoryFullscreen()">Fullscreen</button>
@@ -3994,7 +3998,7 @@
               <button type="button" class="story-btn" onclick="stepStorySlide(-1)" aria-label="Previous slide">&larr; Prev</button>
               <button type="button" class="story-btn" onclick="stepStorySlide(1)" aria-label="Next slide">Next &rarr;</button>
               <button type="button" class="story-btn" id="story-speed-btn" onclick="toggleStorySpeed()">1x</button>
-              <span class="story-counter" id="story-counter">01 / 13 · 0:00 / 3:48</span>
+              <span class="story-counter" id="story-counter">01 / 13 · 0:00 / 3:13</span>
             </div>
             <div class="story-ctrl-group">
               <button type="button" class="story-btn primary" id="story-jump-btn" onclick="jumpFromStorySlide()">Explore 1.0 Context Setting &rarr;</button>
