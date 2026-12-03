@@ -3111,9 +3111,29 @@
     }
     .story-progress-bar {
       display: grid;
-      grid-template-columns: repeat(11, minmax(0, 1fr));
+      grid-template-columns: repeat(13, minmax(0, 1fr));
       gap: 4px;
       width: 100%;
+    }
+    .story-final-cta {
+      position: absolute;
+      left: 50%;
+      bottom: 12px;
+      transform: translateX(-50%);
+      z-index: 10;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 8px 12px;
+      background: rgba(9, 9, 12, 0.94);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 8px;
+      max-width: calc(100% - 24px);
+    }
+    .story-final-cta.visible {
+      display: flex;
     }
     .story-seg {
       height: 4px;
@@ -3894,7 +3914,7 @@
 
         <!-- Quick Jump Navigation Pills -->
         <div class="issue-jump-bar" aria-label="Quick section jump">
-          <a href="#story-recap" class="jump-pill" onclick="jumpToToc('story-recap', event)">Animated Story (1:50)</a>
+          <a href="#story-recap" class="jump-pill" onclick="jumpToToc('story-recap', event)">Animated Story</a>
           <a href="#quick-insights" class="jump-pill" onclick="jumpToToc('quick-insights', event)">Mythbuster</a>
           <a href="#defining-your-answer" class="jump-pill" onclick="jumpToToc('defining-your-answer', event)">Your GOAT</a>
           <a href="#career-timemachine" class="jump-pill" onclick="jumpToToc('career-timemachine', event)">Time-Machine</a>
@@ -3940,12 +3960,12 @@
     </section>
 
     <!-- ================================================================= -->
-    <!-- 110-SECOND KINETIC PITCH STORY                                    -->
+    <!-- KINETIC PITCH STORY                                               -->
     <!-- ================================================================= -->
     <section class="release-section" id="story-recap">
       <div class="section-title-wrap sec-collapse-header" onclick="toggleReleaseSection('story-recap')">
         <div>
-          <h2 class="section-heading-lg">The Story in Under 2 Minutes</h2>
+          <h2 class="section-heading-lg">The Animated Story</h2>
         </div>
         <div style="display:flex;align-items:center;gap:8px;" onclick="event.stopPropagation();">
           <button type="button" class="insight-help-btn" onclick="openCustomHelpDrawer('story-recap')" title="View Data Reliability, Definitions, How to Use &amp; Implications" aria-label="Story recap help">?</button>
@@ -3954,7 +3974,7 @@
       </div>
 
       <div class="sec-collapse-body">
-        <div class="story-recap-shell issue-reveal" id="story-recap-shell" tabindex="0" aria-label="110-second animated pitch story">
+        <div class="story-recap-shell issue-reveal" id="story-recap-shell" tabindex="0" aria-label="Animated pitch story">
           <div class="story-hud-bar">
             <span class="story-chapter-title" id="story-chapter-title">PREMISE</span>
             <button type="button" class="story-btn" id="story-fs-btn" onclick="toggleStoryFullscreen()">Fullscreen</button>
@@ -3962,6 +3982,11 @@
           <div class="story-progress-bar" id="story-progress-bar" role="tablist" aria-label="Story slides"></div>
           <div class="story-canvas-wrap" id="story-canvas-wrap">
             <canvas id="story-canvas"></canvas>
+            <div class="story-final-cta" id="story-final-cta">
+              <button type="button" class="story-btn primary" onclick="jumpFromStoryTarget('defining-your-answer')">Pick Your GOAT &rarr;</button>
+              <button type="button" class="story-btn" onclick="jumpFromStoryTarget('quick-insights')">Open Mythbuster &rarr;</button>
+              <button type="button" class="story-btn" onclick="replayStoryFromStart()">Replay</button>
+            </div>
           </div>
           <div class="story-controls">
             <div class="story-ctrl-group">
@@ -3969,7 +3994,7 @@
               <button type="button" class="story-btn" onclick="stepStorySlide(-1)" aria-label="Previous slide">&larr; Prev</button>
               <button type="button" class="story-btn" onclick="stepStorySlide(1)" aria-label="Next slide">Next &rarr;</button>
               <button type="button" class="story-btn" id="story-speed-btn" onclick="toggleStorySpeed()">1x</button>
-              <span class="story-counter" id="story-counter">01 / 11 · 0:00 / 1:50</span>
+              <span class="story-counter" id="story-counter">01 / 13 · 0:00 / 3:48</span>
             </div>
             <div class="story-ctrl-group">
               <button type="button" class="story-btn primary" id="story-jump-btn" onclick="jumpFromStorySlide()">Explore 1.0 Context Setting &rarr;</button>

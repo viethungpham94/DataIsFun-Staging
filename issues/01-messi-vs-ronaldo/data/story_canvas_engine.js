@@ -18,6 +18,7 @@
   var speedBtn = document.getElementById('story-speed-btn');
   var fsBtn = document.getElementById('story-fs-btn');
   var jumpBtn = document.getElementById('story-jump-btn');
+  var finalCtaEl = document.getElementById('story-final-cta');
   if (!shell || !canvas || !stageWrap) return;
 
   var ctx = canvas.getContext('2d');
@@ -112,6 +113,13 @@
         fill.style.width = '0%';
       }
     });
+    if (finalCtaEl) {
+      if (st.idx === SLIDES.length - 1 && (st.elapsed > 1.5 || prefersReduced)) {
+        finalCtaEl.classList.add('visible');
+      } else {
+        finalCtaEl.classList.remove('visible');
+      }
+    }
   }
 
   function jumpToSlide(idx, pauseAfter) {
@@ -1091,9 +1099,123 @@
     if (t > 0.82) drawHeadline(SLIDES[10].headline, seg(t, 0.82, 0.94), w, h * 0.34);
   }
 
+  // Slide 12: 5.0 Accolades & Reach (Silverware -> Individual -> Global Reach)
+  function renderSlide12(t, w, h) {
+    var compact = w < 640;
+    var b1End = 0.27, b2End = 0.54;
+    var boxes = [];
+    if (t > 0.22) boxes.push({ label: 'SILVERWARE', val: 'Trophies: MES ' + M.m_trophies + ' vs RON ' + M.r_trophies + ' | UCL: ' + M.m_ucl + ' vs ' + M.r_ucl, accent: C.messi });
+    if (t > 0.48) boxes.push({ label: 'INDIVIDUAL HONOURS', val: 'BdO: ' + M.m_bdo + '/' + M.r_bdo + ' | GS: ' + M.m_gs + '/' + M.r_gs + ' | UCL TS: ' + M.m_ucl_ts + '/' + M.r_ucl_ts, accent: C.messi });
+    if (t > 0.74) boxes.push({ label: 'GLOBAL REACH & SURGE', val: 'Social: RON ' + M.r_social + 'M vs MES ' + M.m_social + 'M | SPL +' + M.spl_pct + '%', accent: C.ronaldo });
+
+    var fade = 1 - easeOut(seg(t, 0.78, 0.86));
+    if (fade > 0.01) {
+      ctx.save();
+      ctx.globalAlpha = fade;
+      var padL = compact ? 44 : 84, padR = compact ? 28 : 84, padT = 46, padB = 126;
+      var pw = w - padL - padR, ph = h - padT - padB;
+
+      if (t < b1End) {
+        drawAxesFirst(padL, padT, pw, ph, 'Honour', 'Count', seg(t, 0.0, 0.08), w);
+        var p1 = easeOut(seg(t, 0.06, b1End - 0.03));
+        var cats1 = [
+          { lbl: 'Major Trophies', m: M.m_trophies, r: M.r_trophies },
+          { lbl: 'UCL Titles', m: M.m_ucl, r: M.r_ucl },
+        ];
+        var max1 = Math.max(M.m_trophies, M.r_trophies, 1) * 1.15;
+        cats1.forEach(function (ct, i) {
+          var gx = padL + pw * (i === 0 ? 0.30 : 0.70);
+          var bw = compact ? 30 : 44;
+          var mh = (ct.m / max1) * ph * p1;
+          var rh = (ct.r / max1) * ph * p1;
+          ctx.fillStyle = C.messi; ctx.fillRect(gx - bw - 3, padT + ph - mh, bw, mh);
+          ctx.fillStyle = C.ronaldo; ctx.fillRect(gx + 3, padT + ph - rh, bw, rh);
+          ctx.textAlign = 'center'; ctx.font = '800 12px "JetBrains Mono", monospace';
+          ctx.fillStyle = C.messi; ctx.fillText(fmtInt(ct.m * p1), gx - bw / 2 - 3, padT + ph - mh - 8);
+          ctx.fillStyle = C.ronaldo; ctx.fillText(fmtInt(ct.r * p1), gx + bw / 2 + 3, padT + ph - rh - 8);
+          ctx.fillStyle = C.muted; ctx.font = '700 10px "JetBrains Mono", monospace';
+          ctx.fillText(ct.lbl, gx, padT + ph + 16);
+        });
+      } else if (t < b2End) {
+        drawAxesFirst(padL, padT, pw, ph, 'Individual Award', 'Count', seg(t, b1End, b1End + 0.08), w);
+        var p2 = easeOut(seg(t, b1End + 0.06, b2End - 0.03));
+        var cats2 = [
+          { lbl: 'Ballon d Or', m: M.m_bdo, r: M.r_bdo },
+          { lbl: 'Golden Shoes', m: M.m_gs, r: M.r_gs },
+          { lbl: 'UCL Top Scorer', m: M.m_ucl_ts, r: M.r_ucl_ts },
+        ];
+        var max2 = 9;
+        cats2.forEach(function (ct, i) {
+          var gx = padL + pw * (0.20 + i * 0.30);
+          var bw = compact ? 22 : 34;
+          var mh = (ct.m / max2) * ph * p2;
+          var rh = (ct.r / max2) * ph * p2;
+          ctx.fillStyle = C.messi; ctx.fillRect(gx - bw - 2, padT + ph - mh, bw, mh);
+          ctx.fillStyle = C.ronaldo; ctx.fillRect(gx + 2, padT + ph - rh, bw, rh);
+          ctx.textAlign = 'center'; ctx.font = '800 12px "JetBrains Mono", monospace';
+          ctx.fillStyle = C.messi; ctx.fillText(fmtInt(ct.m * p2), gx - bw / 2 - 2, padT + ph - mh - 8);
+          ctx.fillStyle = C.ronaldo; ctx.fillText(fmtInt(ct.r * p2), gx + bw / 2 + 2, padT + ph - rh - 8);
+          ctx.fillStyle = C.muted; ctx.font = '700 9.5px "JetBrains Mono", monospace';
+          ctx.fillText(ct.lbl, gx, padT + ph + 16);
+        });
+      } else {
+        drawAxesFirst(padL, padT, pw, ph, 'Followers (Millions)', 'Social Reach', seg(t, b2End, b2End + 0.08), w);
+        var p3 = easeOut(seg(t, b2End + 0.06, 0.78));
+        var maxS = Math.max(M.r_social, M.m_social) * 1.15;
+        [
+          { lbl: 'RONALDO ' + (M.r_social * p3).toFixed(1) + 'M', val: M.r_social, col: C.ronaldo, row: 0 },
+          { lbl: 'MESSI ' + (M.m_social * p3).toFixed(1) + 'M', val: M.m_social, col: C.messi, row: 1 },
+        ].forEach(function (rw) {
+          var ry = padT + ph * (0.26 + rw.row * 0.38);
+          var bw3 = (rw.val / maxS) * pw * p3;
+          ctx.fillStyle = rw.col;
+          ctx.fillRect(padL, ry, bw3, 26);
+          ctx.font = '800 12.5px "JetBrains Mono", monospace';
+          ctx.fillStyle = C.white;
+          ctx.textAlign = 'left';
+          ctx.fillText(rw.lbl, padL + 8, ry - 8);
+        });
+      }
+      ctx.restore();
+    }
+
+    drawSummaryBoxes(boxes, seg(t, 0.22, 0.30), w, h);
+    if (t > 0.80) drawHeadline(SLIDES[11].headline, seg(t, 0.80, 0.93), w, h * 0.38);
+  }
+
+  // Slide 13: Synthesis - Pick Your GOAT & Mythbuster
+  function renderSlide13(t, w, h) {
+    var compact = w < 640;
+    var beamP = easeOut(seg(t, 0.05, 0.36));
+    ctx.save();
+    var cy = compact ? h * 0.22 : h * 0.25;
+    var span = Math.min(w - 90, 560) * beamP;
+    ctx.strokeStyle = C.white;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(w / 2 - span / 2, cy);
+    ctx.lineTo(w / 2 + span / 2, cy);
+    ctx.stroke();
+    ctx.fillStyle = C.white;
+    ctx.beginPath();
+    ctx.moveTo(w / 2, cy);
+    ctx.lineTo(w / 2 - 9, cy + 14);
+    ctx.lineTo(w / 2 + 9, cy + 14);
+    ctx.closePath();
+    ctx.fill();
+    ctx.restore();
+
+    drawSummaryBoxes([
+      { label: 'CASE FOR MESSI', val: M.m_conv + '% Conv | ' + M.m_ga + ' G+A | ' + M.m_trophies + ' Trophies', accent: C.messi },
+      { label: 'CASE FOR RONALDO', val: M.r_goals + ' Goals | ' + M.r_ucl + ' UCL | ' + M.r_social + 'M Reach', accent: C.ronaldo },
+    ], seg(t, 0.22, 0.44), w, h - (compact ? 48 : 54));
+
+    drawHeadline(SLIDES[12].headline, seg(t, 0.42, 0.65), w, h * 0.46);
+  }
+
   var RENDERERS = [
     renderSlide1, renderSlide2, renderSlide3, renderSlide4, renderSlide5, renderSlide6,
-    renderSlide7, renderSlide8, renderSlide9, renderSlide10, renderSlide11
+    renderSlide7, renderSlide8, renderSlide9, renderSlide10, renderSlide11, renderSlide12, renderSlide13
   ];
 
   function drawFrame() {
@@ -1159,24 +1281,38 @@
       resizeCanvas();
     }
   };
-  window.jumpFromStorySlide = function () {
-    var sl = SLIDES[st.idx];
-    if (!sl || !sl.jumpTarget) return;
+  window.jumpFromStoryTarget = function (targetId) {
+    if (!targetId) return;
     st.playing = false;
     st.userPaused = true;
     syncHud();
-    var el = document.getElementById(sl.jumpTarget);
+    if (document.fullscreenElement) document.exitFullscreen();
+    shell.classList.remove('is-pseudo-fullscreen');
+    var el = document.getElementById(targetId);
     if (el) {
-      var sec = document.getElementById('detail-insights');
-      if (sec) sec.classList.remove('collapsed');
-      var p = el.closest('.pillar-accordion') || (el.classList.contains('pillar-accordion') ? el : null);
-      if (p && !p.classList.contains('open')) p.classList.add('open');
-      if (el.classList.contains('chapter-card') && !el.classList.contains('open')) el.classList.add('open');
-      if (typeof syncAccordionAria === 'function') syncAccordionAria();
-      if (document.fullscreenElement) document.exitFullscreen();
-      shell.classList.remove('is-pseudo-fullscreen');
+      if (targetId.startsWith('chapter-') || targetId.startsWith('pillar-')) {
+        var sec = document.getElementById('detail-insights');
+        if (sec) sec.classList.remove('collapsed');
+        var p = el.closest('.pillar-accordion') || (el.classList.contains('pillar-accordion') ? el : null);
+        if (p && !p.classList.contains('open')) p.classList.add('open');
+        if (el.classList.contains('chapter-card') && !el.classList.contains('open')) el.classList.add('open');
+        if (typeof syncAccordionAria === 'function') syncAccordionAria();
+      } else {
+        el.classList.remove('collapsed');
+      }
       el.scrollIntoView({ behavior: 'smooth', block: 'start' });
     }
+  };
+  window.jumpFromStorySlide = function () {
+    var sl = SLIDES[st.idx];
+    if (sl && sl.jumpTarget) window.jumpFromStoryTarget(sl.jumpTarget);
+  };
+  window.replayStoryFromStart = function () {
+    st.idx = 0;
+    st.elapsed = 0;
+    st.playing = true;
+    st.userPaused = false;
+    syncHud();
   };
 
   shell.addEventListener('keydown', function (e) {
