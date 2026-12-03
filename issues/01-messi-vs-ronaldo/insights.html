@@ -3981,7 +3981,11 @@
         <div class="story-recap-shell" id="story-recap-shell" tabindex="0" aria-label="Animated pitch story">
           <div class="story-hud-bar">
             <span class="story-chapter-title" id="story-chapter-title">PREMISE</span>
-            <button type="button" class="story-btn" id="story-fs-btn" onclick="toggleStoryFullscreen()">Fullscreen</button>
+            <div style="display:flex;align-items:center;gap:12px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#d4d4d8;">
+              <span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#38bdf8;margin-right:5px;"></span>Messi</span>
+              <span><span style="display:inline-block;width:8px;height:8px;border-radius:2px;background:#f97316;margin-right:5px;"></span>Ronaldo</span>
+              <button type="button" class="story-btn" id="story-fs-btn" onclick="toggleStoryFullscreen()">Fullscreen</button>
+            </div>
           </div>
           <div class="story-progress-bar" id="story-progress-bar" role="tablist" aria-label="Story slides"></div>
           <div class="story-canvas-wrap" id="story-canvas-wrap">
@@ -3998,7 +4002,7 @@
               <button type="button" class="story-btn" onclick="stepStorySlide(-1)" aria-label="Previous slide">&larr; Prev</button>
               <button type="button" class="story-btn" onclick="stepStorySlide(1)" aria-label="Next slide">Next &rarr;</button>
               <button type="button" class="story-btn" id="story-speed-btn" onclick="toggleStorySpeed()">1x</button>
-              <span class="story-counter" id="story-counter">01 / 13 · 0:00 / 3:35</span>
+              <span class="story-counter" id="story-counter">01 / 13 · 0:00 / 3:41</span>
             </div>
             <div class="story-ctrl-group">
               <button type="button" class="story-btn primary" id="story-jump-btn" onclick="jumpFromStorySlide()">Explore 1.0 Context Setting &rarr;</button>

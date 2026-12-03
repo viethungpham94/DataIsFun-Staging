@@ -679,7 +679,7 @@
         ctx.restore();
       }
 
-      function drawPieWithLabel(cx, cyP, vals, labels, cols, activeIdx, title, p) {
+      function drawPie(cx, cyP, vals, cols, activeIdx, title, p) {
         var tot = vals.reduce(function (a, b) { return a + b; }, 0) || 1;
         var ang = -Math.PI / 2;
         vals.forEach(function (v, idx) {
@@ -687,46 +687,61 @@
           var span = sliceAng * p;
           var r = idx === activeIdx ? rad + 6 : rad;
           ctx.fillStyle = cols[idx % cols.length];
-          ctx.globalAlpha = fade * (activeIdx === -1 || idx === activeIdx ? 1 : 0.30);
+          ctx.globalAlpha = fade * (activeIdx === -1 || idx === activeIdx ? 1 : 0.28);
           ctx.beginPath(); ctx.moveTo(cx, cyP); ctx.arc(cx, cyP, r, ang, ang + span); ctx.closePath(); ctx.fill();
-          if (idx === activeIdx && p >= 0.99) {
-            var mid = ang + sliceAng / 2;
-            var lx = cx + Math.cos(mid) * (rad + 22);
-            var ly = cyP + Math.sin(mid) * (rad + 18);
-            ctx.globalAlpha = fade;
-            ctx.font = '800 10px "JetBrains Mono", monospace';
-            ctx.fillStyle = C.white;
-            ctx.textAlign = Math.cos(mid) >= 0 ? 'left' : 'right';
-            ctx.fillText(labels[idx] + ' ' + ((v / tot) * 100).toFixed(0) + '%', lx, ly);
-          }
           ang += span;
         });
         ctx.globalAlpha = fade;
-        ctx.font = '700 11px "JetBrains Mono", monospace';
-        ctx.fillStyle = C.white; ctx.textAlign = 'center';
-        ctx.fillText(title, cx, cyP + rad + 22);
+        ctx.font = '700 10.5px "JetBrains Mono", monospace';
+        ctx.fillStyle = C.muted; ctx.textAlign = 'center';
+        ctx.fillText(title, cx, cyP + rad + 18);
+      }
+
+      function drawCenterPartReadout(title, mPct, rPct) {
+        ctx.globalAlpha = fade;
+        ctx.textAlign = 'center';
+        ctx.font = '800 ' + (compact ? 11.5 : 13) + 'px "JetBrains Mono", monospace';
+        ctx.fillStyle = C.white;
+        ctx.fillText(title, w / 2, cy + rad + (compact ? 38 : 42));
+        ctx.font = '800 ' + (compact ? 14 : 17) + 'px "JetBrains Mono", monospace';
+        ctx.fillStyle = C.messi;
+        ctx.fillText(mPct.toFixed(1) + '%', w / 2 - (compact ? 38 : 46), cy + rad + (compact ? 58 : 64));
+        ctx.fillStyle = C.ronaldo;
+        ctx.fillText(rPct.toFixed(1) + '%', w / 2 + (compact ? 38 : 46), cy + rad + (compact ? 58 : 64));
       }
 
       if (t < b1End) {
-        var p1 = easeOut(seg(t, 0.0, 0.16));
+        var p1 = easeOut(seg(t, 0.0, 0.12));
         var hlReady = p1 >= 0.99;
-        var partIdx = hlReady ? Math.min(2, Math.floor(seg(t, 0.16, 0.38) * 3)) : -1;
+        var partIdx = hlReady ? Math.min(2, Math.floor(seg(t, 0.12, 0.40) * 3)) : -1;
         drawAthlete(compact ? 36 : 82, C.messi, partIdx === 2, partIdx === 0, partIdx === 1);
         drawAthlete(compact ? w - 36 : w - 82, C.ronaldo, partIdx === 2, partIdx === 0, partIdx === 1);
         var colsB = ['#38bdf8', '#a855f7', '#f97316'];
-        var lblsB = ['Strong', 'Weak', 'Headers'];
-        drawPieWithLabel(w * 0.35, cy, [M.m_strong, M.m_wf, M.m_headers], lblsB, colsB, partIdx, 'MESSI BODY PARTS', p1);
-        drawPieWithLabel(w * 0.65, cy, [M.r_strong, M.r_wf, M.r_headers], lblsB, colsB, partIdx, 'RONALDO BODY PARTS', p1);
+        var lblsB = ['STRONG FOOT', 'WEAK FOOT', 'HEADERS'];
+        var mB = [M.m_strong, M.m_wf, M.m_headers];
+        var rB = [M.r_strong, M.r_wf, M.r_headers];
+        drawPie(w * 0.35, cy, mB, colsB, partIdx, 'MESSI', p1);
+        drawPie(w * 0.65, cy, rB, colsB, partIdx, 'RONALDO', p1);
+        if (partIdx >= 0) {
+          var mTotB = mB.reduce(function (a, b) { return a + b; }, 0) || 1;
+          var rTotB = rB.reduce(function (a, b) { return a + b; }, 0) || 1;
+          drawCenterPartReadout(lblsB[partIdx], (mB[partIdx] / mTotB) * 100, (rB[partIdx] / rTotB) * 100);
+        }
         if (t > 0.36) drawCallout('RONALDO SCORES WITH GREATER BODY-PART VARIETY', seg(t, 0.36, 0.44), w, 24);
       } else {
-        var p2 = easeOut(seg(t, b1End, b1End + 0.14));
+        var p2 = easeOut(seg(t, b1End, b1End + 0.10));
         var hl2 = p2 >= 0.99;
-        var mixIdx = hl2 ? Math.min(4, Math.floor(seg(t, b1End + 0.14, 0.72) * 5)) : -1;
+        var mixIdx = hl2 ? Math.min(4, Math.floor(seg(t, b1End + 0.10, 0.74) * 5)) : -1;
         var colsM = ['#38bdf8', '#f59e0b', '#10b981', '#a855f7', '#f97316'];
-        var shortMix = ['Ground', 'Crosses', 'Solo', 'Free Kicks', 'Penalties'];
-        drawPieWithLabel(w * 0.35, cy, S.m_mix, shortMix, colsM, mixIdx, 'MESSI GOAL TYPES', p2);
-        drawPieWithLabel(w * 0.65, cy, S.r_mix, shortMix, colsM, mixIdx, 'RONALDO GOAL TYPES', p2);
-        if (t > 0.70) drawCallout('MESSI LED OPEN-PLAY & FREE KICKS; RONALDO LED CROSSES & PENALTIES', seg(t, 0.70, 0.78), w, 24);
+        var longMix = ['GROUND PASSES & COMBOS', 'CROSSES & AERIALS', 'SOLO RUNS & REBOUNDS', 'DIRECT FREE KICKS', 'PENALTIES'];
+        drawPie(w * 0.35, cy, S.m_mix, colsM, mixIdx, 'MESSI', p2);
+        drawPie(w * 0.65, cy, S.r_mix, colsM, mixIdx, 'RONALDO', p2);
+        if (mixIdx >= 0) {
+          var mTotM = S.m_mix.reduce(function (a, b) { return a + b; }, 0) || 1;
+          var rTotM = S.r_mix.reduce(function (a, b) { return a + b; }, 0) || 1;
+          drawCenterPartReadout(longMix[mixIdx], (S.m_mix[mixIdx] / mTotM) * 100, (S.r_mix[mixIdx] / rTotM) * 100);
+        }
+        if (t > 0.72) drawCallout('MESSI LED OPEN-PLAY & FREE KICKS; RONALDO LED CROSSES & PENALTIES', seg(t, 0.72, 0.79), w, 24);
       }
       ctx.restore();
     }
@@ -776,9 +791,19 @@
           var bw = compact ? 52 : 76;
           var hBase = (pl.xg / maxV) * ph * pBase, hSur = (pl.sur / maxV) * ph * pSur;
           ctx.fillStyle = 'rgba(255,255,255,0.22)'; ctx.fillRect(pl.x - bw / 2, padT + ph - hBase, bw, hBase);
-          ctx.fillStyle = pl.col; ctx.fillRect(pl.x - bw / 2, padT + ph - hBase - hSur, bw, hSur);
-          ctx.textAlign = 'center'; ctx.font = '800 12px "JetBrains Mono", monospace';
-          ctx.fillStyle = pl.col; ctx.fillText('+' + (pl.sur * pSur).toFixed(1) + ' xG', pl.x, padT + ph - hBase - hSur - 10);
+          if (pSur > 0.01) {
+            ctx.fillStyle = pl.col; ctx.fillRect(pl.x - bw / 2, padT + ph - hBase - hSur, bw, hSur);
+          }
+          ctx.textAlign = 'center'; ctx.font = '800 11.5px "JetBrains Mono", monospace';
+          if (hBase > 22) {
+            ctx.fillStyle = C.white;
+            ctx.fillText('xG ' + (pl.xg * pBase).toFixed(1), pl.x, padT + ph - hBase / 2 + 4);
+          }
+          if (pSur > 0.02) {
+            var surPct = ((pl.sur / pl.xg) * 100 * pSur).toFixed(0);
+            ctx.fillStyle = pl.col;
+            ctx.fillText('+' + (pl.sur * pSur).toFixed(1) + ' (+' + surPct + '%)', pl.x, padT + ph - hBase - hSur - 10);
+          }
           ctx.fillStyle = C.white; ctx.fillText(pl.lbl, pl.x, padT + ph + 18);
         });
         if (t > 0.70) drawCallout('SEVEN TIMES MORE XG OUTPERFORMANCE', seg(t, 0.70, 0.77), w, 24);
@@ -807,24 +832,55 @@
       var pw = w - padL - padR, ph = h - padT - padB;
       var beat = t < b1End ? 0 : (t < b2End ? 1 : 2);
       var bStart = beat === 0 ? 0 : (beat === 1 ? b1End : b2End);
-      drawAxesFirst(padL, padT, pw, ph, 'Player', ['Career Assists', 'Big Chances Created', 'Accurate Through-Balls'][beat], seg(t, bStart, bStart + 0.06), w);
-
-      var pBar = easeOut(seg(t, bStart + 0.06, bStart + 0.18));
-      var pairs = [
-        { m: M.m_assists, r: M.r_assists, call: 'NEARLY 160 MORE CAREER ASSISTS' },
-        { m: M.m_bcc, r: M.r_bcc, call: 'OVER DOUBLE THE BIG CHANCES CREATED' },
-        { m: M.m_tb, r: M.r_tb, call: M.tb_mult + 'X MORE DEFENCE-SPLITTING THROUGH-BALLS' },
-      ];
-      var cur = pairs[beat];
-      var maxV = Math.max(cur.m, cur.r, 1) * 1.15;
-      var bw = compact ? 52 : 84;
-      var mh = (cur.m / maxV) * ph * pBar, rh = (cur.r / maxV) * ph * pBar;
-      ctx.fillStyle = C.messi; ctx.fillRect(padL + pw * 0.30 - bw / 2, padT + ph - mh, bw, mh);
-      ctx.fillStyle = C.ronaldo; ctx.fillRect(padL + pw * 0.70 - bw / 2, padT + ph - rh, bw, rh);
-      ctx.textAlign = 'center'; ctx.font = '800 14px "JetBrains Mono", monospace';
-      ctx.fillStyle = C.messi; ctx.fillText(fmtInt(cur.m * pBar), padL + pw * 0.30, padT + ph - mh - 10);
-      ctx.fillStyle = C.ronaldo; ctx.fillText(fmtInt(cur.r * pBar), padL + pw * 0.70, padT + ph - rh - 10);
-      if (t > bStart + 0.18) drawCallout(cur.call, seg(t, bStart + 0.18, bStart + 0.25), w, 24);
+      if (beat === 0 || beat === 1) {
+        var arrM = beat === 0 ? S.m_cum_a : S.m_cum_xa;
+        var arrR = beat === 0 ? S.r_cum_a : S.r_cum_xa;
+        var maxY = beat === 0 ? 500 : 145;
+        drawAxesFirst(padL, padT, pw, ph, 'Season', beat === 0 ? 'Cumulative Senior Assists' : 'Cumulative Expected Assists (xA)', seg(t, bStart, bStart + 0.05), w);
+        var lp = easeOut(seg(t, bStart + 0.04, bStart + 0.18));
+        ctx.font = '600 9.5px "JetBrains Mono", monospace'; ctx.fillStyle = C.subtle; ctx.textAlign = 'right';
+        [0, 0.5, 1].forEach(function (fr) {
+          ctx.fillText(fmtInt(maxY * fr), padL - 6, padT + ph - fr * ph + 3);
+        });
+        function plotCumP(arr, col, dec) {
+          ctx.strokeStyle = col; ctx.lineWidth = 2.6; ctx.beginPath();
+          var n = arr.length, upto = Math.max(1, Math.floor(lp * (n - 1))), lx = padL, ly = padT + ph, lv = 0;
+          for (var i = 0; i <= upto; i++) {
+            if (arr[i] === null) continue;
+            var x = padL + (i / (n - 1)) * pw, y = padT + ph - (arr[i] / maxY) * ph;
+            if (i === 0 || arr[i - 1] === null) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+            lx = x; ly = y; lv = arr[i];
+          }
+          ctx.stroke();
+          ctx.fillStyle = col; ctx.font = '800 11.5px "JetBrains Mono", monospace'; ctx.textAlign = 'left';
+          ctx.fillText(dec ? lv.toFixed(1) : fmtInt(lv), Math.min(lx + 6, w - 58), ly - 4);
+        }
+        plotCumP(arrR, C.ronaldo, beat === 1);
+        plotCumP(arrM, C.messi, beat === 1);
+        if (t > bStart + 0.18) {
+          drawCallout(beat === 0 ? 'NEARLY 160 MORE CAREER ASSISTS' : 'OVER DOUBLE THE CUMULATIVE EXPECTED ASSISTS', seg(t, bStart + 0.18, bStart + 0.24), w, 24);
+        }
+      } else {
+        drawAxesFirst(padL, padT, pw, ph, 'Creation Metric (League + UCL)', 'Count', seg(t, bStart, bStart + 0.05), w);
+        var bp = easeOut(seg(t, bStart + 0.04, bStart + 0.18));
+        var spData = S.bcc_tb_split;
+        var maxV = 560;
+        var bw = compact ? 30 : 48;
+        [
+          { x: padL + pw * 0.24, lg: spData.m_bcc[0], ucl: spData.m_bcc[1], col: C.messi, lbl: 'BCC' },
+          { x: padL + pw * 0.38, lg: spData.r_bcc[0], ucl: spData.r_bcc[1], col: C.ronaldo, lbl: 'BCC' },
+          { x: padL + pw * 0.64, lg: spData.m_tb[0], ucl: spData.m_tb[1], col: C.messi, lbl: 'TB' },
+          { x: padL + pw * 0.78, lg: spData.r_tb[0], ucl: spData.r_tb[1], col: C.ronaldo, lbl: 'TB' },
+        ].forEach(function (pl) {
+          var lh = (pl.lg / maxV) * ph * bp, uh = (pl.ucl / maxV) * ph * bp;
+          ctx.fillStyle = pl.col; ctx.fillRect(pl.x - bw / 2, padT + ph - lh, bw, lh);
+          ctx.fillStyle = 'rgba(255,255,255,0.75)'; ctx.fillRect(pl.x - bw / 2, padT + ph - lh - uh, bw, uh);
+          ctx.textAlign = 'center'; ctx.font = '800 11px "JetBrains Mono", monospace';
+          ctx.fillStyle = C.white; ctx.fillText(fmtInt((pl.lg + pl.ucl) * bp), pl.x, padT + ph - lh - uh - 8);
+          ctx.fillStyle = C.muted; ctx.fillText(pl.lbl, pl.x, padT + ph + 16);
+        });
+        if (t > bStart + 0.18) drawCallout(M.tb_mult + 'X MORE DEFENCE-SPLITTING THROUGH-BALLS', seg(t, bStart + 0.18, bStart + 0.24), w, 24);
+      }
       ctx.restore();
     }
 
